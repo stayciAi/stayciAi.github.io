@@ -4505,5 +4505,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "433",
+    "title": "Urban City Terrace",
+    "image": "prompt-433.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not change or idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic color photograph of the couple, maximally repeating the pose, composition, and angle of the reference. The man stands to the right, the girl to the left, close to him. He firmly hugs her with one hand around her waist and supports her raised hip with the other. The girl raises one leg and presses it to his thigh, her body slightly turned towards the man. With one hand, she gently holds his neck and cheek. Their faces are very close, they look at each other as if a second before a kiss.\n\nThe man wears a fitted black long-sleeved shirt, black pants, a metal chain around his neck, and a watch. The girl wears a black voluminous jacket, short black leather shorts with a belt, and semi-transparent black tights. The girl's hair is blown by a strong wind; the length and color of the hair should be strictly preserved according to her original photo.\n\nThe shooting takes place on an open city terrace, with a modern red brick building with large windows and a metal fence in the background. The lighting is overcast, soft daylight, cool cinematic color correction, shallow depth of field, and a naturally blurred background. Vertical format 9:16, fashion couple photography, realistic skin, natural body proportions, correct anatomy of hands and feet, high detail, without plastic retouching and changes in appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
