@@ -4395,5 +4395,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "423",
+    "title": "Cozy City Chic",
+    "image": "prompt-423.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real features of her face, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change her appearance and do not replace her face with another character. Preserve the natural hair color from the uploaded photo.\n\nUltra-realistic vertical 9:16 autumn street-style fashion photograph of a young adult woman standing in the middle of a quiet elegant European city street surrounded by tall trees covered with dense golden-yellow, amber, and warm ochre autumn foliage. Fallen leaves are scattered naturally across the asphalt and sidewalks. Elegant residential buildings and several parked cars appear softly in the background.\n\nThe woman is photographed from behind at a three-quarter side angle, approximately from mid-thigh upward. Her body is turned away from the camera while her head is turned gently to the side, showing her face in a refined profile/three-quarter view. She has a soft natural smile with closed lips and looks slightly ahead rather than directly into the lens.\n\nHer hair is styled half-up, half-down, secured at the back with a medium-sized tortoiseshell claw clip. The upper section is softly twisted back while the remaining hair falls freely down her back in long, polished loose waves. Two delicate face-framing strands fall naturally around her face. Do not change her natural hair color.\n\nShe wears a luxurious coordinated warm taupe knitted two-piece set: an oversized cropped off-the-shoulder sweater with a wide ribbed folded neckline exposing both shoulders and upper back, paired with high-waisted fitted knitted micro shorts in exactly the same taupe shade and texture. The knit is thick, soft, and visibly textured, creating an elegant cozy autumn look.\n\nOver her bent forearm, she carries a camel-beige wool coat, casually folded with the dark buttons visible. On the same arm hangs a structured deep burgundy suede top-handle handbag with silver-toned hardware, creating a rich contrast against the neutral outfit. In her other hand, she holds a simple cream takeaway coffee cup with a white lid and straw.\n\nWarm late-afternoon autumn sunlight filters through the trees, producing delicate highlights along her hair and shoulders, realistic soft shadows, and a beautiful golden glow. Rich seasonal palette of taupe, camel, burgundy, golden yellow, and amber, sophisticated quiet-luxury aesthetic, candid European street photography, natural body proportions, realistic skin texture, detailed knit fibers, individual hair strands, authentic fabric folds, subtle depth of field, high-end Instagram fashion editorial, photorealistic, cinematic, 9:16, no CGI or artificial plastic skin look.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
