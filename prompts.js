@@ -4439,5 +4439,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 14%"
+  },
+  {
+    "id": "427",
+    "title": "Athletic Male Muse",
+    "image": "prompt-427.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve the real facial features: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, original hair color and structure, hair growth line, hairstyle, and beard/stubble. The man should remain maximally recognizable. Do not change or idealize the face.\n\nCreate an ultra-realistic male fashion portrait. The man sits straight in front of the camera against a light gray-white brick wall background, his torso slightly reclined. His hands are powerfully crossed on his chest, his gaze directly into the lens, his facial expression serious, confident, and calm.\n\nThe physique is very athletic, massive, and muscular: broad shoulders, a voluminous chest, large biceps and forearms, powerful arms, and a pronounced male V-shaped figure. The proportions are natural, without caricatured hypertrophy.\n\nThe man wears a fitted black short-sleeved T-shirt with a V-neck, emphasizing his chest, shoulders, and arms, and black pants. On his wrist, there are massive silver metallic watches.\n\nHis neck, both forearms, and arms are fully covered with dense black-gray realistic tattoos in the style of a tattoo sleeve: large roses, portrait elements, ornaments, and detailed compositions, smoothly connected to each other. The tattoos look like part of the real skin, repeating the muscle anatomy, without blurring and random symbols.\n\nSoft natural daylight, neutral cool color correction, realistic skin texture, visible pores, and light stubble, high detail of hair and tattoos. The aesthetics of expensive male editorial photography, a 50-85mm lens, shallow depth of field, a 9:16 vertical format, a frame approximately from the middle of the hips to the head, maximum photorealism, without plastic skin and without changing the face.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 14%"
   }
 ];
