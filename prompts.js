@@ -4197,5 +4197,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "405",
+    "title": "Autumn City Chic",
+    "image": "prompt-405.jpg",
+    "positive": "Use the uploaded photograph as the only source for the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color from the original photograph. Do not alter the appearance and do not replace the face with another character.\n\nUltra-realistic vertical 9:16 autumn street-style fashion photograph. A young adult woman stands on an elegant city street near a monumental building in a classic European style. Behind her is a row of tall massive light-beige stone columns, a gray stone sidewalk, and black wrought-iron railings. The atmosphere is that of a cool overcast autumn day, with a clean old-money city aesthetic.\n\nThe frame is approximately from the middle of the hips to the head, with the camera positioned directly in front of the woman at chest level. She stands frontally, her body slightly relaxed. Both hands are raised up and thrown back over her head, with her elbows widely spread to the sides, as if she is adjusting her hair. The pose and position of the hands exactly replicate the reference.\n\nShe wears a shortened voluminous sweater of a milk-cream color made from dense textured knitting with pronounced braids and long loose sleeves. The sweater ends high under the breast, completely exposing the waist and abdomen. Underneath it, a neat white collar and the lower edge of a white shirt are visible. Around her neck is a long thin decoration made of small pearls, passing diagonally across the exposed abdomen.\n\nBelow, she wears milk-white pants with a very low rise, hugging her hips, with decorative buttons on the waistband. The waist and abdomen are completely exposed. On her shoulder is a small minimalist white bag.\n\nHer hair is smoothly brushed back and gathered into a neat low bun, without any protruding voluminous locks. On her face are narrow rectangular black sunglasses with dark lenses. Small golden ring earrings. The makeup is natural glam: even radiant skin, soft contouring, neat eyebrows, and nude-rose lips.\n\nSoft diffused natural light, slightly cool autumn color correction, realistic shadows, texture of stone and knitwear. European autumn street style, quiet luxury, old money aesthetic, Pinterest fashion photography, candid editorial look, realistic skin texture, realistic knitted fabric, natural body proportions, subtle film grain, photorealistic, ultra-detailed, 9:16 vertical composition, no CGI, no plastic skin, no excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
