@@ -4516,5 +4516,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "434",
+    "title": "Shadows of Intimacy",
+    "image": "prompt-434.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not change or idealize the faces. Both should remain maximally recognizable.\n\nCreate an ultra-realistic black-and-white cinematic photograph of the couple, maximally repeating the composition, pose, and angle of the reference. The girl stands with her back and shoulder close to a light wall, the man is right in front of her. They gently kiss. The man raises one hand high above her head and leans his palm against the wall, creating an expressive diagonal of the frame. The girl slightly tilts towards him, her body relaxed, with almost no distance between them.\n\nThe girl wears a fitted light mini-dress without sleeves and with a high collar. Her hair is smoothly brushed back and gathered into a neat low bun, with the hair color and growth line preserved from the original photo. Minimalist earrings. The man wears a black classic suit and a slightly unbuttoned white shirt without a tie; his hairstyle and facial hair are preserved from his original photo.\n\nThe main artistic emphasis is on light and shadows: a bright sunbeam falls from the side through the window, creating large elongated geometric spots of light on the wall and expressive shadows of the couple. Deep black, soft gray halftones, light film grain, high contrast, intimate editorial couple photography. Vertical format 9:16, natural anatomy and proportions, realistic skin and fabric, without plastic retouching and changes in appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 21%"
   }
 ];
