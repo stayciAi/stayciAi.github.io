@@ -4659,5 +4659,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 2%"
+  },
+  {
+    "id": "447",
+    "title": "Stone Parapet Rebels",
+    "image": "prompt-447.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, body type, and original hair color. Do not change or mix their appearance.\n\nCreate an ultra-realistic cheeky photo of the couple, maximally accurately repeating the composition, poses, and unusual low-angle reference. Vertical format 9:16.\n\nThe shooting is done from an extremely low point from below up near a massive stone parapet. The man is in the front and seems to be climbing over or hanging over the edge: his body is strongly inclined forward and downward, one leg is thrown over the parapet and directed towards the camera, the second remains above. One hand is widely stretched out to the side, creating a sense of movement and loss of balance. He is wearing a loose black suit with a wide jacket and trousers, dark shoes.\n\nThe girl is sitting on top of the stone parapet directly behind him. Her legs are bent and spread naturally in the pose, her body is slightly tilted backward. Both hands are raised up in a carefree gesture, her hair is slightly tousled by the movement. She is wearing a short tight black dress/bodysuit that accentuates her silhouette without changing her real body proportions.\n\nMost of the top part of the frame is occupied by a light cloudy sky, with several thin wires passing diagonally through it. At the bottom, there is a rough texture of gray stone. The composition is deliberately spontaneous, dynamic, and slightly chaotic, as if it's a random shot from a city walk.\n\nSoft diffused daytime light, muted cold-neutral color correction, light film grain, natural skin, and a slightly vintage editorial aesthetic. Without glossy retouching.\n\nTattoos, beard, mustache, piercing, jewelry, and other individual features should be preserved only according to the original photos of each person, without transferring them from the reference. Realistic anatomy of hands, legs, and fingers, without extra limbs, without deformations, without changing faces, without text and watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
