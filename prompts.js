@@ -4549,5 +4549,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "437",
+    "title": "Golden Autumn Dream",
+    "image": "prompt-437.jpg",
+    "positive": "Since the provided text is already in English, there is no need for translation. The text remains the same:\n\nCreate an ultra-photorealistic vertical 9:16 cozy autumn fashion photograph of one adult woman standing in a beautiful park beneath large mature trees, surrounded by an abundant carpet of fallen autumn leaves in burnt orange, copper, rust, caramel and golden-brown tones. The trees around and behind her have mixed late-autumn foliage, creating a rich warm October atmosphere.\n\nPreserve the pose and composition from the reference: full-body framing, the woman stands naturally facing the camera with her body relaxed and slightly shifted to one hip. Her head is gently lowered and turned slightly to the side, gaze directed downward with a soft dreamy expression and closed lips. One hand is raised delicately toward her cheek and hair, while the other hangs naturally beside her holding a large soft dark chocolate-brown leather handbag.\n\nShe wears an oversized chunky-knit warm cream/beige turtleneck sweater, slightly cropped and relaxed with voluminous sleeves, paired with a short ivory pleated mini skirt. Cream knitted over-the-knee socks peek naturally above dark chocolate-brown knee-high suede boots with a soft slightly slouchy shaft and low heel. Cozy feminine autumn styling, elegant natural proportions.\n\nHer hair is very long, thick and voluminous with large soft waves, cascading over one shoulder and down past her waist. Keep the natural hair color from the uploaded identity/reference photo — do not change it. A few strands fall naturally across the face. Soft natural-glam makeup, delicate lashes, warm blush, nude lips, realistic skin texture.\n\nMake the autumn scenery especially rich and beautiful: lots of fallen leaves completely covering the ground, additional leaves scattered naturally around her boots, dense amber and copper foliage behind her, with a few leaves gently falling through the air. Warm late-afternoon light filters softly through the tree canopy, creating subtle golden highlights on her hair and sweater.\n\nCozy romantic autumn aesthetic, warm nostalgic October mood, cream, chocolate, caramel and burnt-orange palette, subtle vintage-film feeling, realistic knit and suede textures, natural hair strands, cinematic soft light, slight background blur, premium lifestyle fashion photography, authentic candid Instagram aesthetic, strict vertical 9:16, full body visible, photorealistic, no CGI look.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 37%"
   }
 ];
