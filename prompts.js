@@ -4813,5 +4813,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "461",
+    "title": "Luxury Candlelit Kiss",
+    "image": "prompt-461.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic sensual photograph of the couple, maximally repeating the composition, poses, and atmosphere of the reference. Vertical format 4:5.\n\nThe man is lying on his back on a wooden floor in an elegant black suit and black shirt. The girl is above him, leaning on her hands near his body and leaning towards his face for a kiss. The man is holding her with one hand on her hip and the other on her waist. Their faces are very close, lips almost touching, gazes directed at each other.\n\nThe girl is wearing an effective fitted red satin dress with open shoulders, long fitted sleeve-gloves, and soft folds of fabric on her hips. Her hair is gathered in an elegant low bun. The original hair color of the girl should be strictly preserved according to her photo; the appearance and hair of the man should not be changed.\n\nAround the couple on the floor, there are many burning white candles of different heights in silver candlesticks and transparent glass cylinders. In the background, there is a luxurious light decorative fireplace with molding, a large vintage mirror, and additional candles on the mantelpiece.\n\nWarm golden light exclusively from the many candles, soft highlights on the red satin and wooden floor, deep cinematic shadows, intimate evening atmosphere. Luxury romantic editorial photography, shallow depth of field, realistic skin and fabrics, correct anatomy of bodies, hands, and fingers, without excessive retouching and artificial gloss.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
