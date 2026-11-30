@@ -4670,5 +4670,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "448",
+    "title": "Whispers of Silk",
+    "image": "prompt-448.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic photo of the couple in nature, repeating the composition and mood of the reference. Vertical format 3:4.\n\nThe couple is sitting on rocks amidst dense greenery on a bright sunny day. The girl is located a bit higher and behind the man, the man is relaxedly half-lying between her legs, leaning his back on her. The girl gently hugs him from behind: one hand passes across his chest and shoulder, the palm lies on his chest. The man slightly tilts his head down and to the side, naturally smiling. Between them, there is a feeling of closeness and relaxed rest.\n\nThe man is wearing a fitted dark gray t-shirt and loose black pants. The girl is wearing a white fitted sleeveless top and loose pants of a deep burgundy-brown shade. Preserve the color and length of both of their hair strictly according to the original photos. No glasses on the man and the girl. If there are tattoos on the original photo of the man, preserve them naturally; if not, do not add them.\n\nIn the background, there are large rocks, dense green bushes and trees, small patches of saturated blue sky. The bright direct sun creates expressive natural shadows and highlights on the skin and clothing. Lively casual couple photography, the effect of a random phone shot, natural colors, realistic skin and textures, correct anatomy of hands and fingers, without excessive retouching and artificial gloss.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
