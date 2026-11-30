@@ -4263,5 +4263,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "411",
+    "title": "Autumn Evening Glow",
+    "image": "prompt-411.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the appearance and do not replace the face with another character. Preserve the natural hair color from the uploaded photo.\n\nUltra-realistic vertical 9:16 autumn evening street-style photograph. A young adult woman stands on a narrow path in a dark autumn park. Around her are tall sprawling trees with rare dark brown, burgundy, and muted golden foliage, the ground and path are densely covered with fallen leaves. Late autumn evening, the natural surrounding light is already weak, the background is dark and atmospheric.\n\nThe frame is approximately to the middle of the hips, the camera is located directly in front of the woman. She stands relaxed, slightly shifting her weight to one hip. In one hand near her chest, she holds a white paper coffee cup with a lid, with the other hand, she touches her temple and carefully adjusts her glasses. Her gaze is directed straight at the camera, the expression is calm and confident, lips closed.\n\nShe wears a brown oversized jacket of a loose fit, under which is a fitted shortened top of a deep chocolate shade, slightly revealing her stomach. Below are loose blue jeans with a low rise and a black leather belt with a small metal buckle. Around her neck is a bulky long plaid scarf in shades of creamy, beige, taupe, and chocolate-brown, carelessly wrapped around her neck; the long ends with large tassels hang freely in front.\n\nHer hair is gathered in a careless low bun, several thin strands naturally frame her face. On her face are small narrow rectangular glasses with a thin dark frame and transparent lenses, her eyes should be well visible through the glasses.\n\nThe main visual effect is a realistic direct camera flash, like a fashionable evening photo on a compact digital camera. The flash brightly and clearly illuminates the woman, face, clothing, cup, and scarf, while the park behind remains noticeably darker. Soft harsh shadows from the flash, natural contrast, subtle flash falloff, slightly grainy texture of the shot, the effect of a spontaneous photo for Instagram/Pinterest.\n\nMoody late-autumn atmosphere, dark academia autumn aesthetic, direct-camera-flash photography, realistic skin texture, detailed knit scarf fibers, natural hair strands, authentic fabric folds, deep brown and muted autumn palette, photorealistic, candid fashion photography, natural body proportions, vertical 9:16, no CGI, no plastic skin, no excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
