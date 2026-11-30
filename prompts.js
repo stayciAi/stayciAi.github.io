@@ -4428,5 +4428,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "426",
+    "title": "Dark Intimate Moment",
+    "image": "prompt-426.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real facial features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features between themselves, do not idealize and do not change their appearance.\n\nCreate an ultra-realistic studio photo of the couple, repeating the composition, poses, and mood of the reference. The man is on the left, significantly taller than the girl, slightly leaning towards her. The girl is on the right, pressing her body against him, expressively curving her waist and slightly pushing her hips back. They are very close to each other and looking into each other's eyes.\n\nBoth are completely without masks, balaclavas, and any objects that cover their faces. Their faces are fully open and well visible. The man is wearing a loose black oversized t-shirt and black cargo pants. The girl is wearing a black fitted crop-top on thin straps and black cargo pants with a low rise. The girl's hair is freely loose and retains the color from her original photo.\n\nThey repeat the bold gesture with their hands from the reference: the man raises his hand near his head, the girl raises her hand near her head, fingers pointing to the sides. Anatomically correct wrists and fingers, imitating a gun. The girl is aiming at her own head, the man at his own.\n\nMinimalistic dark gray studio background, soft directional light, deep natural shadows, muted black-gray palette, fashion editorial aesthetic. Vertical format 9:16, high detail of skin, hair, and fabric, realistic photographic texture, without plastic skin and excessive retouching. No masks, balaclavas, headgear, or closed faces.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 14%"
   }
 ];
