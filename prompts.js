@@ -4615,5 +4615,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "443",
+    "title": "Metallic Muse",
+    "image": "prompt-443.jpg",
+    "positive": "Without yellowing \nWithout changing the appearance of the man from the photo, he stands in the elevator in front of the mirror, slightly tilting his head to focus the phone camera on his reflection. His gaze is directed at the lens, his face partially hidden by a smartphone with a bright metallic hue, creating a contrast with the muted lighting of the elevator space. He is wearing a loose, light hoodie made of soft cotton with a voluminous hood, the sleeves of which are slightly creased from the natural bending of the elbows. On his head, he has a dark cap worn backwards, and clearly visible white wireless earbuds shining against the dark background. His right hand confidently holds a compact striped cat with thick fur, a golden-brown color, which calmly looks straight into the camera, radiating slight curiosity. The animal's tail and paws are slightly visible, and on the collar with a leash, a small white accessory in the form of a figurine is attached, brightly standing out against the background of dark tones of clothing and elevator. The man is dressed in dark spacious pants made of dense fabric, which creates an expressive contrast with the top, emphasizing the balance of light and shadow in the surroundings of metal walls and complex graphics lines on the background of the elevator. The entire scene is filled with soft, slightly diffused light, characteristic of the interior of the elevator, creating an atmosphere of intimacy and seclusion. The reflections on the smooth steel surfaces add depth and dynamics to the frame, and the play of shadows emphasizes the texture of clothing and the cat's fur, making the atmosphere of the shooting visually rich, while preserving the naturalness of the moment. The combination of cold steel tones of the elevator and warm shades of skin and animal creates a harmonious color balance, which sets a calm and slightly contemplative mood of the photo, photorealistic image, high texture detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
