@@ -4725,5 +4725,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 25%"
+  },
+  {
+    "id": "453",
+    "title": "Midnight Love Story",
+    "image": "prompt-453.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix or alter their appearance, both should be maximally recognizable.\n\nCreate an ultra-realistic romantic photo of the couple, maximally repeating the composition of the reference. Vertical format 4:5.\n\nThe couple stands behind a festive table against the background of a simple light beige wall. The man is on the left in a completely black outfit: a loose shirt and black pants. The girl is on the right in an elegant fitted black dress with a high collar and long sleeves. Preserve the hairstyle, length, and color of each person's hair according to the original photos.\n\nThe man is smiling and looking at the girl, raising one hand high up. The girl is also raising her hand, their fingers gently connected above their heads, as if the man is spinning her in a dance. The girl is slightly leaning to the side, her eyes closed, with a happy natural smile on her face. Preserve the exact arrangement of the bodies and hands as in the reference.\n\nIn front of them is a festive table: in the center, a small high white cake on a silver stand, decorated with small red berries and thin red ribbons. On the sides, a composition of deep red flowers in metal vases and several high burning white candles in silver geometric candlesticks.\n\nA warm camera flash creates soft expressive shadows of the couple on the wall. The aesthetics of a stylish home festive photo, black-red-white palette, natural skin, realistic fabrics, lively emotions, a slight effect of candid photography, high detail, correct anatomy of hands and fingers, without excessive retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
