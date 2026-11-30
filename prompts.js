@@ -4461,5 +4461,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "429",
+    "title": "Whispers of Elegance",
+    "image": "prompt-429.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, body type, and original hair color. Do not change or mix their appearance.\n\nCreate an ultra-realistic playful photo of the couple by the pool table, maximally accurately repeating the composition, poses, angle, and atmosphere of the reference. The photo format is 3:4, vertical.\n\nThe girl sits straight on the green pool table, leaning on the edge of the table with one hand. Her body is slightly tilted back, her head is strongly thrown back, and her hair is thrown back. One leg is stretched along the table towards the man and slightly bent, the second is closer to the edge. The girl is wearing a light blue loose dress/cape with a deep neckline, under which red shorts are visible, and red shoes with heels on her feet.\n\nThe man stands to the left near the pool table, leaning forward for a shot. He holds a pool cue in one hand and rests the other on the table, looking intently at the balls. He is wearing a simple white t-shirt and light pants. Add glasses only if they are present in the original photo of the man.\n\nSeveral multicolored pool balls are chaotically arranged on the table. The interior is modern domestic: large gray-beige curtains, light walls with decorative niches, small dark vases, and soft built-in lighting.\n\nWarm home light, slightly imperfect sharpness and quality characteristic of a spontaneous shot from a smartphone, light grain, natural shadows, and saturated colors. The frame should look lively, random, and casual, rather than a posed studio shoot.\n\nPreserve tattoos, beards, piercings, jewelry, and other individual characteristics only according to the original photos of each person, without transferring them from the reference. Realistic anatomy of hands and feet, correct body proportions. Without changing faces, without text, logos, and watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
