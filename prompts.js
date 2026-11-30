@@ -4252,5 +4252,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 35%"
+  },
+  {
+    "id": "410",
+    "title": "Cozy Lakeside Reflections",
+    "image": "prompt-410.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the appearance, do not replace the face with another character. Preserve the natural hair color from the uploaded photo.\n\nUltra-realistic vertical 9:16 cozy autumn lakeside fashion photograph. A young adult woman sits on the edge of a wide, wet wooden pier by a calm forest lake. The frame is shot slightly from the side, in full height of the sitting figure. She sits relaxed, one leg bent and raised to her chest, the second stretched forward diagonally. With one hand, she softly wraps her raised knee, with the other, she holds a large matte beige-cream ceramic mug near it. Her head is turned towards the lake, her gaze directed into the distance, her face expression calm and pensive, her lips closed.\n\nShe wears a very loose, bulky dusty-pink knitted oversize sweater with long sleeves, partially covering her wrists. The sweater is long enough and freely falls on her hips. On her legs, she has bulky milk-white knitted tights, gathered in soft folds from the middle of her shin to her ankles, and warm light-brown suede boots on a thick flat sole.\n\nHer hair is long, thick, naturally bulky, styled in soft loose waves. The upper part of her hair is slightly gathered back and tied with a large cream-colored satin bow with long ribbons, the rest of her hair freely falls down her back and shoulders. The hair color strictly corresponds to the uploaded photo.\n\nAround her, there is a quiet dark lake with soft water reflections, on the opposite bank, there is a dense coniferous and autumn forest with small inclusions of muted golden and olive foliage. The sky is dramatic, completely covered with thick gray autumn clouds, the atmosphere of a cool day after rain. The pier boards are dark and wet, with realistic highlights and water droplets. A light haze over the distant forest enhances the depth of the frame.\n\nSoft, diffused, overcast light beautifully illuminates her face and skin without harsh shadows. Cozy autumn mood, moody lakeside atmosphere, quiet luxury aesthetic, cinematic editorial photography, natural skin texture, realistic large knitting, separate hair strands, realistic fabric folds and reflections on wet wood, deep perspective, muted palette of dusty-pink, cream, brown, dark-green, and cold gray, photorealistic, ultra-detailed, natural proportions, subtle depth of field, vertical 9:16, no CGI, no plastic skin, no artificial beauty filter.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
