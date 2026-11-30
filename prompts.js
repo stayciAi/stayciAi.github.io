@@ -4802,5 +4802,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "460",
+    "title": "Velvet Midnight Hour",
+    "image": "prompt-460.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features and do not idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic romantic photo of the couple in an elegant vintage interior, maximally repeating the composition, angle, and poses of the reference. Vertical format 4:5.\n\nThe girl stands on the left with her back and half-turned to the camera. She wears a white satin corset with open shoulders and back, short suspenders slipped off her shoulders, and a back closure, as well as a short loose white satin skirt. She slightly turns her head over her shoulder, looks down, and softly smiles. One hand is elegantly raised near her shoulder.\n\nThe man stands close behind and to the right of her in a dark gray classic suit and white shirt. He looks down and carefully fastens the corset on the girl's back with both hands. Preserve the natural position of the fingers and the precise interaction of the hands with the closure. Between them, there is a calm intimate home atmosphere of preparation for a special evening.\n\nStrictly preserve the color, length, and structure of both of their hair according to the original photos. Adapt the girl's hairstyle to her real hair length, maintaining a soft natural styling. If the man has a beard or stubble in the original photo, preserve it without changes.\n\nThe interior features massive furniture made of dark wood, a large antique mirror, and warm creamy walls. Soft natural daylight from the side, deep shadows, muted warm tones, cinematic editorial photography, light film grain, natural skin and satin texture, without artificial gloss and excessive retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
