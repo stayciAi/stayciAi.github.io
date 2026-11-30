@@ -4274,5 +4274,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "412",
+    "title": "Autumn Street Style",
+    "image": "prompt-412.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the appearance and do not replace the face with another character. Preserve the natural hair color and length from the uploaded photo.\n\nUltra-realistic vertical 9:16 cozy autumn café street-style photograph. A young adult woman stands near a small street table in front of a cozy European café. The frame is taken slightly from the side, almost full-length. She is slightly leaning towards the table and with one hand takes a tall glass of cold latte with ice and a black straw. Next to it stands a second identical coffee drink. Her head is slightly lowered, her gaze is directed at the glass, her lips are closed, her pose is natural and relaxed, as if a casual lifestyle shot.\n\nShe is wearing a bulky gray oversized zip-up hoodie made of thick soft cotton, which sits loosely on her figure. Under the hoodie, a very short white pleated skirt with several airy layers of folds is visible. On her legs, she has high gray knitted knee-high socks, slightly pulled up, over which white socks are visible at the ankles. Her shoes are massive brown suede clogs on a thick sole.\n\nOn her head, she has a dark gray knitted beanie, worn slightly loosely. Her long hair remains loose, naturally falling down her back and shoulders in soft waves. Several strands frame her face.\n\nThe location is a stylish small café with a white textured facade, large black window frames, and a warm interior behind the glass. On the large window, there is a neat vintage inscription \"SANDWICHES & CROISSANTS\". The glass reflects golden autumn trees. Inside the café, there is warm amber lighting, tables, and chairs, creating a contrast with the cool street. Near the wall, there is a small built-in white bench and a miniature wooden table with a black metal base.\n\nAdd a more pronounced autumn atmosphere: several golden-brown leaves on the sidewalk, a reflection of yellow-orange crowns in the windows, cool overcast air, and warm glow of the café from the inside. No bright summer greenery.\n\nCandid Pinterest autumn aesthetic, cozy coffee-shop mood, effortless street style, realistic skin texture, detailed knit fibers, natural hair strands, authentic fabric folds, subtle film grain, soft overcast daylight mixed with warm café lighting, photorealistic, natural body proportions, high-end lifestyle photography, vertical 9:16, no CGI, no plastic skin, no excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
