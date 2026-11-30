@@ -4626,5 +4626,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "444",
+    "title": "Dark Athletic Form",
+    "image": "prompt-444.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve the real features of his face, head shape, eyes, eyebrows, nose, lips, jaw, beard, and natural asymmetry. The color, length, and hairstyle of the hair should be strictly as in the original photo. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic studio portrait of the man, approximately up to the middle of his thighs. He is standing without a shirt, his torso slightly turned in three-quarters, his face turned to the side. One hand is raised up and bent at the elbow, with his fist behind his head, which particularly emphasizes his shoulder, bicep, and lateral line of his torso. The second hand is freely lowered along his body.\n\nThe physique is athletic and powerful: broad shoulders, developed chest, strong arms, narrow waist, and clearly defined abs. The man is wearing black tight-fitting jeans with a low rise.\n\nA monotonous neutral gray studio background. Soft directional light from the side emphasizes the muscles, vascularity of the arms, and natural texture of the skin. A restrained male fitness/editorial aesthetic, high contrast, realistic skin, professional photography, high detail.\n\nNegative prompt: a different face, changed hair or beard, someone else's tattoos, excessively hypertrophied body, plastic skin, CGI, deformed anatomy, extra fingers, text, logos.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
