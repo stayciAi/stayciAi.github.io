@@ -4076,5 +4076,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 0%"
+  },
+  {
+    "id": "394",
+    "title": "Velvet Night Whispers",
+    "image": "prompt-394.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real facial features of each: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, age, skin tone, natural asymmetry, original hair color and structure. Preserve the man's beard/stubble, as well as tattoos, moles, and other individual features of both, if any. Do not mix their features and do not idealize the faces - both should be maximally recognizable.\n\nCreate a colorful ultra-realistic cinematic photograph of the couple, exactly replicating the composition, pose, and emotional tension of the reference. Vertical format 9:16, tight frame to about the hips, night atmosphere.\n\nThe man is on the left, his body close to the girl. He is wearing a simple black t-shirt and a thin chain around his neck. He is leaning towards her face and gently kissing the girl near the corner of her lips/upper cheek. With one hand, the man confidently but gently holds her face: his palm is along the lower part of her cheek and neck, his thumb is near the cheekbone, and his fingers go behind her head. With his other hand, he embraces the girl around the waist.\n\nThe girl is on the right, her body slightly pressed against the man. She has strongly thrown her head back and a little to the side of the man, stretching her neck; her eyes are half-closed, and her lips are slightly parted. One of her hands is lowered and lies on the man's hip. The girl is wearing a black fitted cropped top on wide straps, revealing her waist, and dark high-waisted pants. Small hoop earrings and a thin chain around her neck.\n\nThe girl's hair is long, smooth, loose, and brushed back over her shoulder. The original hair color from the uploaded photo of the girl should be strictly preserved, and the color from the reference should not be copied. The makeup is evening and expressive: emphasized eyes, long eyelashes, neat eyebrows, soft contouring, and natural lips.\n\nThe background is very dark, night, with blurred people and rare lights in the depth of the frame, strong bokeh. Soft directed lighting highlights the faces, neck, and skin of the couple against an almost black background.\n\nThe photograph must be in color, not black and white or monochrome. Deep dark shades, muted natural colors, intimate night atmosphere, cinematic low-light photography, realistic skin texture, light film grain, natural anatomy, high detail, maximum photorealism.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 32%"
   }
 ];
