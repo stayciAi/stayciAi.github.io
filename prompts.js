@@ -4351,5 +4351,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 73%"
+  },
+  {
+    "id": "419",
+    "title": "Powerful Male Portrait",
+    "image": "prompt-419.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve the real facial features: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, eye color, and original hair color. Do not change or idealize the appearance, do not replace the face with another person. The man should be maximally recognizable. Do not add tattoos - preserve only those that are really present in the original photo of the man.\n\nCreate an ultra-realistic cinematic fashion photograph of an adult man with a sporty, powerful build, wide shoulders, and developed arms. He is standing, leaning his back and shoulder against the side of a large black premium Mercedes-Benz G-Class SUV. The car occupies almost the entire background of the frame: a deep glossy black body, tinted windows, massive wheels with large disks, and a luggage rack on the roof. One of the front doors of the car is slightly open.\n\nThe man is wearing an all-black outfit: a fitted black polo shirt with short sleeves, emphasizing the shoulders and arms, and loose black pants. On his wrist, there are minimalist metal watches and a thin bracelet.\n\nThe pose is as in the reference: the man stands straight near the rear door of the SUV, slightly leaning on the car, with relaxed legs. His arms are crossed over his chest, and in one hand, he casually holds black sunglasses, but they are not worn on his face. His head is turned to the side, his gaze is directed beyond the frame, and his facial expression is serious, calm, and confident.\n\nThe shooting takes place outdoors near an expensive European villa or hotel. In the background, there is high architecture made of natural stone and large dense green trees. The lighting is overcast, soft daytime light, slightly cool color correction, deep black shades, and a luxurious restrained atmosphere.\n\nVertical format 9:16, the frame is almost full-length, realistic professional photography, natural skin and hair texture, high detail of the car and clothing, natural body proportions, soft depth of field. No plastic skin, no excessive retouching, no face change, no extra tattoos, no anatomical distortions.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 65%"
   }
 ];
