@@ -4681,5 +4681,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "449",
+    "title": "Cozy Home Embrace",
+    "image": "prompt-449.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not idealize, and do not change faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic colored vertical collage from two consecutive photos, one above the other, fully conveying a cozy home atmosphere and the composition of the reference. The couple is at home by the kitchen counter. The man is standing very close behind the girl, gently pressed against her. He is wearing a simple light t-shirt and a black baseball cap, worn with the visor backwards. The girl is in a loose light home t-shirt, her hair is carelessly gathered up, and soft strands are released near her face. The hair color of each should be strictly preserved according to the original photos.\n\nTop frame: a close-up side view. The man is hugging the girl from behind, his face is very close to her temple, and he is slightly smiling. The girl is looking down at what she is doing with her hands on the counter and is sincerely smiling. The pose is relaxed, natural, and very warm.\n\nBottom frame: the man is leaning forward next to the girl, their faces are almost touching. The girl is laughing and continues to cook/mix something with a long wooden spoon. Preserve the lively random composition, as if the couple was captured in an ordinary happy home moment.\n\nSoft natural daylight from the window, warm natural color correction, light film grain, candid couple photography, realistic skin, and a small depth of field. Without staged gloss, without excessive retouching. Format 9:16, high detail, natural anatomy, and correct hands.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 19%"
   }
 ];
