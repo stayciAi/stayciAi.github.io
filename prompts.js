@@ -4098,5 +4098,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 25%"
+  },
+  {
+    "id": "396",
+    "title": "Dark Luxe Embrace",
+    "image": "prompt-396.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the individual features of each: the shape of the head and face, eyes and their color, eyebrows, nose, lips, cheekbones, chin, skin tone, age, natural asymmetry, and original hair. For the man, preserve his real beard/stubble and all tattoos exactly as they appear in the original photo. For the girl, also preserve all individual characteristics. Do not mix faces and do not change appearance.\n\nCreate an ultra-realistic fashion photograph of an adult couple, maximally repeating the composition and pose of the reference. The man stands on the left, the girl on the right, close to him. The man is significantly taller and larger, with an athletic muscular build. He slightly tilts his head towards the girl and looks at her. One of his hands is placed at her waist/hip. The girl stands sideways and slightly with her back to the camera, emphasizing the natural curve of her waist and hips, turns her face directly to the lens. One of her hands lies on the man's hip.\n\nThe man wears a loose white shirt with short sleeves, unbuttoned on the chest and stomach, light blue jeans, and a chain around his neck. His real tattoos are clearly visible on his arms, chest, and body only where they are present in the original photo. The girl wears a fitted white top with a deep neckline and open back, blue high-waisted jeans.\n\nA dark luxurious modern interior, black glossy walls, a wooden staircase with warm lighting, an evening atmosphere. A warm camera flash illuminates the couple against the background of a dark room. Natural skin, realistic anatomy, correct hands and fingers, natural proportions, the effect of an expensive spontaneous photo, high detail, photorealism, vertical format 9:16.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 35%"
   }
 ];
