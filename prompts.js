@@ -4186,5 +4186,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 27%"
+  },
+  {
+    "id": "404",
+    "title": "Luxury Car Portrait",
+    "image": "prompt-404.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color from the original photo. Do not change the appearance and do not replace the face with another character.\n\nUltra-realistic vertical 9:16 casual luxury lifestyle photograph inside a modern premium car. A young adult woman is sitting relaxed on the front passenger seat in the car's salon with a fully black leather interior and a panoramic glass roof. The camera is located on the driver's side, the frame is shot slightly from above and from the side, the woman is visible from head to shoes.\n\nThe pose is exactly as in the reference: the body is slightly reclined back on the seatback, one leg is bent and raised on the seat, the second is stretched diagonally towards the camera. One hand is freely lying near the hip and holding a small bag, the other is relaxed along the body. The head is turned towards the side window, a calm confident expression on the face.\n\nShe is wearing a monochromatic milk-white knitwear set in a ribbed pattern: a short fitted top with a wide square neckline, revealing the stomach, over it - a shortened loose cardigan with long sleeves, below - loose wide knit pants with a high waist. On her feet are bulky caramel-beige suede uggs.\n\nThe hair is gathered in a high voluminous ponytail, secured with a large white fabric hair tie; the length, thickness, and color of the hair correspond to the original photo. A few natural strands create a soft volume.\n\nOn her face are large white rectangular sunglasses with dark lenses and decorative golden details on the wide temples. Small stud earrings, a few minimalist gold rings.\n\nOn her knees is a small soft caramel-brown bag made of textured material with a creamy fluffy trim and short handles, cozy shearling aesthetic.\n\nOutside the window, green trees with the first yellow autumn leaves and a light city facade are visible. Soft natural daylight penetrates through the side window and the panoramic roof, beautifully illuminating the skin and the texture of the clothes. Quiet luxury, cozy autumn car aesthetic, candid Instagram/Pinterest photography, realistic black leather interior, natural skin texture, realistic knit fabric, soft daylight, subtle shadows, premium lifestyle mood, photorealistic, ultra-detailed, natural proportions, 9:16 vertical composition, no CGI, no plastic skin, no excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
