@@ -4560,5 +4560,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 37%"
+  },
+  {
+    "id": "438",
+    "title": "Autumnal City Chic",
+    "image": "prompt-438.jpg",
+    "positive": "Create an ultra-photorealistic vertical 9:16 luxury autumn street-style photograph of one adult woman posing beside an elegant white classical stone balustrade in a quiet upscale city park. Preserve the pose and composition from the reference: she stands in a graceful three-quarter side profile, torso subtly turned toward the camera, hips slightly angled. Her head is turned over her shoulder toward the camera with a calm, confident expression and closed lips. One hand is softly raised near her waist while the other holds a structured brown handbag.\n\nShe wears an elegant monochrome taupe-beige ribbed knit two-piece outfit: an oversized off-the-shoulder sweater with a very wide folded neckline exposing both shoulders and collarbones, long voluminous sleeves and a relaxed draped fit, paired with a fitted high-waisted ribbed knit maxi skirt that follows the feminine silhouette and falls almost to the ankles. The knit texture must be clearly visible, thick, soft and luxurious.\n\nShe carries a structured dark chocolate-brown suede handbag with short handles. On one wrist are several oversized sculptural dark tortoiseshell and gold bangles, with elegant chunky gold earrings.\n\nHer hair is styled in a relaxed voluminous messy updo, loosely gathered at the back with long soft face-framing strands falling naturally around her cheeks. Keep the natural hair color from the uploaded identity/reference photo — do not change it. She wears narrow rectangular dark-brown sunglasses. Refined natural-glam makeup, softly contoured face, nude lips, realistic luminous skin.\n\nThe setting has a strong late-autumn atmosphere: golden-yellow leaves remain on the branches overhead, while many dry yellow, ochre, caramel and brown leaves cover the pavement and collect along the white balustrade. Dense dark-green shrubs behind her create rich contrast with the warm autumn foliage. Add a few gently falling leaves for subtle movement.\n\nSoft overcast autumn daylight, muted luxurious beige, chocolate and golden palette, sophisticated quiet-luxury aesthetic, realistic knit fibers, suede texture, stone details and individual hair strands, natural skin pores, cinematic depth, slightly moody European autumn atmosphere, premium editorial fashion photography, strict vertical 9:16 composition, three-quarter/full-length framing, photorealistic, no CGI look.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 31%"
   }
 ];
