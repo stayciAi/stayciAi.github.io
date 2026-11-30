@@ -4538,5 +4538,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 9%"
+  },
+  {
+    "id": "436",
+    "title": "Softly Focused Beauty",
+    "image": "prompt-436.jpg",
+    "positive": "There is no text to translate as the provided text is already in English.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
