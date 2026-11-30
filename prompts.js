@@ -4164,5 +4164,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 28%"
+  },
+  {
+    "id": "402",
+    "title": "Urban Chic Muse",
+    "image": "prompt-402.jpg",
+    "positive": "Use the uploaded photo of the girl as the only source of her appearance. Strictly preserve the real facial features: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, original hair color, and hair features. If the girl has tattoos, moles, or other noticeable individual characteristics on her body, preserve them without changes. Do not idealize or replace her appearance with another person.\n\nCreate an ultra-realistic vertical photo 9:16, maximally repeating the composition of the reference. The girl is posing in the open doorway of a light modern apartment, shot almost full-length from a slightly low angle. Her body is positioned sideways to the camera, her back slightly arched, and her hips pushed back. One leg is standing on the floor, the other is bent at the knee and lifted forward. Both hands are on her waist and lower back. Her head is turned over her shoulder towards the camera, her chin slightly lifted, and her gaze confident and calm.\n\nThe girl is wearing a fitted white cropped long-sleeved top with a small print on the chest, revealing a narrow strip of her stomach. The bottom is a short, fluffy black-and-white plaid skirt with a fold, sitting on her waist. She has white high sports socks and white shoes.\n\nThe hairstyle is the same as in the reference, but the hair color is not copied: long straight hair with natural volume, falling down her back, with a light airy messy bangs and separate strands on her forehead. It is necessary to preserve the original hair color of the girl from the uploaded photo.\n\nThe makeup is neat glam: even natural skin, expressive eyebrows, soft brown shadows, thin extended arrows, long eyelashes, light blush, and nude lips.\n\nThe apartment is light and minimalist, with a white open door, gray-beige walls, light wooden floor, and natural daylight. The aesthetic is that of a casual home Instagram photo, with natural skin and body proportions, correct anatomy of hands and feet, realistic clothing fabric, light mobile processing, and maximum photorealism.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 0%"
   }
 ];
