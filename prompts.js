@@ -4120,5 +4120,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "398",
+    "title": "Midnight City Love",
+    "image": "prompt-398.jpg",
+    "positive": "Use the two uploaded photos of the girl and the man as the only sources of their appearance. Create an ultra-realistic night fashion photograph of a mature romantic couple.\nCRITICALLY IMPORTANT — PRESERVATION OF APPEARANCE:\nPreserve the individual facial features of each person as accurately as possible: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, age, skin tone, natural asymmetry, original hair color and structure.\nFor the girl, preserve her long light hair, characteristic facial features, and natural proportions. For the man, preserve his short dark haircut, stubble, masculine facial features, athletic build, and all original tattoos from the source photo, including their placement and design.\nDo not mix faces, do not replace appearance, do not change age, and do not add fictional tattoos.\nCOMPOSITION AND POSE:\nVertical 9:16 frame, romantic night photograph of the couple, taken from a close distance.\nThe girl stands in front, slightly turned towards the camera. The man is directly behind and slightly to the side of her. He is significantly taller, wider in the shoulders, and larger than the girl.\nThe man gently tilts his head towards her hair, almost touching it with his forehead. The girl raises one hand and softly touches his cheek and neck, while the other hand is relaxed on her hip.\nThe man gently wraps one arm around the girl's waist. Their poses are natural, relaxed, conveying tenderness, trust, and romantic closeness.\nCLOTHING:\nThe girl wears an elegant fitted dark blue mini-dress with a delicate shimmering effect and decorative semi-transparent inserts. The dress accentuates her silhouette, maintaining the aesthetics of an expensive evening fashion shoot.\nThe man wears a loose black short-sleeved t-shirt, black pants, and massive watches. The visible tattoos should match the original photo.\nLIGHTING AND ATMOSPHERE:\nNight street, almost black background, several blurred distant lights.\nThe couple is illuminated by a bright direct flash of a smartphone or compact camera. Contrasting light, deep natural shadows, realistic glows on skin and hair.\nThe aesthetics of an expensive spontaneous night photograph, as if the frame was taken by a close friend during an evening walk.\nQUALITY:\nUltra photorealistic, RAW photography, realistic skin pores, authentic facial features, natural skin texture, accurate anatomy, realistic hands and fingers, authentic tattoos, subtle film grain, direct flash photography, cinematic night atmosphere, high detail, 9:16 vertical composition.\nEXCLUDE:\nChanging faces, excessive retouching, plastic skin, cartoonishness, CGI, incorrect anatomy, extra fingers, distorted hands, fictional tattoos, unnatural proportion differences, face blurring, and artificial appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 11%"
   }
 ];
