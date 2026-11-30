@@ -4241,5 +4241,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "409",
+    "title": "Autumn Leaf Serenade",
+    "image": "prompt-409.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color from the original photo. Do not alter the appearance and do not replace the face with another character.\n\nUltra-realistic vertical 9:16 cozy autumn lifestyle photograph, playful candid perspective. A young adult woman sits on a low concrete curb next to a green lawn, densely covered with multicolored fallen autumn leaves — golden, yellow, orange, red, and burgundy.\n\nThe camera is high above the woman and pointed down at a pronounced angle, as if the photographer is standing right in front of her. In the lower part of the frame, a man's hand and part of the sleeve of a dark jacket are visible, stretched out to the woman. The woman looks up directly at the camera and smiles widely and naturally. She stretches out her hand to the photographer and hands him a large, bright red-orange maple leaf. Their fingers are almost touching — this gesture is the main emotional accent of the photograph.\n\nShe sits relaxed, one leg bent closer to her body, the second stretched diagonally. Her free hand is pushed back and rests with her palm on the grass.\n\nShe wears a dark blue cozy oversized sweater with a white thin trim along the neckline and cuffs and a small vintage image of a teddy bear on her chest. Below, she has a short chocolate-brown mini-skirt. On her feet, she wears high, smooth caramel-brown leather knee-high boots and soft white knitted golf socks, slightly visible from the top of the boots.\n\nHer hair is loose, and the color, length, and structure strictly correspond to the original photo, styled in soft, natural waves around her face and shoulders. On her face, she wears small, oval, dark sunglasses with a thin frame. Minimalist gold jewelry — a thin chain with a small round pendant and several rings.\n\nNext to the woman, on the curb, stands a cardboard tray with four take-out coffee cups with white lids, on top of which lie several beautiful red maple leaves. Around, there is a lot of real fallen foliage, individual leaves lying on the asphalt and grass.\n\nWarm, soft autumn sunlight, patchy sunbeams through the trees, natural warm tones, a feeling of a golden autumn day. Cozy fall aesthetic, romantic candid moment, playful couple POV photography, Pinterest autumn mood, realistic fallen leaves, natural skin texture, realistic knitwear and leather, subtle film look, warm autumn color grading, spontaneous Instagram photo, photorealistic, ultra-detailed, natural proportions, 9:16 vertical composition, no CGI, no plastic skin, no excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 35%"
   }
 ];
