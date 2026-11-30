@@ -4065,5 +4065,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 14%"
+  },
+  {
+    "id": "393",
+    "title": "Urban Love Story",
+    "image": "prompt-393.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real facial features of each: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, original hair color and structure. Preserve the beard, stubble, tattoos, moles, and other individual features if they are present. Do not idealize the faces and do not mix the features of the man and the girl - both should be maximally recognizable.\n\nCreate a colorful ultra-realistic photograph of the couple, fully replicating the composition and mood of the reference. Vertical format 9:16, tight portrait frame approximately to the chest, effect of a natural photograph from a smartphone.\n\nThe man is on the left, very close to the girl, mostly visible in profile. He is wearing a dark cap, pulled low over his forehead, a casual gray t-shirt, and a black bag over his shoulder. He is leaning towards the girl and gently kissing her on the forehead/nose area just above the nose. The man's eyes are almost invisible due to the angle and the visor. The position of the head and the closeness of the faces should be preserved as in the reference.\n\nThe girl is on the right and slightly in front of the man. Her face is shot in a 3/4 profile, her head is slightly turned towards him, her eyes are raised upwards and looking at the man, her lips are closed, and her expression is calm and gentle. On her head, she wears a light cotton bandana with a small paisley pattern, tied behind, and her long hair is freely released and lies on her shoulders in natural soft waves. The hair color should be left as in the uploaded photo of the girl, not copied from the reference. She is wearing a white top and a light jacket.\n\nThe background is a simple street setting near a light wall and a dark outbuilding with a wavy roof, slightly blurred and secondary. Natural daylight, soft natural shadows, realistic skin without plastic retouching.\n\nThe photograph must be in color, not black and white or monochrome. Natural color reproduction, slightly muted everyday shades, candid couple photo, intimate lifestyle photography, realistic skin texture, natural anatomy, high detail, maximum photorealism.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 0%"
   }
 ];
