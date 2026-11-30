@@ -4758,5 +4758,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "456",
+    "title": "Cozy Autumn Nights",
+    "image": "prompt-456.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features between themselves, do not idealize and do not change the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic color photograph of the couple, maximally repeating the composition, poses, and atmosphere of the reference. The couple stands on the terrace of a modern dark country house with large panoramic windows, surrounded by forest and late autumn nature. The man is on the right, tall, relaxed, leaning against the wall of the house, the girl is on the left, slightly leaning against him with her shoulder and torso.\n\nThe girl is wearing a loose, voluminous milky-beige sweater with a high collar and wide black trousers with a high waist. In one hand, she is holding a glass of red wine, her second hand is relaxed in her pocket. Her hair is loose; the color and length of her hair should be preserved according to her original photo.\n\nThe man is wearing a black turtleneck, black classic trousers with a brown belt, and a bulky light jacket made of soft textured fabric with a contrasting black pocket. He has a watch on his wrist, no glasses. His hairstyle, hair color, and facial hair should be strictly preserved according to his original photo.\n\nIn front of them sits a small beagle in a cozy light knitted sweater, the man is freely holding its leash. On the floor of the terrace, a large gray-beige woolen blanket is lying carelessly.\n\nSoft natural light of a cloudy autumn day, calm muted palette, cozy luxury countryside aesthetic, light film processing. Vertical format 9:16, realistic skin and clothing textures, natural body proportions, correct anatomy of hands and fingers, high detail, without plastic retouching and changes in appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 0%"
   }
 ];
