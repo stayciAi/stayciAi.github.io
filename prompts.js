@@ -4219,5 +4219,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 25%"
+  },
+  {
+    "id": "407",
+    "title": "Autumn Countryside Elegance",
+    "image": "prompt-407.jpg",
+    "positive": "Use the uploaded photograph as the only source for the woman's appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color from the original photograph. Do not alter the appearance and do not replace the face with another character.\n\nUltra-realistic vertical 9:16 romantic old-money autumn countryside photograph. A young adult woman sits on a vintage wooden garden chair in the middle of a spacious lawn in front of an old English stone mansion with high chimneys, large windows, weathered gray stone, and ivy on the facade. The surroundings are atmospheric late autumn: trees in copper-gold and muted orange foliage, fallen leaves on the grass, and a cloudy gray sky.\n\nThe pose is as close to the reference as possible: the woman sits slightly sideways, her legs elegantly crossed, with a large adult golden retriever of a light creamy color sitting on her lap and partially next to her. The woman gently hugs the dog, holding it by the neck and cheek with one hand and embracing its body with the other. She leans towards the dog and gently touches its head near the muzzle with her lips, creating a warm natural moment of affection. The dog is relaxed, calm, and content.\n\nThe woman wears an elegant dark gray-brown woolen oversize jacket in the English style. Underneath, she has a white classic shirt with a collar and a light creamy knitted waistcoat. Below, she wears a short brown skirt. On her feet, she has milky-creamy thick knitted golf socks, slightly gathered with folds, and high dark olive green rubber boots up to the knee on a flat sole.\n\nThe hair color and thickness strictly match the original photograph, gathered into a loose long side braid. A few soft natural strands are released around the face. No glasses.\n\nOn the armrest of the chair stands a simple ceramic cup of a warm drink. On the grass next to the chair, a large soft dark chocolate leather tote bag without noticeable logos is placed.\n\nIn the background, the majestic old mansion occupies a significant part of the composition, with a well-groomed garden, stone steps, bushes, and autumn trees in front of it. On the grass, there are many individual golden and brown leaves.\n\nSoft overcast autumn daylight, muted earthy palette, dark brown, cream, olive green, weathered stone, and golden foliage, English countryside aesthetic, old money autumn mood, cozy romantic lifestyle photography, Ralph Lauren-inspired editorial atmosphere, realistic dog fur, realistic wool and leather textures, natural skin texture, subtle film grain, slightly desaturated cinematic color grading, authentic candid photography, photorealistic, ultra-detailed, natural anatomy, 9:16 vertical composition, no CGI, no plastic skin, no excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
