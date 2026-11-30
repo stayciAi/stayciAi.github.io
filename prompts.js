@@ -4340,5 +4340,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 100%"
+  },
+  {
+    "id": "418",
+    "title": "Dark Lake Reflections",
+    "image": "prompt-418.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve the real features of his face, head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, age, skin tone, natural asymmetry, original hair color and structure, hairstyle, beard/stubble, and all tattoos if present. Do not alter or idealize his appearance.\n\nCreate an ultra-realistic cinematic photograph of an adult man near a black sports car. He is leaning on the front wing/hood of the car with his hips, his legs crossed at the ankles. His head is bowed, his gaze directed downwards. Both palms are clasped near his face, the man is lighting a cigarette, covering the flame with his hands.\n\nHe is wearing a fully dark outfit: a black fitted t-shirt, a dark bomber jacket, black pants, and leather boots. There are metallic watches on his wrist.\n\nThe location is by a lake in late autumn: wet earth, fallen leaves, bare trees, calm water, and misty mountains in the distance. A gloomy cold day, muted gray-brown hues, soft natural light, deep shadows. The atmosphere is that of an expensive gloomy men's editorial shoot, with a slight film grain, natural skin, realistic reflections on the black car body. A 9:16 vertical frame, full height, correct anatomy of arms and fingers, maximum photorealism, and high detail.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 73%"
   }
 ];
