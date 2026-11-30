@@ -4406,5 +4406,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "424",
+    "title": "Pink Neon Seduction",
+    "image": "prompt-424.jpg",
+    "positive": "Use the uploaded photo of the girl as the only source of her appearance. Strictly preserve the real facial features: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, eye color, and original hair color. Do not change or idealize the appearance, do not replace the face with another person. The girl should be maximally recognizable.\n\nCreate an ultra-realistic atmospheric photo of an adult woman in a bathroom, completely filled with saturated pink-magenta neon light. The shot is wide-angle, from a close distance, and slightly from below, like a spontaneous cheeky shot on camera.\n\nThe girl is leaning forward over a marble sink, resting one hand on the countertop. Her face is next to the curved metal faucet, her head is slightly tilted back, and her tongue is playfully stuck out. A thin vertical stream of water flows freely from the faucet directly down into the sink, just like in the reference. The tongue is located away from the stream of water and DOES NOT touch the water. There is no water or droplets on the tongue, lips, or face. A small distance between the tongue and the stream of water is clearly visible.\n\nShe is wearing a fitted light pink cropped top on thin straps with a deep rounded neckline and a short pink pleated mini-skirt. Her hair retains the original color from the uploaded photo, gathered in a careless high hairstyle, with thin strands hanging freely near her face. The makeup is shining: long eyelashes, shimmering shadows, glossy lips, and natural skin glow.\n\nThere is a little water in the sink with a large amount of glitter and sparkles. On the marble countertop, there are bottles of perfume and cosmetics. On the left, there is a window reflecting the magenta lighting, and on the wall, there is a bright abstract pink neon sign.\n\nVertical format 9:16, wide-angle lens with slight perspective distortion, saturated magenta/pink neon lighting, deep shadows, realistic reflections on water and metal, light film grain, and the aesthetics of night flash/neon photography. Maximum detail of the face, skin, hair, water, and clothing. The stream of water is only from the faucet down into the sink; no contact with water on the tongue, lips, or face. No changes to the appearance, no plastic skin, no excessive retouching, and no anatomical distortions.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 24%"
   }
 ];
