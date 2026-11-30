@@ -4648,5 +4648,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "446",
+    "title": "Urban Gentleman Style",
+    "image": "prompt-446.jpg",
+    "positive": "Without changing the appearance of the man in the photo, the frame captures a man in a relaxed yet purposeful pose, slightly leaning the upper part of his body forward with his hands in the pockets of wide, light-beige pants that loosely fit his legs and end just above his ankles, revealing part of his feet and accentuating his white sneakers with neat laces. The upper part of his body is partially hidden from view, but it's noticeable that he's wearing a warm brown-colored shirt with a soft, velvety texture, slightly lowered and unbuttoned at the collar, creating a casual yet stylish image. His wrist is adorned with a silver accessory, but the details of the watch or bracelet are hidden. The background represents a cozy space with an industrial touch: behind the man, a metal clothes rack with bright red and dark clothing is visible, contrasting with the main calm colors in the frame, and a brown leather sofa in the background creates a warm atmosphere of home interior. The lighting is soft and diffused, with the light falling from above and slightly from the side, playing shadows on the folds of the shirt and pants, giving the snapshot depth and a natural atmosphere of modern urban style. The overall composition is maintained in a calm gamut with an emphasis on natural materials and relaxed behavior of the model. The background and surroundings remain slightly blurred, creating a cinematic depth of the scene, in which the technical details of the fabric, light and shade, and textures are highlighted with high accuracy, emphasizing the organic and stylish nature of each element. The entire image is imbued with a balanced harmony between everydayness and stylized elegance, creating a sense of modern urban mood, photorealistic image, high texture detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 2%"
   }
 ];
