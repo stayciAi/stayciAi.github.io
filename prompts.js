@@ -4714,5 +4714,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "452",
+    "title": "Golden Hour Passion",
+    "image": "prompt-452.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not change or idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic color photograph of the couple, maximally repeating the pose, composition, and angle of the reference. The man stands in front of a large black SUV and holds the girl in his arms. The girl wraps her legs around his waist, presses tightly against him, and hugs him with her arms around his neck and shoulders. The man confidently supports her with one hand under her buttocks and hips, and with the other holds her waist. The couple passionately kisses.\n\nThe girl wears a fitted black mini-dress without sleeves with a belt at the waist and black sports sneakers. Her hair is long, loose, and styled in soft waves; the color and length of the hair should be strictly preserved according to her original photo. Neat manicure and thin bracelet.\n\nThe man wears a fitted black T-shirt, light blue jeans shorts with raw edges, a watch, and black sneakers. His physique, hairstyle, hair color, and facial hair should be preserved according to his original photo.\n\nIn the background, a large glossy black SUV with tinted windows. The warm light of the golden hour beautifully illuminates the skin and hair, soft sun highlights, the background is slightly blurred, shallow depth of field. Vertical format 9:16, sensual couple photography, natural body proportions, anatomically correct position of hands, fingers, and feet, realistic skin and clothing textures, high detail, without plastic retouching and changing appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 25%"
   }
 ];
