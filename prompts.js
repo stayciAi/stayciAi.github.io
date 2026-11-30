@@ -4450,5 +4450,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 14%"
+  },
+  {
+    "id": "428",
+    "title": "Tropical Cafe Luxe",
+    "image": "prompt-428.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve the real facial features: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, eye color, and original hair color. Do not change the appearance, do not idealize the face, and do not replace it with another person. The man should remain maximally recognizable. Do not add glasses. Do not add tattoos - preserve only those that are actually present in the original photo of the man.\n\nCreate an ultra-realistic male lifestyle fashion photograph in the atmosphere of a stylish tropical cafe. The man sits at a small dark round table among large green tropical plants and palm leaves. In the background, there is dense greenery, decorative hanging lamps, and a cozy modern interior.\n\nThe man has an athletic, powerful build with broad shoulders and developed arms. He wears a fitted dark gray graphite sweater with long sleeves and black pants. On his wrist, there are massive gold watches. Without sunglasses or any other glasses - his eyes and face are fully open.\n\nThe pose precisely conveys the mood of the reference: the man sits sideways to the camera, slightly leaning his body forward over the table, with his elbows close to the tabletop. In one hand, he holds a black smartphone and calmly looks at its screen, his other hand is next to the phone. The expression on his face is serious, confident, and relaxed.\n\nOn the table, there is a black case/wallet and a car key, next to which stands a low transparent glass with water, ice, and a lemon slice. Natural daylight softly passes through the greenery, highlighting the skin, the texture of the sweater, and the muscles of the arms.\n\nVertical photograph 9:16, realistic shooting on a premium smartphone, natural perspective, light depth of field, high detail of skin and hair, natural shadows, a bit of casual Instagram aesthetic. Without plastic skin, without excessive retouching, without changing the face, without glasses, without extra fingers and anatomical distortions.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
