@@ -4747,5 +4747,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "455",
+    "title": "Urban City Love",
+    "image": "prompt-455.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not change or idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic vertical collage from two consecutive color photographs, placed one above the other, like two moments of one romantic shoot. Maximize the repetition of the composition, angle, and poses of the reference.\n\nThe couple stands very close to each other on a city street near an elegant historic building. The girl is on the left, the man is on the right, noticeably taller than her. They gently look into each other's eyes. In the top frame, the girl smiles widely and naturally at the man, slightly lifting her face. In the bottom frame, her expression becomes more tender and calm, she looks him straight in the eye and slightly touches the area of his neck/collar with her hand. The man is turned towards the girl in both frames.\n\nThe girl wears a bulky milk-white knitted sweater with a high free neckline and golden earrings. Her hair is smoothly gathered in a high long ponytail; the hair color is strictly preserved according to the original photo. She holds a small paper coffee cup with a black lid in her hands.\n\nThe man wears a black turtleneck and an elegant woolen coat of a muted gray-beige shade. His hairstyle, hair color, and facial hair are strictly preserved according to his original photo.\n\nSoft overcast daytime light, cool autumn atmosphere, natural skin, slight blur of architecture in the background, shallow depth of field, cinematic romantic street photography. Format 9:16, high detail, correct anatomy of hands and fingers, without plastic retouching and changing appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
