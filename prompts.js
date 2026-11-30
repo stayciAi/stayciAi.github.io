@@ -4230,5 +4230,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "408",
+    "title": "Cozy Autumn Chic",
+    "image": "prompt-408.jpg",
+    "positive": "Use the uploaded photo as the only source of the woman's appearance. Strictly preserve the real features of the face, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color from the original photo. Do not change the appearance, do not idealize the face, and do not replace it with another character.\n\nUltra-realistic vertical 9:16 cozy autumn street-style photograph. A young adult woman sits on a stone step directly in front of a large dark graphite vintage entrance door of a European house. The door is high, with a decorative forged metal insert, a brass handle, and classic architectural details. The frame is shot almost frontally, slightly from above, with the woman located in the center of the composition.\n\nShe sits relaxed, with her legs crossed one over the other, her body slightly turned, and her head coquettishly tilted to the side. Her gaze is directed straight at the camera, her lips are closed, and a slight soft smile is on her face. In one hand, she holds small dark brown sunglasses by the temple, and in the other, a small paper coffee cup with a black lid.\n\nThe woman wears an elegant long chocolate-brown woolen oversize coat, open in front, and under it, a fitted dark chocolate turtleneck. On her legs, she has thin semi-transparent black tights. The image is maintained in a warm expensive autumn chocolate color scheme. Small golden ring earrings.\n\nHer hair is long, thick, and voluminous, with a hair color that strictly corresponds to the original photo of the woman. The hairstyle is large natural soft waves with a lot of volume at the roots, lush strands freely framing the face and falling on the shoulders and chest, with a slightly careless luxury blowout.\n\nA calm atmosphere of a cool European autumn morning: stone steps, old facade, dark door, muted natural daylight. Warm chocolate-brown autumn palette, cozy European street aesthetic, quiet luxury, candid Instagram fashion photography, soft overcast daylight, realistic skin texture, detailed wool fabric, natural hair strands, subtle film grain, 35mm lens look, shallow depth of field, photorealistic, ultra-detailed, natural body proportions, no CGI, no plastic skin, no excessive retouching, vertical 9:16.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
