@@ -4472,5 +4472,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "430",
+    "title": "Midnight Motorcycle Muse",
+    "image": "prompt-430.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, body type, and original hair color. Do not change or mix their appearance.\n\nCreate an ultra-realistic sensual photograph of the couple on a motorcycle, maximally accurately repeating the composition and poses of the reference. Format 9:16.\n\nThe girl lies on her back along the seat and gas tank of a large dark motorcycle, her head slightly tilted back near the handlebars, her neck exposed, her gaze directed upwards. One hand lies relaxed near her chest, the other is lowered along her body. She is wearing a light, pale dress with a small dark polka dot pattern, with semi-transparent long sleeves and a softly gathered neckline.\n\nThe man leans over the girl with almost his entire body, supporting her with one hand at the waist and gently kissing the area of her neck under the chin. He is wearing a simple, loose black t-shirt and dark pants. The couple's pose is close, romantic, and passionate, but natural.\n\nThe motorcycle occupies a significant part of the frame: the massive dark tank, engine, frame, and handlebars are well distinguishable. The shooting takes place outdoors on a neutral sandy-gray surface. The camera is positioned slightly from above and to the side, so that the faces, body positions, and motorcycle are all well readable.\n\nSoft, overcast evening light, muted, slightly cool tones, deep shadows, shallow depth of field, and a slight film grain. Cinematic editorial photography, natural skin texture, without excessive retouching and artificial gloss.\n\nPreserve tattoos, piercings, beards, mustaches, jewelry, and other individual characteristics only according to the original photos of each person, do not copy them from the reference. Realistic anatomy, correct hands and fingers, natural interaction of bodies with the motorcycle, without deformations, without changing faces, without text and watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
