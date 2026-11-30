@@ -4692,5 +4692,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 19%"
+  },
+  {
+    "id": "450",
+    "title": "Rainy City Love",
+    "image": "prompt-450.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not change or idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic color photograph of the couple, maximally repeating the pose, composition, and atmosphere of the reference. A rainy day on a busy city street among high-rise buildings. The man stands on the left and holds a large transparent umbrella over them. The girl on the right is tightly pressed against him, puts her head on his chest, and happily smiles at the camera. The man slightly tilts his head and gently kisses her on the forehead.\n\nThe man wears a fitted dark brown long-sleeved shirt and loose blue jeans, with a small brown bag over his shoulder. No glasses. Haircut, hair color, and facial hair are preserved according to his original photo.\n\nThe girl wears a shortened voluminous black leather jacket, a black top, and loose blue jeans with a low rise. One hand is relaxed in her pocket. Large hoop earrings. Hair is gathered back into a casual bun with natural strands framing her face; hair color is strictly preserved according to her original photo. No glasses.\n\nA large transparent umbrella with visible raindrops. In the background, a wet city street, metropolis architecture, parking meters, and a large bright orange road sign above the couple. Overcast natural light, slightly humid atmosphere after rain, realistic smartphone street photography, light film processing.\n\nVertical format 9:16, natural body proportions, correct anatomy of hands and fingers, realistic skin, hair, and clothing, high detail, without plastic retouching and changes to appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
