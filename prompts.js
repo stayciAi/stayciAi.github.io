@@ -4483,5 +4483,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "431",
+    "title": "Soft Focus Romance",
+    "image": "prompt-431.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, body type, and original hair color. Do not mix or alter their appearance.\n\nCreate an ultra-realistic romantic selfie of the couple in close-up, exactly replicating the composition, poses, and angle of the reference. The photo format is 4:5, vertical.\n\nThe girl is on the right and closer to the camera, looking directly into the lens with a soft confident expression and a barely noticeable smile. The man is on the left, very close to her, his head tilted down towards her chest and shoulder, his gaze lowered. With one hand, he slightly holds the edge of her top in the décolletage area. The frame is tight and intimate, showing faces, shoulders, and the upper part of their bodies.\n\nThe girl is wearing a light beige-creamy fitted top with a deep rounded décolletage and thin straps. Around her neck is a thin metal chain. Her hair is long, loose, and styled in large soft waves - the color, length, and structure of the hair should be preserved according to the original photo of the girl. The man is wearing dark clothing.\n\nThe photo is taken outdoors during the golden hour: warm orange-golden sunlight falls on their faces and skin, the background is strongly blurred, with a blue sky and light architecture in the distance. The effect is that of a natural smartphone shot, with soft depth of field, natural skin texture, and no plastic retouching.\n\nTattoos, beards, piercings, jewelry, and other individual features should be preserved only according to the original photos of each person, not copied from the reference. Realistic anatomy of hands and fingers, natural proportions.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
