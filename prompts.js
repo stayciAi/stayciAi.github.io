@@ -4527,5 +4527,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 21%"
+  },
+  {
+    "id": "435",
+    "title": "Moonlight Fashion Dream",
+    "image": "prompt-435.jpg",
+    "positive": "No translation is needed as the provided text is already in English.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 9%"
   }
 ];
