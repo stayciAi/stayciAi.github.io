@@ -4791,5 +4791,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "459",
+    "title": "Vegas Wedding Kiss",
+    "image": "prompt-459.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features and do not idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic bright photo of the newlyweds in a casino, maximally repeating the composition, poses, and atmosphere of the reference. Vertical format 3:4.\n\nThe man sits in a chair in front of a row of bright slot machines, the girl sits on his lap facing him. They passionately kiss. The girl hugs the man's neck and gently holds his face with both hands, with a noticeable wedding ring on her finger. The man holds the girl tightly around the waist and hips with one hand. Preserve the natural close seating of the bodies and the position of the hands as in the reference.\n\nThe man wears an elegant black classic suit. The girl wears a short white wedding dress without straps with a voluminous skirt and a light semi-transparent white veil, falling down her hair and back. She has white high-heeled shoes on her feet. Strictly preserve the color, length, and structure of both of their hair according to the original photos.\n\nIn the background, there are large vintage slot machines with bright green, gold, red, and multicolored screens, numbers, and glowing elements. The atmosphere is that of a spontaneous wedding in Las Vegas. Direct camera flash, saturated colors, a slight film photography effect, a slightly chaotic candid composition, realistic skin and fabrics, natural anatomy of hands and feet, without excessive retouching and artificial gloss.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
