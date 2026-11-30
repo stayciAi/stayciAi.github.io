@@ -4417,5 +4417,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 24%"
+  },
+  {
+    "id": "425",
+    "title": "Starry Night Embrace",
+    "image": "prompt-425.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real facial features of each: the shape of the head and face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, age, skin tone, and natural asymmetry. Preserve the original color, length, and structure of the hair, the man's beard/stubble, tattoos, moles, and other individual features, if any. Do not mix their features and do not idealize the faces - both should remain maximally recognizable.\n\nCreate an ultra-realistic, colorful, cinematic night photo of the couple, maximally accurately repeating the composition, poses, and angle of the reference. Vertical format 9:16, the couple in full height/almost full height against the background of a huge starry sky.\n\nThe man is sitting on the hood of a black sports car, the girl is sitting on top of him on his knees, turned to him with her face. Their bodies are tightly pressed against each other, their faces are literally a few centimeters apart, their noses almost touching, creating a moment just before a kiss. The man is holding the girl tightly around the waist and hip with one hand, and the other is next to her leg. The girl is hugging the man around the neck, touching the back of his head with one hand.\n\nThe man is wearing a white linen shirt with rolled-up sleeves, unbuttoned on his chest, and white pants. On his wrist, there are massive watches and bracelets.\n\nThe girl is wearing a long, flowing white dress with an open back, thin straps, and open sides, the fabric softly draping around her figure and a long train flowing down from the hood of the car. One of her legs is stretched along the hood, the other is bent around the man. Bare feet or maximally inconspicuous shoes.\n\nThe girl's hair is very long, loose, and naturally flowing down her back almost to her hips. Preserve the original color and structure of the girl's hair from her uploaded photo, do not copy the appearance of the woman from the reference.\n\nThe main focus of the background is an incredibly deep night sky, completely strewn with thousands of stars, with a bright strip of the Milky Way passing vertically through the center of the frame. No city lights and buildings - only a dark night landscape, a starry sky, and a black car with soft light reflections on the body.\n\nThe lighting is very muted and cinematic: soft warm light barely illuminates the couple's skin and white clothing, the faces remain slightly in the shade. Deep black shadows, romantic night atmosphere, realistic skin texture, natural anatomy, subtle motion softness, cinematic astrophotography, realistic Milky Way, soft film grain, high detail, and maximum photorealism. The photo must be in color, not black and white.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
