@@ -4384,5 +4384,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 53%"
+  },
+  {
+    "id": "422",
+    "title": "Rainy Parisian Chic",
+    "image": "prompt-422.jpg",
+    "positive": "Create an ultra-photorealistic vertical 9:16 rainy autumn Paris fashion photograph, shot entirely as a mirror reflection in a large street-side mirror covered with realistic raindrops and thin trails of water. Behind the reflection is an elegant Parisian street with classic cream Haussmann buildings, wrought-iron balconies, wet pavement and parked cars fading softly into the rainy background.\n\nPreserve the exact pose and composition of the reference: one adult woman is sitting/crouching elegantly in front of the mirror with one knee raised higher than the other. She holds a large black umbrella open directly above her head with one hand, while her other hand holds a smartphone vertically in front of her as she takes a mirror selfie. The phone must not cover her entire face. Natural feminine proportions and relaxed confident posture.\n\nShe wears a fitted camel-beige belted trench-style mini coat, tightly shaped at the waist with double-breasted buttons, structured shoulders and utility details. The short hem reveals sheer black tights. Add fitted black leather gloves and elegant black knee-high boots. Sophisticated Parisian rainy-day styling.\n\nHer hair is long, smooth and softly styled, falling naturally around her shoulders. Keep the natural hair color from the uploaded identity/reference photo; do not change it. She wears oversized dark rectangular sunglasses. Refined nude makeup, softly defined lips and realistic skin texture.\n\nMake the rain highly visible: numerous droplets falling through the air, water beading across the black umbrella, hundreds of sharp raindrops on the mirror surface, thin streams of water running downward, glossy reflections and shallow puddles across the pavement. The street should feel genuinely wet and chilly.\n\nAdd a subtle late-autumn atmosphere with scattered wet golden-brown and copper leaves stuck to the pavement and gathered near the curb. Muted beige architecture, charcoal sky, black accessories and warm camel clothing create an elegant contrast.\n\nMoody overcast daylight, cinematic rainy Paris atmosphere, quiet-luxury street style, realistic wet surfaces and reflections, subtle film grain, natural smartphone-photo aesthetic, slightly imperfect candid framing, high detail, strict vertical 9:16, ultra-photorealistic, no CGI look.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
