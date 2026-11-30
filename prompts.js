@@ -4593,5 +4593,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "441",
+    "title": "Evening Cafe Moment",
+    "image": "prompt-441.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, body type, and original hair color. Do not change or mix their appearance.\n\nCreate an ultra-realistic pair photo collage from two frames, arranged vertically one above the other, like in the reference. The format is 9:16. Both shots are taken in the evening in the same cozy cafe through a large mirror opposite the table.\n\nThe top frame is the man. He sits at a wooden table and takes a selfie in the mirror with his smartphone, holding the phone with one hand at about face level. With his second hand, he brings a piece of pizza to his mouth and takes a bite at that moment. He wears a dark gray loose hoodie with the hood on his head and a black knitted beanie. In front of him on the table, there is a wooden board with food.\n\nThe bottom frame is the girl. She sits in the same place and also takes a mirror selfie with her smartphone with one hand. With her second hand, she holds a piece of pizza to her lips and playfully takes a bite. She wears a black fitted top on thin straps, jewelry on her neck and arms. Her hair is loose, and a stylish bandana is tied over her hair; preserve the real color, length, and structure of her hair according to the original photo of the girl.\n\nThe interior of the cafe is the same in both frames: warm brown leather sofas, wooden tables, large mirror surfaces, burgundy window frames, soft ceiling lamps, and evening lights behind the glass.\n\nThe frames should look like live phone photos of a couple from an evening date: a bit casual composition, natural poses, warm restaurant light, natural skin, slight grain, and minimal processing. Preserve tattoos, piercings, and individual details only if they are present in the original photos of each person. Do not transfer appearance or features from the reference. Without changing faces, deforming hands and fingers, extra limbs, text, and watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 35%"
   }
 ];
