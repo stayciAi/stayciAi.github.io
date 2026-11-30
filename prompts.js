@@ -4153,5 +4153,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 13%"
+  },
+  {
+    "id": "401",
+    "title": "Silent Intimate Moments",
+    "image": "prompt-401.jpg",
+    "positive": "Use the uploaded photo of the girl as the only source of her appearance. Strictly preserve the real facial features: head shape, oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not change or idealize the face. The girl in all three frames should be the same person and as recognizable as possible.\n\nCreate an ultra-realistic vertical black-and-white photo collage 9:16 from three horizontal frames, placed one under the other without large gaps. Domestic sensual photography in front of dark wooden closet doors with decorative round elements.\n\nThe girl is wearing a black soft knit sweater with a very wide neckline, carelessly slipped off her shoulders, revealing her collarbones and the top of her décolletage. Around her neck is a thin chain with a small pendant. Her long thick hair is styled naturally and voluminously, thrown mostly to one side, with some hair covering half of her face. Preserve the original hair color of the girl, despite the black-and-white processing.\n\nTop frame: the girl looks directly at the camera, her head slightly tilted, with hair covering part of one eye. With one hand, she holds the edge of the slipped sweater near her shoulder, and with the other near her breast. Soft confident expression, a slight half-smile.\n\nMiddle frame: the girl has slightly thrown back her head and looks up to the side. Her hair again passes over one side of her face, her lips are slightly parted, and her shoulders are open. The frame is cut off at the chest level, with a natural relaxed pose.\n\nBottom frame: the camera is positioned slightly lower, the girl looks forward with her chin slightly raised. Her long hair falls over her shoulder and chest, and the sweater remains slipped off her shoulder. The frame is cut off at approximately the chest level, as in the reference.\n\nSoft glam makeup: expressive eyebrows, neat arrows, long eyelashes, light smoky shadows, delicate contouring, and voluminous natural lips. Soft diffused light, moderate contrast, slight film grain, vintage monochrome processing. Realistic skin and hair, correct anatomy of hands, without deformations. The aesthetics of an intimate home fashion photo shoot, with a maximally accurate composition of the three frames as in the reference, professional photo-realism.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 28%"
   }
 ];
