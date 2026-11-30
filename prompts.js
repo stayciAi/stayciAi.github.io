@@ -4780,5 +4780,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "458",
+    "title": "Autumn Love Story",
+    "image": "prompt-458.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the only sources of their appearance. For each person, strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color. Do not mix their appearance with each other, do not change the faces, and do not replace them with other characters.\n\nCreate an ultra-realistic autumn photo of the couple in a 4:5 format, fully replicating the mood, pose, and composition of the reference. The couple sits very close to each other on an old wooden bench in an autumn city park. The girl sits on the left, slightly turned towards the man, one leg bent and placed next to him. She smiles widely and naturally, her eyes slightly narrowed from the smile. The man sits on the right, his body turned towards the girl, gently kissing her cheek, with one arm embracing her shoulders; his second hand lies relaxed on the back of the bench. Between them, there is a natural warm contact and a feeling of a real casual shot of a loving couple.\n\nBoth wear free black oversized rock-style t-shirts with vintage graphic prints, loose black pants, and black baseball caps worn with the visor backwards. The man has a thin silver chain. The clothes look slightly careless and natural, with a casual 90s/2000s aesthetic.\n\nAround them is a cozy autumn park: huge old trees with partially yellowed foliage, a path, wooden benches, and fallen golden and brown leaves on the ground. Soft warm daytime sun shines through the branches, creating spots of light and gentle natural shadows.\n\nCandid couple photography, nostalgic early-2000s film aesthetic, slightly warm muted colors, subtle film grain, realistic skin texture, natural anatomy, authentic emotions, casual snapshot, soft sunlight, slight vintage camera softness, 35mm lens look, photorealistic, no CGI, no plastic skin, no excessive retouching, no text, no watermark, 4:5.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
