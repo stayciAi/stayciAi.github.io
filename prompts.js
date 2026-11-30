@@ -4703,5 +4703,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "451",
+    "title": "Midnight Corset Embrace",
+    "image": "prompt-451.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic photo of the couple, maximally repeating the composition, poses, and mood of the reference. Vertical format 2:3.\n\nThe man is sitting deep on a vintage sofa of a mustard-golden color. He is wearing a completely black outfit: a black jacket, shirt, and pants. The girl is half-lying across his knees, her body slightly turned towards the camera. She is wearing a white fitted corset dress without straps, decorated with small silver crystals. The color, length, and structure of both of their hair should be strictly preserved according to the original photos.\n\nThe man is embracing the girl with one hand around her shoulders, looking slightly up and to the side with a slight self-assured smile. The girl is looking up at him from below, gently holding his face with the palm of her hand on his chin and cheek, her fingers naturally placed along the line of his jaw. There is a playful romantic closeness between them.\n\nIn the background, there are vintage beige-golden wallpapers with a repeating classic ornament. The shot is taken from a close distance, with a bright direct camera flash, slightly overexposed skin, deep shadows, and the aesthetics of a spontaneous evening photo from the early 2000s, with a slight film grain. Natural skin, realistic fabrics, correct anatomy of hands and fingers, without excessive retouching and artificial gloss.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
