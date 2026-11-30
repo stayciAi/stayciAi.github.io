@@ -4362,5 +4362,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 65%"
+  },
+  {
+    "id": "420",
+    "title": "Vibrant Urban Duo",
+    "image": "prompt-420.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real individual features of each: head shape, face oval, eyes and their color, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their appearance between themselves, do not change or idealize the faces. The man and the girl should be maximally recognizable as people from the uploaded photos.\n\nCreate an ultra-realistic vertical paired selfie 9:16, maximally repeating the composition and mood of the reference. The camera is very close, wide-angle, the girl is on the left, the man is on the right, they are leaning towards each other and looking straight into the lens.\n\nOn the girl's face, forehead, neck, and upper chest, small multicolored square and round rhinestones - pink, red, blue, green, yellow, and silver - are chaotically glued. The same multicolored rhinestones are located on the man's face and forehead. The rhinestones look physically realistic, reflect light, and have volume.\n\nThe girl is wearing a white feminine top with thin straps and lace trim, a thin gold chain. Her hair is long, loose, straight; the hair color is strictly preserved from her original photo. The man is wearing a loose beige t-shirt and a black bag over his shoulder; his hairstyle, facial hair, and hair color are preserved according to his original photo. No hat, if it's not on the original photo of the man.\n\nBoth are wearing stylish narrow white glasses with rectangular lenses. The girl is holding a large transparent plastic cup with a cold light green drink, ice, lid, and straw in front of the camera; a second similar cup is standing in front of the man. There are also several multicolored rhinestones on the cups. On the table lies a modern smartphone with three cameras.\n\nNatural daylight, a modern cafe with a large glass window, a reflection of the blue sky and clouds in the background. A slight effect of a photo taken with a smartphone, realistic skin with pores and natural texture, a small wide-angle perspective, high detail, lively casual Instagram aesthetic. No doll effect, plastic skin, face changes, extra people, deformed hands or fingers.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
