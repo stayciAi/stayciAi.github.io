@@ -4582,5 +4582,16 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "440",
+    "title": "Soft Morning Portrait",
+    "image": "prompt-440.jpg",
+    "positive": "Use the uploaded photo of the girl as the only source of her appearance. Strictly preserve the real features of her face, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, body type, hair color, length, and structure. Do not change her appearance and proportions.\n\nCreate an ultra-realistic home mirror selfie, maximally repeating the pose, composition, and atmosphere of the reference. Vertical format 3:4.\n\nThe girl is sitting on a gray carpet on her knees, her legs widely bent to the sides, with a small white plush toy lying between her legs. With one hand, she is leaning on the floor, and with the other, she is holding a black smartphone in front of her and taking a photo in a large mirror. Her gaze is directed at the phone screen, and her lips are slightly pursed in a soft \"kiss\".\n\nShe is wearing a white satin cropped top without straps with a small image of a fawn in the center, over which is a light white lace bolero with long semi-transparent sleeves and ties. Gray tight velvety pants with a high waist, white socks.\n\nA bright modern bedroom: white walls, gray carpet, a bed with a gray blanket, white dressers, and small decorative items in the background. Soft daytime light, clean light color correction, natural skin, realistic hair and fabric texture, the effect of an ordinary high-quality smartphone photo. Without changing the face, excessive retouching, body deformations, extra fingers and limbs, text, and watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
