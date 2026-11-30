@@ -4604,5 +4604,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 35%"
+  },
+  {
+    "id": "442",
+    "title": "Luxury Drive Mode",
+    "image": "prompt-442.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve the real facial features: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, eye color, and original hair color. Do not change or idealize the appearance, do not replace the face with another person. The man should be maximally recognizable. Without glasses. Do not add tattoos - preserve only those that are actually present in the original photo of the man.\n\nCreate an ultra-realistic lifestyle fashion photo of an adult man with a sporty, powerful build behind the wheel of a luxurious black Mercedes-Benz G-Class. The frame is shot from inside the car from the side of the front passenger seat, with a clear view of the driver, steering wheel, central console, part of the door panel, ceiling, and panoramic roof.\n\nThe man is sitting relaxed in the driver's seat. He is wearing a completely black sports suit: a fitted zip-up jacket with a high collar and black pants. His right hand is stretched forward and lies on top of the steering wheel, his left hand is relaxed near his thigh. The body is slightly reclined, the head is slightly turned towards the road, the gaze is serious and calm. The eyes are fully open and clearly visible, without glasses.\n\nOn his wrist, there are metal watches and several minimalist bracelets. The interior of the car has black leather, carbon elements, and expensive modern trim. On the central console, there is a smartphone and a car key. Outside the side window, there is a softly blurred city background.\n\nVertical format 9:16, natural daylight from the window and panoramic roof, slightly muted contrast color correction, expensive masculine luxury aesthetic, realistic camera/smartphone shooting, light film grain, natural skin and hair, high detail, natural body proportions. Without glasses, without changing the face, without extra tattoos, without plastic skin and anatomical distortions.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
