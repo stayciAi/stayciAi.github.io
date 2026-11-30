@@ -4736,5 +4736,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "454",
+    "title": "Rainy Night Seduction",
+    "image": "prompt-454.jpg",
+    "positive": "Use the uploaded photos of the man and the girl as the only source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, and original hair color. Do not mix their features, do not idealize the faces. Both should be maximally recognizable.\n\nCreate an ultra-realistic atmospheric photograph of the couple in the rain, maximally repeating the composition and pose of the reference. Vertical format 2:3.\n\nThe couple stands close together in front of the hood of a black premium sedan. The man is slightly behind and to the left of the girl, leaning towards her and passionately kissing her on the lips. One of his hands is around the girl's waist and lies on the lower part of her stomach. The girl slightly tilts her head towards the kiss, with one hand touching the man's chest, and the other hand relaxed on top of his hand. The pose is natural, tight, and romantic.\n\nThe man is wearing a black shirt with an unbuttoned collar and gray classic trousers. The girl is wearing a short, fitted white dress on thin straps and a free, dark gray men's jacket over it. Both have hair that is wet from the rain, but the original color, length, and structure of the hair should be strictly preserved according to the uploaded photos.\n\nThere are realistic raindrops visible on the car body, clothing, and hair. In the background, there is a blurred water, dark silhouettes of trees, and a distant cityscape. A gloomy evening, muted warm-gray light after sunset, light fog, cinematic shallow depth of field, soft film grain. Moody romantic photography, natural skin, realistic wet fabrics, natural body proportions, and correct hand anatomy, without excessive retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
