@@ -4494,5 +4494,16 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "432",
+    "title": "Golden Hour Embrace",
+    "image": "prompt-432.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the only sources of their appearance. For each, strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, age, skin tone, and real hair color. Do not mix their appearance with each other, do not change the faces, and do not replace them with other people.\n\nCreate an ultra-realistic romantic autumn photo of the couple in a 9:16 format, repeating the composition and mood of the reference. The couple stands very close to each other in the middle of a dense autumn forest under a large transparent umbrella. The man is on the left, the girl is on the right. They are turned to each other in profile and gently kiss on the lips. The man holds the white curved handle of the umbrella with one hand in front of him, and with the other, he hugs the girl around the waist. The girl presses against him, one hand lies on his chest and shoulder.\n\nThe man is dressed in an elegant long black woolen coat over a black turtleneck. The girl wears a long fitted black coat with a belt, emphasizing her silhouette. The couple's image is completely in black and beautifully contrasts with the golden autumn.\n\nThe transparent dome of the umbrella is covered with small droplets after the rain, and on top of it, real yellow, golden, and orange maple leaves lie. A few leaves are smoothly falling around the couple at the moment of shooting. On the ground, there is a dense carpet of wet autumn leaves.\n\nIn the background, there is a dense forest with high dark trunks and rich golden-yellow, amber, and orange foliage. Soft diffused light of a cloudy autumn day, humid air, light haze between the trees, and a saturated romantic atmosphere of late autumn.\n\nCinematic autumn couple photography, intimate romantic moment, transparent umbrella with raindrops and maple leaves, warm golden foliage, realistic wet leaves, natural skin texture, realistic hair strands, soft background bokeh, shallow depth of field, 50mm lens look, warm cinematic color grading, subtle film grain, photorealistic, ultra-detailed, natural anatomy, no CGI, no plastic skin, no excessive retouching, vertical 9:16.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
