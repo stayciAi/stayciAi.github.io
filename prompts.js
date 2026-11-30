@@ -4637,5 +4637,16 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "445",
+    "title": "Midnight Unicorn Muse",
+    "image": "prompt-445.jpg",
+    "positive": "Use the uploaded photo of the man as the only source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the man's appearance from the reference and do not add tattoos that are not present in his original photo.\n\nCreate a photorealistic provocative home shot based on the composition of the reference. The man is half-lying on the bed, shot frontally to about the hips. Both arms are thrown back behind his head, elbows wide apart to the sides, the pose is maximally relaxed and confident. He looks straight into the camera and slightly sticks out his tongue.\n\nThe man is wearing a fitted black t-shirt and black jeans. Preserve the naturally athletic male physique: broad shoulders, large arms, and chest, without artificially increasing the muscles.\n\nThe bed is decorated in a deliberately contrasting and playful way: light bedding with a print of small unicorns, around the man lie large soft plush unicorns in pastel shades - creamy, pale pink, and lilac. Behind the bed is a high dark wooden panel made of deep reddish-brown wood.\n\nThe lighting is muted, cinematic: cold soft light from the front and warm amber accents from the side, deep natural shadows, intimate evening atmosphere. Realistic photography, natural texture of skin, fabric, and plush, high detail, light film processing. Without piercing the tongue if it is not present in the original photo of the man, without changing the face, hair, beard, and individual characteristics.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
