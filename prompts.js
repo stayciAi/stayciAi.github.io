@@ -4824,5 +4824,60 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "462",
+    "title": "Mediterranean Drive Aesthetic",
+    "image": "prompt-462.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, and natural asymmetry. The color, length, and hairstyle of the hair must be strictly as in the original photo. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic lifestyle shot: the man is sitting behind the wheel of a black compact convertible with the top down, turning his torso toward the camera. One hand rests relaxed on top of the steering wheel, the other is near his hip. His gaze is directed straight into the camera, with a calm and confident expression.\n\nHe is wearing a loose black long-sleeved shirt and white loose shorts, with minimalist silver bracelets on his wrists. The car interior is black leather, with the steering wheel, dashboard, round vents, and center console clearly visible.\n\nSurrounding him is picturesque Mediterranean nature: tall pine trees, lush greenery, and water in the background. Soft warm daylight, natural tones, a light film aesthetic, expensive casual lifestyle photography, realistic skin and materials, high detail.\n\nNegative prompt: different face, changed hairstyle, foreign tattoos, plastic skin, excessive retouching, CGI, deformed hands, extra fingers, distorted car, text, logos, watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "463",
+    "title": "Urban Edge Athlete",
+    "image": "prompt-463.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, and natural asymmetry. The color, length, and hairstyle of the hair must be strictly as in the original photo. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic hip-up sports fashion portrait of the man. He is standing in front of a metal chain-link fence, leaning slightly against it. He is wearing a black oversized zip-up hoodie with the hood up, completely unzipped in the front, revealing his bare chest, abs, and V-line, and loose black low-rise sweatpants.\n\nWith one hand, the man holds a large black basketball on his shoulder behind his head, elbow raised upward; the other hand is relaxed at his side. His gaze is directed at the camera, with a confident and slightly bold expression.\n\nIndustrial sports location, metal mesh and gray structures in the background. Harsh directional lighting emphasizes the definition of the chest, abs, and arms, with skin slightly glistening. Dark masculine editorial aesthetic, high contrast, deep black tones, realistic skin and fabric, high detail.\n\nNegative prompt: different face, altered hair, foreign tattoos, excessively hypertrophied body, plastic skin, CGI, deformed hands, extra fingers, distorted ball, text, logos, watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "464",
+    "title": "Shadowed Mirror Physique",
+    "image": "prompt-464.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, and natural asymmetry. The color, length, and hairstyle of the hair must be strictly as in the original photo. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic mirror selfie in a dark, modern bathroom or locker room. The man is standing in front of a large mirror, holding a smartphone at chest level with one hand, looking at the screen with his head slightly tilted down. With his other hand, he is lifting a black T-shirt, fully revealing his chest, abdomen, and pronounced abdominal definition.\n\nAthletic muscular build, broad shoulders, strong arms, narrow waist, and naturally defined abs. He is wearing a black T-shirt, loose short sports shorts with a black and gray abstract print over black compression leggings, and a thin silver chain.\n\nThe background consists of large dark gray stone tiles; the edge of a white sink is visible at the bottom of the frame. Muted warm overhead lighting creates deep shadows and emphasizes the body's definition. Moody gym aesthetic, natural skin, slight post-workout sheen, realistic amateur smartphone photography, high detail.\n\nNegative prompt: different face, changing hair or beard, foreign tattoos, excessively hypertrophied muscles, plastic skin, deformed hands, extra fingers, distorted smartphone, CGI, text, logos, watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "465",
+    "title": "Golden Hour Editorial",
+    "image": "prompt-465.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, and natural asymmetry. The color, length, and hairstyle must be strictly as in the original photo. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic close-up male portrait from the chest up outdoors. The man is looking slightly to the side from under his eyebrows with a serious, confident expression. One hand is raised to his face: fingers are naturally touching his lips and chin.\n\nHe is wearing a loose white linen shirt, completely unbuttoned at the top, revealing his chest. Around his neck are two massive silver chains of different lengths. Athletic build, natural chest definition.\n\nBright, warm sunlight from the side creates deep cinematic shadows on the face and emphasizes skin texture. The background is light, neutral, and heavily blurred. Very shallow depth of field, expensive fashion/editorial shoot effect, natural skin, high detail, light golden tint.\n\nNegative prompt: different face, changing hair or beard, foreign tattoos, plastic skin, excessive retouching, CGI, deformed fingers, text, logos, watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "466",
+    "title": "Mediterranean Noir Elegance",
+    "image": "prompt-466.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, and natural asymmetry. The color, length, and hairstyle must be strictly as in the original photo. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic fashion shot: the man is relaxed, semi-reclining on a wide white stone bench near a minimalist pool. His torso is slightly turned, one hand rests on the edge of the bench, the second is relaxed near his hip, and his head is turned slightly to the side.\n\nHe is wearing a black textured short-sleeved shirt, completely unbuttoned to reveal the chest and abs, loose black trousers made of the same fabric, black rectangular sunglasses, a thin chain, and a bracelet. An athletic body with natural, pronounced definition.\n\nLocation — a luxurious minimalist villa: white architecture with deep geometric niches and light blue pool water. Warm sunlight from the side, sharp architectural shadows, golden skin tone, deep black clothing color. Luxury resort editorial, Mediterranean aesthetic, natural skin, high detail, realistic professional photography.\n\nNegative prompt: different face, changing hair or beard, foreign tattoos, excessive muscles, plastic skin, CGI, deformed hands, extra fingers, text, logos, watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
