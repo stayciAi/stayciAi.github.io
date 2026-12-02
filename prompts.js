@@ -5374,5 +5374,60 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "512",
+    "title": "Provocative Urban Connection",
+    "image": "prompt-512.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or mix their appearances.\n\nCreate an ultra-realistic, edgy close-up selfie of the couple, replicating the composition, poses, and angle of the reference as accurately as possible. Photo format 3:4, vertical.\n\nThe camera is positioned very close to the faces and slightly from below, with the frame slightly tilted. The man is on the left, the woman is on the right. They are turned toward each other in profile, eyes closed, faces almost touching. Both are slightly sticking their tongues out toward each other, with the tips of their tongues touching, as seen in the reference. The pose is playful, provocative, and spontaneous.\n\nThe man is wearing black clothing; the woman is wearing a black leather top with a soft sheen. The woman's hair is long, straight, smooth, and loose—strictly preserve the color, length, and texture from her original photo.\n\nThe background is urban, next to a glass storefront with architectural reflections; the background is heavily blurred. Warm brown-beige color grading, slightly muted colors, noticeable film grain, soft blur, and slight motion blur around the edges. The effect should be that of a random, candid smartphone snapshot, without studio staging and without excessive retouching.\n\nPreserve tattoos, beard, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. Ensure realistic anatomy of faces, lips, and tongues, without deformations and with natural proportions.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "513",
+    "title": "Midnight Billiard Noir",
+    "image": "prompt-513.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic atmospheric photo of a couple at a billiard table, replicating the composition, poses, and camera angle of the reference as accurately as possible. Photo format 9:16, vertical.\n\nThe woman is lying on her side directly on the billiard table on the left, leaning on one hand against the felt. Her torso is slightly raised, her legs are stretched out to the right along the table, and she turns her head to look at the man. She is wearing a short black slip dress with thin straps, a deep neckline, and lace trim. Her hair is long, loose, and slightly messy—preserve the color, length, and texture from the woman's original photo.\n\nThe man is positioned behind her, leaning forward over the table as if preparing to take a shot. He holds a long billiard cue with one hand, while his other hand rests on the felt with his fingers forming a bridge for the cue. His gaze is focused intently on the balls. He is wearing a dark gray shirt with rolled-up sleeves, a black vest, and dark trousers.\n\nBilliard balls are scattered on the table, with some gathered on the right near the edge of the frame. The interior is a dark, cozy billiard bar: concrete walls, candles on a shelf, a small garland, hanging lamps, and a painting on the wall. Warm amber light mixes with cold blue side lighting, creating a sensual evening atmosphere. The shot should look like a candid smartphone photo: natural skin, soft shadows, slight grain, moderate depth of field, without plastic retouching.\n\nTattoos, beard, piercings, watches, jewelry, and other individual characteristics should be preserved only as they appear in the original photos of each person, do not transfer them from the reference. Realistic anatomy of hands, fingers, legs, and body, with natural proportions.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "514",
+    "title": "Velvet Midnight Embrace",
+    "image": "prompt-514.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic sensual photo of the couple, replicating the composition, poses, and camera angle of the reference as accurately as possible. Photo format 4:5, vertical.\n\nThe couple is in a luxurious vintage bathroom. The man stands facing the woman, holding her in his arms by her waist and upper thigh. The woman wraps her legs around his hips, presses closely against him, and embraces his neck with both arms. They are kissing passionately. Her torso is slightly tilted back, with one leg bent and clearly visible from the side.\n\nThe woman is wearing a short black satin slip dress with an open back, very thin straps, and black lace trim along the edges. On her feet are black high-heeled shoes. Her hair is down, slightly messy and voluminous—strictly preserve the color, length, and texture from the woman's original photo. The man is wearing a black short-sleeved shirt and dark trousers.\n\nThe interior is elegant and slightly vintage: a large mirror in a gold frame, a marble countertop with sinks, decorative wallpaper, golden details, and several wall sconces with warm light. The lighting is soft, dimmed, and golden, creating deep shadows and an intimate evening atmosphere. Cinematic photography, natural skin texture, light film grain, soft depth of field, without plastic retouching.\n\nTattoos, beard, piercings, watches, jewelry, and other individual characteristics should be preserved only as they appear in the original photos of each person, do not transfer them from the reference. Realistic anatomy of hands, fingers, and legs, natural body positioning, and correct proportions.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "515",
+    "title": "Intimate Noir Embrace",
+    "image": "prompt-515.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic romantic portrait of the couple, replicating the composition, pose, and angle of the reference as accurately as possible. Photo format 2:3, vertical, tight framing approximately to the hips.\n\nThe man and the woman are standing close to each other in profile, their faces as close as possible, noses slightly touching, lips almost touching just before a kiss, eyes closed. The woman is embracing the man's neck and face: both hands are raised, palms resting on the sides of his head and neck. She is wearing long, tight black gloves above the elbow, with neat rings on her fingers. The man is gently holding the woman's waist with one hand.\n\nThe woman is wearing an elegant, tight-fitting black sleeveless dress; her hair is down and falls freely down her back—strictly preserve the color, length, and texture of the hair from her original photo. The man is in an all-black classic look: a black shirt and a black blazer.\n\nA solid light beige-gray background without extra details. Soft, warm, muted light, vintage aesthetic, slightly muted tones, noticeable natural film grain, analog photography effect, soft shadows, intimate romantic atmosphere. Skin should be natural, without plastic retouching.\n\nPreserve tattoos, beard, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. Realistic anatomy of hands and fingers, natural body proportions. No text, inscriptions, or watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "516",
+    "title": "Amber Intimacy",
+    "image": "prompt-516.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or mix their appearances.\n\nCreate an ultra-realistic cinematic photograph of the couple, replicating the composition, pose, and atmosphere of the reference as accurately as possible. Photo format 4:5, vertical.\n\nA semi-dark room with warm amber-brown lighting. In the background, a large bed or niche with massive beige-peach draped curtains, creating a vintage, intimate atmosphere.\n\nThe woman stands in front of the man, leaning her torso slightly back toward him. She is wearing a black tight-fitting bodysuit with off-the-shoulder sleeves and a high hip cut. Her hair is long, loose, and falls freely down her back—its color, length, and texture must be strictly preserved from her original photo. The woman's head is tilted back and slightly turned toward the man, her gaze directed upward, and her lips slightly parted.\n\nThe man stands closely behind her. He is wearing a white tight-fitting sleeveless tank top and dark trousers. He leans toward her face, smiling and looking at her. With one hand, he embraces the woman's torso; with the other hand, he gently holds the side of her neck and her lower jawline, replicating the hand positions from the reference. The pose is emotional and passionate, yet natural.\n\nWarm, dim lamp light, deep soft shadows, brown-amber color grading, light film grain, slightly muted sharpness, the aesthetic of a frame from a romantic movie. Natural skin texture, realistic anatomy, and proportions.\n\nPreserve tattoos, beard, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. No face alterations, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
