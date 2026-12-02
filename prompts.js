@@ -5209,5 +5209,60 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "497",
+    "title": "Urban Shadow Noir",
+    "image": "prompt-497.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, and natural asymmetry. The color, length, and hairstyle of the hair must be strictly as in the original photo. If there are tattoos on the man in the original photo, preserve their placement and appearance exactly; if there are no tattoos, do not add any.\n\nCreate a photorealistic full-body street photo of the man, repeating the composition and pose of the reference. He is standing straight on a gray paved path, his body turned toward the camera. He is wearing a loose, all-black tracksuit: an oversized zip-up hoodie with a large hood and wide sleeves, loose black sweatpants, and chunky black sneakers.\n\nThe hood is worn on his head and pulled low over his forehead. The man is holding the edges of the hood near his face with both hands, as if adjusting it or pulling it slightly downward. He is wearing narrow black sunglasses. His facial expression is calm, serious, and confident.\n\nIn the background is a private yard: a tall black vertical fence, dark bushes, green grass, and a large, dense coniferous spruce tree on the left. It is a cloudy day with soft, diffused natural light and no bright sun. A restrained, dark streetwear aesthetic with a slightly cold atmosphere.\n\nThe photo should look like a regular high-quality smartphone shot: natural body proportions, realistic fabric, skin, and lighting, with slight natural grain and no excessive retouching.\n\nDo not change the man's face, hair, or build. Do not add someone else's tattoos, jewelry, or additional accessories. No text, watermarks, or body distortions.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "498",
+    "title": "Urban Midnight Drift",
+    "image": "prompt-498.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, skin tone, beard, and hairstyle. If there are tattoos on the man in the original photo—preserve them; if there are none—do not add them.\n\nCreate a photorealistic photo in an underground parking garage. The man is sitting on the trunk lid of a black BMW, strictly in the center of the rear of the car, facing the camera. His legs hang freely down both sides of the BMW emblem, with knees slightly spread. His arms are spread to the sides in a relaxed, emotional gesture.\n\nThe man is wearing a black oversized hoodie with a large print of two red-white-and-black sneakers on the chest, loose black knee-length shorts, and white high-top sneakers.\n\nThe car is shot strictly from behind: a glossy black body, a clearly visible central BMW emblem, red taillights, and dual exhaust pipes. Surrounding him is a spacious modern underground parking lot: concrete walls and columns, exposed metal pipes under the ceiling, red communication pipes, and long, cold fluorescent lights.\n\nThe shot is vertical, with the man and the car occupying the central part of the composition. A slightly dark urban atmosphere, cold artificial light, and natural reflections of the lamps on the car body. The aesthetic of a candid shot from a lifestyle video or a smartphone, with slight grain and a small amount of motion blur on the hands, avoiding a studio-staged look.\n\nDo not change the man's appearance or his physique. Do not add extra tattoos, jewelry, or accessories. Realistic anatomy of hands and legs, natural proportions, without text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "499",
+    "title": "Urban Drive Selfie",
+    "image": "prompt-499.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, and natural asymmetry. The hairstyle and hair color must be strictly as in the original photo, but the hair is almost completely hidden under a cap. If there are tattoos in the original photo, preserve them; if not, do not add any.\n\nCreate a photorealistic selfie from inside a car, taken by the man with a smartphone from a slightly low angle. He is sitting relaxed in the back seat and looking directly into the camera with a neutral, calm, and confident facial expression.\n\nThe man is wearing a black baseball cap without any noticeable inscriptions and a voluminous black zip-up sports jacket with a high collar, thin white piping along the shoulders and sleeves, and small white sports emblems on the chest. The zipper is fastened almost to the neck.\n\nThe shot is approximately from the chest up, with visually broad shoulders. The camera is positioned below eye level, so the face is captured from a slightly low angle. In the background is a light-colored premium car interior: beige-gray ceiling, a large panoramic window above, side windows with sunshades, and leather seats. Outside the window is a slightly blurred daytime landscape.\n\nSoft natural daylight from the windows, natural skin without heavy retouching, realistic texture of the beard and fabric. The aesthetic of an ordinary expensive smartphone selfie—a slightly imperfect everyday composition, high detail, without a studio effect.\n\nDo not change the man's appearance, age, or physique. Do not add extra jewelry, tattoos, or accessories. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "500",
+    "title": "Reflections of Luxury",
+    "image": "prompt-500.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, color, length, and hairstyle exactly as in the original photo. If there are tattoos in the original photo, preserve their placement and design; if not, do not add any.\n\nCreate a photorealistic photo of a man in a bright, luxurious dressing room or bathroom in front of a tall mirror. The camera is positioned behind the man and slightly to the side: his back, the back of his head, and his right shoulder are visible in the foreground, while his face is fully visible in the mirror's reflection. He is standing relaxed, leaning slightly toward the mirror, with his hands near his trouser pockets. In the reflection, the man is smiling broadly and naturally.\n\nHe is wearing a loose, premium white set: a lightweight short-sleeved shirt with an open collar, with several top buttons undone, slightly revealing the chest; loose white trousers in a matching tone. The fabric features a very delicate light monogram pattern across the entire surface. He is wearing small, round black sunglasses and a thin chain around his neck.\n\nThe interior is minimalist and expensive: large white-and-gray marble panels, a narrow tall mirror, vertical light lines along the edges, and white-beige tones. Soft, bright light emphasizes the cleanliness of the interior and creates natural reflections.\n\nMaintain the composition as in the reference: the main figure of the man is shown from the back in a close-up on the right, and his reflection with his face is on the left in the mirror. A natural smartphone/lifestyle photograph, realistic skin and fabric, high detail without excessive retouching.\n\nThe reflection must exactly match the man in front of the mirror: identical clothing, appearance, hair, tattoos, and accessories. Do not change the face or physique, and do not add extra tattoos or details. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "501",
+    "title": "Urban Streetwear Noir",
+    "image": "prompt-501.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, hairstyle, and physique. If there are tattoos on the man in the original photo, preserve them in the same locations; if there are none, do not add them.\n\nCreate a photorealistic street photo following the composition of the reference. The man is shot from behind at the moment he is sitting into a black BMW through the open driver's door. His body is almost completely turned with his back to the camera, his head is slightly turned to the right, showing part of his side profile. He is holding the top part of the open car door with one hand.\n\nHe is wearing an oversized black t-shirt and black trousers. He has black rectangular sunglasses on his eyes and a massive metal watch on his wrist.\n\nIt is critically important to accurately preserve the inscription on the back of the t-shirt exactly as in the reference, including the line placement, case, and Cyrillic:\nЕБАШЬ\nНА РАБОТЕ\nЛЮБИ\nЖЕНУ\nВОДИ\nBMW\nThe inscription is white, large, rendered in an uneven handwritten font, and positioned as a vertical block in the center of the back. Do not correct, do not translate, do not replace, and do not add letters or words.\n\nNext to him is a black BMW with the driver's door open; the black leather interior, the BMW steering wheel, and part of the dashboard are visible. In the background is a modern dark building. A bright sunny day, a saturated blue sky with large white clouds, harsh natural shadows, and reflections on the black bodywork.\n\nThe style is expensive men's streetwear/lifestyle photography, slightly wide-angle perspective, natural leather and fabric, realistic proportions, and high detail. The main visual focus is the man's back and the fully legible inscription on the t-shirt. No additional inscriptions or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
