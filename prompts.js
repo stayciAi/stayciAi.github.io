@@ -5605,5 +5605,60 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 18%"
+  },
+  {
+    "id": "533",
+    "title": "Golden Autumn Glow",
+    "image": "prompt-533.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic, cozy autumn fashion shot following the composition of the reference. The girl is standing on a narrow residential street completely covered in bright yellow, orange, and red fallen leaves. Full-body shot. Her torso is slightly turned, her head is lifted and turned toward the autumn canopy of a tree. In one hand, she holds a white paper coffee cup, while her other hand hangs freely at her side.\n\nShe is wearing a cropped light-brown aviator shearling jacket with voluminous cream sheepskin on the wide collar, lapels, cuffs, and edges. Underneath, she wears a white oversized chunky cable-knit sweater. On the bottom, white wide-leg knitted trousers with the same pronounced cable texture. On her feet, light-brown suede platform boots with a massive sole. On her ears, large fluffy cream-beige fur earmuffs.\n\nHairstyle as in the reference: long loose hair with soft natural volume, styled in large loose waves. The upper part of the hair is smooth, without significant root volume, and from cheekbone level downwards, smooth wavy curves appear. The hair falls freely over her shoulders and chest, with individual front strands softly framing her face. Strictly preserve the hair color from the uploaded photo.\n\nThe girl is looking up and to the side, her face captured almost in profile. Her lips are parted in a wide, natural smile, teeth are visible, and her facial expression is joyful and relaxed.\n\nSurrounding her are thick green bushes, a modern house with a wooden facade, and the frame is topped by tree branches with lush orange-red autumn foliage. The entire path is strewn with multicolored leaves. Soft natural light of a cloudy autumn day with warm tones, a cozy \"golden autumn\" atmosphere, natural skin, realistic fur, knitwear, and hair; a lifestyle photography aesthetic without CGI or excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "534",
+    "title": "Autumnal Tweed Elegance",
+    "image": "prompt-534.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic autumn fashion shot following the composition of the reference. The girl is sitting on a wooden park bench among tall trees and fallen golden-brown leaves. She is sitting relaxed, her torso slightly turned toward the camera, legs crossed one over the other. One hand rests freely near her body, while she raises the second toward her shoulder, lightly touching her hair.\n\nShe is wearing an oversized, longline brown-beige tweed blazer in a masculine cut with wide lapels and dark buttons, with a white tight-fitting turtleneck underneath. Her lower half is almost entirely hidden by the blazer. On her legs are semi-transparent dark brown tights and high dark brown leather knee-high boots with chunky soles. She is wearing narrow oval sunglasses with dark brown frames.\n\nHairstyle as in the reference: long loose hair with an almost central part, smooth and straight at the roots, with a very slight natural curve along the length. The front strands neatly frame the face and go behind the shoulders; the hair lies freely and naturally, without pronounced curls or heavy volume.\n\nThe makeup is natural and restrained. The lips are fully closed, the face is relaxed, without a smile, and the chin is slightly raised. Her gaze is directed slightly to the side and is hidden behind the darkened lenses of the glasses.\n\nA large, soft brown suede bag lies on the bench next to her, and a paper coffee cup with a lid stands near it. Around her, the path and the ground are densely covered with autumn leaves; in the background are dark tree trunks and deep green-brown foliage. Overcast soft daylight, a slightly muted dark exposure, a calm luxury autumn street style aesthetic. Maximum photorealism, natural textures of skin, hair, tweed, suede, and leather boots, without CGI or excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "535",
+    "title": "Spontaneous Romantic Connection",
+    "image": "prompt-535.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic, emotional close-up portrait of the couple, replicating the composition, pose, angle, and mood of the reference as accurately as possible. Photo format 4:5, vertical, very tight framing of the faces and upper bodies.\n\nThe couple is standing facing each other outdoors. Their faces are extremely close, noses almost touching. Both are smiling and playfully sticking their tongues out toward each other, with the tips of their tongues lightly touching. The moment is lively, cheeky, romantic, and spontaneous.\n\nThe woman wraps one hand around the side of the man's neck and cheek, with her fingers spread wide and naturally placed along his face. Her manicure is light-colored and almond-shaped, with a neat ring on one finger. Her hair is gathered in a messy low hairstyle with a few loose strands framing her face—preserve the original hair color. She is wearing light-colored clothing with a feminine detail on the shoulder and small earrings.\n\nThe man leans slightly toward the woman. He is wearing a light tank top and a loose beige-brown jacket made of textured fabric.\n\nThe background is dark greenery in nature, heavily blurred with a shallow depth of field. Soft natural daylight, warm natural color correction, light film grain, realistic skin texture, and the effect of a candid, captured moment.\n\nPreserve tattoos, beards, piercings, jewelry, and other individual characteristics only as they appear in the original photos of each person; do not transfer them from the reference. Realistic anatomy of hands, fingers, mouths, and tongues. No alterations to faces, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "536",
+    "title": "Crimson Twilight Embrace",
+    "image": "prompt-536.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic romantic photograph of a couple, replicating the composition, pose, angle, and atmosphere of the reference as accurately as possible. Photo format 2:3, vertical, framing approximately to the hips.\n\nThe man and the woman are standing close to each other, face to face, with their heads slightly tilted toward one another. Their foreheads and the tips of their noses are gently touching; both have their eyes closed and are smiling sincerely. The woman is gently touching the man's chin and beard with her fingertips. The man is embracing her around the waist, pulling her close. The pose is natural, tender, and in love.\n\nThe woman is wearing a bright red, form-fitting dress with long sleeves and a deep V-neckline, with a metal chain around her neck. Her hair is partially pulled back, with loose strands left around her face—preserve the color, length, and texture of the hair from the woman's original photo. The makeup is expressive: black eyeliner, long eyelashes, and saturated red lipstick.\n\nThe man is wearing a dark burgundy satin shirt or a light jacket with a characteristic glossy fabric sheen. His hairstyle and facial hair must be strictly preserved from the original photo.\n\nThe shoot takes place in the evening or at night near an old building with tall windows. Warm direct light, resembling a soft camera flash, beautifully illuminates the faces and clothing, while the background remains dark. Deep shadows, warm golden-red color correction, light film grain, a slightly vintage aesthetic, and the effect of a candid romantic snapshot.\n\nPreserve tattoos, beard, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. Realistic skin, hands, and fingers, natural proportions. No alteration of faces, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "537",
+    "title": "Intimate Monochrome Soul",
+    "image": "prompt-537.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic black-and-white cinematic portrait of the couple, replicating the composition, pose, angle, and mood of the reference as accurately as possible. Photo format 4:5, vertical, very tight close-up framing.\n\nThe woman is positioned slightly behind the man, her face partially obscured by his figure. She looks directly into the camera with a calm, deep, and expressive gaze; primarily one side of her face and one eye are visible. Her hair is loose, straight, and smooth—preserve the color, length, and texture from her original photo. She is wearing a light, minimalist top with thin straps.\n\nThe man is positioned closer to the camera, his face partially receding into deep shadow. He lowers his head toward the woman's hand and gently kisses the back of her hand near her fingers. With one hand, the man firmly but gently clasps her hand. The woman's fingers are relaxed and lie near his lips and face. A thin, minimalist ring is on one finger.\n\nThe composition is very intimate and emotional: the woman's face is in focus, while the man and the intertwined hands occupy most of the foreground. Shallow depth of field, softly blurred background.\n\nClean black-and-white processing, deep black tones, soft gray halftones, contrasting side lighting, expressive shadows, natural film grain, the aesthetic of expensive analog fashion photography. No glossy retouching; preserve pores and natural skin texture.\n\nPreserve tattoos, beards, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. Realistic anatomy of hands and fingers. No alteration of faces, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
