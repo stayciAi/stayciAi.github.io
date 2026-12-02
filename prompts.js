@@ -5319,5 +5319,60 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "507",
+    "title": "Metallic Shadow Pulse",
+    "image": "prompt-507.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, physique, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic dark mirror photo of a couple in an elevator, precisely replicating the unusual pose, angle, and composition of the reference. Format 4:5, vertical.\n\nInterior of a modern metallic elevator with dark mirrored panels and cold, muted light. The man is in the center of the frame, dressed entirely in black, holding a smartphone with one hand, filming the reflection in the mirror. The woman is positioned next to him in an unusual, playful pose: her torso is leaned forward and partially turned away from the camera, one hip and buttock are near the man's shoulder and face, and one leg is extended to the right. The man holds the woman's hip with his hand. The woman leans in nearby, her long hair falling freely downwards. The pose should look natural and anatomically correct, like a spontaneous, edgy shot of a couple.\n\nBoth are dressed predominantly in black: the woman in tight dark trousers or leggings and a black top, the man in a loose black sweatshirt. Do not copy tattoos from the reference: if the original photos of the couple contain tattoos, preserve only their real tattoos; if not, do not add anything.\n\nDark cinematic aesthetic, metallic reflections on the walls, deep black shadows, cold silvery highlights, minimal lighting from ceiling lamps. The effect of a stylish night mirror selfie, slightly grainy texture, natural skin, realistic fabric and reflections, correct anatomy of hands, legs, and fingers, without excessive retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "508",
+    "title": "Amber Haze Breath",
+    "image": "prompt-508.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic cinematic close-up portrait of the couple, replicating the pose, angle, framing, and atmosphere of the reference as accurately as possible. Photo format 2:3, vertical.\n\nThe man and the woman are standing facing each other as closely as possible, their lips almost touching. The woman tilts her head back slightly, eyes closed, lips slightly parted. One of her palms rests gently on the man's chest, the other touches his neck and lower jawline. The man tilts his head toward the woman, eyes closed. With one hand, he cradles the back of her head and neck, his fingers partially in her hair. There are literally only a few millimeters between their lips—the moment immediately before a kiss.\n\nThe man is wearing a white shirt with a slightly unbuttoned collar and a metal watch on his wrist. The woman's clothing is almost entirely out of the tight framing. The woman's hair is loose—strictly preserve the color, length, and texture from her original photo.\n\nOutdoor shoot at sunset. Strong golden backlight passes between their faces, creating a warm glow on the skin and hair, soft sun flares, and a light haze. The background is heavily blurred, featuring dark greenery and golden bokeh. Warm golden-amber color grading, light film grain, soft focus, the effect of an expensive romantic movie. Maximum natural skin texture and realistic hand anatomy.\n\nPreserve tattoos, beard, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. No face alterations, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "509",
+    "title": "Shadowed Leather Pulse",
+    "image": "prompt-509.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic mirror selfie of the couple, replicating the pose, angle, framing, and composition of the reference as accurately as possible. Vertical format 3:4.\n\nThe woman stands in front of the man, capturing their reflection on a smartphone with a triple camera, holding it with one hand to the left of her face. She is leaning slightly back against the man. The man stands closely behind her, his head positioned slightly higher and next to hers. With one arm, he embraces the woman from the front, passing his arm across the top of her chest and shoulder, with his palm resting near her collarbone. Both look into the mirror/camera with a calm, confident expression.\n\nThe woman is wearing a black tight-fitting top with a deep neckline and an oversized black leather biker jacket. Her hair is loose, smooth, and straight, falling over her shoulders and chest—preserve the color, length, and hair structure from the woman's original photo. The man is wearing a black overshirt or a light jacket over a light-colored T-shirt, with a minimalist metal chain around his neck.\n\nThe interior is a small, warm room or an elevator: behind them are vertical wooden panels in a rich brown shade, and to the side is a fragment of a wall with a newspaper print. Warm, muted lighting, soft shadows, and a slightly dark, atmospheric processing. The effect of a realistic evening smartphone shot: natural skin, slight digital grain, without excessive retouching.\n\nDo not copy tattoos, piercings, beards, jewelry, or other individual details from the reference—preserve them only if they are present in the original photos of the specific person. Correct anatomy of hands and fingers, natural proportions, without deformations.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "510",
+    "title": "Midnight Crimson Romance",
+    "image": "prompt-510.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic night photo of the couple, precisely replicating the composition, poses, and camera angle of the reference. Photo format 4:5, vertical.\n\nThe woman is in the foreground on the left, leaning forward and resting her forearms on a stone parapet. Her torso is slightly arched, her face is shown in profile, her chin is slightly raised, and her gaze is directed forward. The man is positioned behind and slightly to the right, also leaning on the parapet and looking intently at the woman. There is a small distance between them; the atmosphere is romantic and sensual.\n\nThe woman is wearing a bright red, tight-fitting, backless dress with thin straps and large gold earrings. Her hair is long, loose, and straight—preserve the color, length, and texture from the woman's original photo. The man is in an all-black outfit with a high collar.\n\nAn old, narrow European street at night, stone house facades, a dark alleyway, and several blurred streetlights in the background. Warm, muted lighting on the skin contrasts with the deep shadows of the night. Slight grain, soft bokeh, shallow depth of field, an atmospheric film camera effect, natural skin without plastic retouching.\n\nPreserve tattoos, beard, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. Realistic anatomy, natural body and hand proportions.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "511",
+    "title": "Billiard Noir Elegance",
+    "image": "prompt-511.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic black-and-white photo of a couple at a billiard table, replicating the composition, poses, and camera angle of the reference as accurately as possible. Photo format 4:5, vertical.\n\nThe woman is on the right in the foreground, leaning low over the billiard table, preparing to take a shot. One hand is extended far forward along the cloth, stabilizing the cue; her gaze is directed over her glasses straight into the camera—confident, playful, and bold. She is wearing a light-colored, tight-fitting off-the-shoulder dress, long light-colored lace gloves above the elbow, and narrow light-colored cat-eye sunglasses. Her hair is down in soft waves—preserve the color, length, and texture from the woman's original photo.\n\nThe man is behind her on the left, sitting on the edge of the billiard table and watching the woman. He is wearing a formal black suit, a white shirt, and a dark tie. His pose is calm and confident.\n\nMulticolored billiard balls are scattered chaotically on the table, with several large balls heavily blurred in the foreground. The interior is dark, expensive, and intimate: black wood paneling, dimmed lamps, paintings, and a bar area in the background. High-contrast black-and-white processing, deep shadows, soft directional light, slight film grain, a stylish magazine photography effect, and natural skin without plastic retouching.\n\nPreserve tattoos, beards, piercings, jewelry, and other individual characteristics only as they appear in each person's original photos; do not transfer them from the reference. Ensure realistic anatomy of hands and fingers, a correct cue grip, and natural body proportions.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
