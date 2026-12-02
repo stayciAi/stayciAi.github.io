@@ -5264,5 +5264,60 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "502",
+    "title": "Midnight Intimacy",
+    "image": "prompt-502.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic close-up photo of the couple, precisely replicating the angle, pose, and tight composition of the reference. Format 1:1, square.\n\nThe couple is in a dark interior and is sitting closely together. The woman is on the left, the man is on the right. Their faces are positioned very close, almost touching noses and lips. Both have their eyes closed, creating the sensation of a moment a second before a gentle kiss.\n\nThe woman tilts her head slightly toward the man. Her long hair is loose and falls freely over her shoulders and chest—preserve the original color, length, and hair structure of the woman from her photo. She is wearing a black tight-fitting top. One hand is raised toward the man's face, fingers gracefully positioned near his chin. Neat manicure and a ring.\n\nThe man has tilted his head back slightly and turned his face toward the woman. He is wearing black clothing. If there are tattoos on the man's original photo, preserve their placement and character; if there are no tattoos, do not add them. The same rule applies to jewelry and piercings.\n\nFlash photography in a dark room: faces and hair are brightly lit, the background is almost black. The aesthetic of a spontaneous night shot taken on a compact camera, soft digital grain, light vintage feel, natural skin tones, realistic hair and skin texture. No excessive retouching, no alteration of faces, correct anatomy of hands and fingers.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "503",
+    "title": "Reflected Intimacy",
+    "image": "prompt-503.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, physique, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic mirror photo of the couple, precisely replicating the pose, angle, and composition of the reference. Format 4:5, vertical.\n\nThe couple is in a modern bathroom in front of a large mirror. The woman is sitting on the edge of the countertop, the man is standing closely between her legs. She is dressed entirely in a tight-fitting black long-sleeved dress; her long hair is loose and flows freely almost down to her hips—preserve the original hair color and texture from her photo. A small black bag with a metal chain is on her shoulder.\n\nWith one hand, the woman holds a smartphone in front of the mirror, partially obscuring the couple's faces, while her other hand embraces the man around his neck. The man, wearing a loose black T-shirt, tilts his head toward her face and neck, with one hand embracing the woman around her waist and hip. They are pressed closely together.\n\nDo not copy tattoos from the reference: if the original photos of the man or woman contain tattoos—preserve only their real tattoos; if they have none—do not add any. The same rule applies to piercings and jewelry.\n\nA modern bathroom in gray tones, a large mirror, textured tiles, a towel in the background. Soft natural lighting, slightly muted cool tones, the aesthetic of a spontaneous smartphone mirror selfie. Natural skin, realistic hair and fabric, correct anatomy of hands and fingers, without excessive retouching and without altering their appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "504",
+    "title": "Eternal Embrace",
+    "image": "prompt-504.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic romantic photo of the couple, precisely replicating the pose, angle, and composition of the reference. Format 9:16, vertical.\n\nThe man is standing and holding the woman firmly in his arms, gripping her by the waist and hips. The woman is pressed closely against him, wrapping her arms around his neck and her legs around his hips. They are kissing tenderly. The pose is tight, natural, and emotional.\n\nThe man is wearing a black t-shirt, black trousers, and a black baseball cap worn backward. The woman is wearing an oversized t-shirt in a muted olive-gray shade, tight black leggings, and light-colored chunky sneakers. The woman's hair is long, straight, and loose—strictly preserve its real color, length, and texture from the woman's original photo.\n\nDo not copy tattoos from the reference: if the original photos of the man or woman have tattoos—preserve only their real tattoos; if they have none—do not add any. The same rule applies to jewelry and piercings.\n\nMinimalist light interior with a solid white-gray wall, soft natural daylight. The aesthetic of a spontaneous home snapshot, natural skin tones, realistic clothing fabric and hair, correct anatomy of hands, legs, and fingers, natural body proportions, without excessive retouching and without altering appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "505",
+    "title": "Velvet Midnight Pulse",
+    "image": "prompt-505.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic evening photo of the couple, precisely replicating the pose, angle, shot size, and composition of the reference. Format 2:3, vertical.\n\nThe man sits on the left in an elegant black classic suit, a white shirt, and a black bowtie. The woman sits very close to him, slightly sideways, almost on his lap. She embraces the man around his neck with one arm. The man embraces her waist with one hand, while his other palm rests confidently on her bare thigh. The couple looks directly into each other's eyes with slight smiles; there is noticeable romantic chemistry between them.\n\nThe woman is wearing a short, tight-fitting pastel yellow dress with thin straps, a deep rounded neckline, and delicate lace trim along the edges. One leg is raised and passes through the lower part of the frame in a close-up. Her hair is partially gathered at the back, with the rest of the length resting freely on her shoulder and chest—strictly preserve the woman's real hair color and texture from her original photo.\n\nNighttime atmosphere, almost entirely black background with rare, distant lights. Shot with direct flash, like a candid shot from a party or a formal dinner: brightly lit faces and skin against a deep dark background, pronounced shadows, slight digital grain, and natural skin texture. Correct anatomy of hands and fingers, realistic body proportions, without excessive retouching.\n\nDo not copy tattoos, piercings, or jewelry from the reference: preserve them only if they are present in the original photos of the man or the woman.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "506",
+    "title": "Midnight Mirror Noir",
+    "image": "prompt-506.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, physique, and original hair color. Do not mix their features or alter their appearance. Both must be maximally recognizable.\n\nCreate an ultra-realistic dark mirror photo of a couple in an elevator, precisely replicating the unusual pose, angle, and composition of the reference. Format 4:5, vertical.\n\nInterior of a modern metallic elevator with dark mirrored panels and cold, muted light. The man is in the center of the frame, dressed entirely in black, holding a smartphone with one hand, filming the reflection in the mirror. The woman is positioned next to him in an unusual, playful pose: her torso is leaned forward and partially turned away from the camera, one hip and buttock are near the man's shoulder and face, and one leg is extended to the right. The man holds the woman's hip with his hand. The woman leans in nearby, her long hair falling freely downwards. The pose should look natural and anatomically correct, like a spontaneous, edgy shot of a couple.\n\nBoth are dressed predominantly in black: the woman in tight dark trousers or leggings and a black top, the man in a loose black sweatshirt. Do not copy tattoos from the reference: if the original photos of the couple contain tattoos, preserve only their real tattoos; if not, do not add any.\n\nDark cinematic aesthetic, metallic reflections on the walls, deep black shadows, cold silvery highlights, minimal lighting from ceiling lamps. The effect of a stylish night mirror selfie, slightly grainy texture, natural skin, realistic fabric and reflections, correct anatomy of hands, legs, and fingers, without excessive retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
