@@ -5660,5 +5660,115 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "538",
+    "title": "Azure Thermal Romance",
+    "image": "prompt-538.jpg",
+    "positive": "A realistic close-up selfie of a romantic couple relaxing in a milky blue thermal spa. The woman has slicked-back wet hair and glamorous makeup, posing with a playful pout and hugging the man from behind. The man has a dark groomed beard and short hair, also making a playful face at the camera. The water is a distinct opaque milky turquoise color. The background features dark, rugged volcanic moss-covered rocks under a moody, overcast grey sky. Natural soft lighting, high-quality smartphone photography style, authentic skin textures with water droplets, serene but playful vacation atmosphere.\n\n**Main elements for the neural network:**\n**Water color:** Milky blue or opaque turquoise. This is a key detail that immediately establishes the thermal spring location.\n**Textures:** Slicked-back wet hair and volcanic rocks create the necessary visual contrast.\n**Lighting:** Overcast sky. It provides soft, diffused light without harsh shadows, which is very flattering for faces in photos.\n**Accessories:** You can add a gold bracelet on the wrist for detailing, as in the original.\n\n**Recommendations:**\nIn Midjourney, use `--ar 4:5` to maintain a vertical composition.\nTo avoid the \"plastic face\" effect, add `--no filter, CGI, render` and use the keyword `candid shot`.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "539",
+    "title": "Refined Mirror Aesthetic",
+    "image": "prompt-539.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, color, length, and hairstyle exactly as in the original photo. Do not copy the man's appearance from the reference. If there are tattoos in the original photo, preserve their placement and appearance exactly; if there are no tattoos, do not add any.\n\nCreate a photorealistic mirror selfie of the man shirtless, replicating the composition of the reference. The man is standing in front of a large mirror, his torso almost frontal to the reflection, head slightly lowered, gaze directed at the smartphone screen. In his right hand, held in front of his chest, he holds a dark smartphone; his left arm hangs freely at his side.\n\nThe physique is athletic and muscular, consistent with the man's original photo: broad shoulders, developed chest, arms, and naturally defined abdominal relief, without excessive muscle enlargement.\n\nOn his head are large black full-sized wireless headphones. Around his neck are several thin gold chains of varying lengths with small pendants. On his wrists are minimalist watches and several thin bracelets. He is wearing loose black low-rise trousers, with the black waistband of his underwear slightly visible.\n\nThe interior is minimalist: a light cream-beige wall, a large mirror, a dark floor, and soft natural daylight from the side. The shot is approximately from the head to the mid-thighs. The light softly accentuates the natural relief of the body, skin texture, and muscles.\n\nThe aesthetic is that of an expensive casual fitness/lifestyle selfie taken on a smartphone: natural proportions, realistic skin with pores and small imperfections, without plastic retouching and without excessive HDR. Do not change the man's face, hair, or individual characteristics. Do not add someone else's tattoos. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "540",
+    "title": "Urban Rider Soul",
+    "image": "prompt-540.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, color, length, and hairstyle exactly as they appear in the original photo. Do not copy the appearance of the man from the reference. If there are tattoos in the original photo, preserve exactly those, their design, and their placement; if there are no tattoos, do not add any.\n\nCreate a photorealistic lifestyle photo of a shirtless man sitting on the ground next to a large black sport motorcycle. The man is leaning his back and shoulder against the side of the motorcycle, his torso is slightly turned toward the camera, and his face is shown in a clear side profile. He is looking calmly into the distance to the side, with a serious and confident expression.\n\nHis hands are resting relaxed in front of his body, with his palms joined near his knees. The man is wearing light blue loose-fitting jeans with large, natural scuffs and rips at the knees. On his neck is a thin chain with a small pendant. His physique is athletic and muscular, consistent with the original photo of the man, with natural definition in the chest, shoulders, arms, and abdomen, without artificial muscle enlargement.\n\nBehind him is a large, modern black sport motorcycle with small red accents. A glossy black full-size motorcycle helmet with a tinted visor lies on the motorcycle seat. The massive body of the bike, the seat, and part of the handlebars are clearly visible.\n\nShot outdoors in soft daylight, the background is slightly blurred, with warm natural color correction. The camera is positioned at approximately the chest level of the seated man, with a shallow depth of field; the man is in sharp focus, while the motorcycle is slightly softer.\n\nAesthetics of male motorcycle/lifestyle photography: natural skin, realistic hair and beard, texture of denim and metal, light cinematic feel without excessive retouching. Do not change the man's face, hair, physique, or individual characteristics. Do not add someone else's tattoos. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "541",
+    "title": "Sun-Drenched Athleticism",
+    "image": "prompt-541.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, color, length, and hairstyle exactly as they appear in the original photo. Do not copy the man's appearance from the reference. If there are tattoos on the man in the original photo—preserve their exact design and placement; if there are no tattoos, do not add any.\n\nCreate a photorealistic photo of the man by a luxurious open swimming pool. He is shirtless, wearing black sports shorts and light-colored sneakers. The man is performing a complex side plank on the edge of a stone terrace: he supports himself with one forearm on the upper step, holding his body completely horizontal in the air, legs spread wide apart and not touching the ground, with one hand bent and resting near his waist. Accurately convey the unusual dynamic pose from the reference and the natural engagement of the muscles.\n\nMaintain the man's physique according to the original photo; do not copy the model's body from the reference and do not artificially increase muscle mass. There should be a natural, light sheen on the skin from the sun.\n\nIn the background, there is a modern white villa with large rounded arches, a gray stone terrace, wooden sun loungers with white cushions, and green trees and shrubs. The edge of a bright blue pool is visible in the lower part of the frame. A bright sunny day, a clear blue sky, and harsh natural shadows.\n\nThe shot should look like an expensive lifestyle/fitness photograph: high detail of skin, muscles, fabric, and stone, realistic anatomy of arms and legs, natural proportions, and sharp focus. Do not change the man's face, hair, physique, or individual characteristics. Do not add someone else's tattoos. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "542",
+    "title": "Ethereal Countryside Muse",
+    "image": "prompt-542.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic atmospheric shot based on the composition of the reference. The girl is lying on her back directly in tall green grass by a large, calm lake. In the background, there is a low shoreline and a wide, overcast sky with dense gray clouds. The camera is positioned low to the side, capturing the girl in almost a full-length shot.\n\nThe pose completely replicates the mood of the reference: her torso lies on the grass, her head is tilted slightly back, one leg is bent at the knee with the foot closer to the ground, and the second leg is raised high up, almost vertically. She is holding the raised leg by the ankle with both hands. The pose is relaxed, natural, and slightly playful.\n\nShe is wearing a loose, cropped jacket made of thick fabric in a muted grayish-brown shade and a short, light white skirt with delicate embroidery and lace details. On her feet are high, matte black rubber boots reaching the knee with a heavy lug sole, with light knitted socks slightly visible underneath. She wears a minimalist watch on her wrist and several rings on her fingers. On her face are thin, minimalist glasses.\n\nThe hairstyle is as in the photo: long, loose hair with a straight, natural texture, without voluminous salon styling. The hair lies freely on the grass behind her head and spreads out slightly, with individual thin strands framing her face. Strictly preserve the hair color from the uploaded photo.\n\nHer head is turned in profile and tilted slightly upward, with her gaze directed toward the sky. Her lips are closed, and her facial expression is calm and relaxed.\n\nSoft, diffused light of an overcast day, natural muted green, gray, and earthy tones, realistic grass and clothing textures. The aesthetic of a casual countryside fashion shoot, natural photographic processing, a light film atmosphere, natural skin, without plastic retouching or CGI. No inscriptions or text on the image.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "543",
+    "title": "Velvet Crimson Elegance",
+    "image": "prompt-543.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic fashion shot based on the composition of the reference. The girl is standing in a luxurious hotel or boutique interior among tall green palms, mirrored panels, golden details, and light marble flooring. The shot is almost full-length. Her body is slightly curved at the waist and hips, one arm is extended to the side, and with the other, she leans against a high glossy counter while holding a burgundy clutch. Her head is slightly lowered, with her gaze directed downwards.\n\nThe girl is wearing a tight-fitting burgundy-red crop top with a high collar and long sleeves, revealing a small part of her waist. A short textured mini-skirt in a dusty pink shade with long thick fringe, a black leather belt with a large gold buckle and a decorative gold chain at the waist. On her legs are sheer black tights and black pointed-toe ankle boots on very high thin stilettos. Large gold earrings, massive bracelets, and rings. On her head is a voluminous black fur hat in the Russian style.\n\nHairstyle as in the photo: very long loose hair, predominantly straight and smooth, with a neat center part. The hair lies close to the roots and descends in even long strands on both sides of the face, well below the chest. The ends curve slightly and naturally. The front strands are thin and symmetrically frame the face. Strictly preserve the hair color from the uploaded photo.\n\nThe makeup is expressive and well-groomed: even skin tone, emphasized cheekbones, neat eyebrows, dark definition of the lash line, long eyelashes, and nude-brown lips. The lips are closed, and the facial expression is calm, serious, and composed.\n\nWarm, muted interior lighting, an expensive burgundy-and-gold palette, realistic skin and fabric textures, and a light depth of field. Luxury fashion editorial aesthetic, elegant evening look, natural photographic processing, without plastic skin or CGI. No inscriptions or text on the image.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "544",
+    "title": "Autumn Cafe Muse",
+    "image": "prompt-544.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic autumn lifestyle shot in a cozy outdoor cafe following the composition of the reference. The girl is sitting sideways at a small round black table on a terrace. Her torso is slightly leaned forward, one arm is bent supporting her chin, and with her other hand, she holds a small black cup of cappuccino. Her head is turned to the side, with her gaze directed away from the frame.\n\nThe girl is wearing an oversized fluffy olive-green sweater with voluminous sleeves and a dark brown loose-fitting short skirt. On her feet are white socks and tall dark brown boots. She has a dark watch on her wrist and a light milky manicure.\n\nHairstyle as in the reference: long loose hair with a smooth upper part and natural volume. The hair is straight at the roots, transitioning into very soft, smooth curves along the length, resting freely on her back and one shoulder. A long front strand runs along her face, partially covering it from the side. No curls or complex styling. Strictly preserve the hair color from the uploaded photo.\n\nThe face is shown in a pronounced side profile. Lips are closed, expression is calm and thoughtful.\n\nOn the table sits a white plate with a small pastry covered in caramel glaze, next to a cup of coffee. To the left lies a large, soft, dark brown leather bag. In the background are dark brown wooden blinds and the glass doors of the cafe. A cozy, muted autumn palette of olive, chocolate, and coffee tones. Soft natural daylight, light overcast, realistic skin, hair, and clothing textures, aesthetic of casual autumn Pinterest photography, without CGI or excessive retouching. No inscriptions or text on the image.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "545",
+    "title": "Urban Velvet Editorial",
+    "image": "prompt-545.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic, stylish street-style shot following the composition of the reference. The girl is sitting on a low stone step near the entrance of a building with a dark red door and large glass panes. The pose is relaxed and fashionable: one leg is bent in front of her, the other is raised higher, and her torso is slightly leaned forward. One hand rests on her hip, while the other is bent near her face—fingers in a glove gracefully touch the area under her chin and lips.\n\nThe girl is wearing an oversized gray pantsuit in a masculine cut: a long double-breasted jacket with emphasized wide shoulders and loose, wide-leg pleated trousers. A dark top is worn under the jacket. On her hands are long, tight-fitting leather gloves in a deep burgundy-wine shade. A small, structured burgundy leather bag sits near her hip. She is wearing large, dark, angular sunglasses on her face.\n\nThe hairstyle should be like the reference: long, loose hair with very voluminous styling. The top is lifted at the roots, the hair is styled in large, soft waves throughout its length, and falls freely well below the chest. In the front, there is a thick, long fringe, unevenly parted and falling onto the forehead; individual strands partially cover the sunglasses and the side of the face. The waves are slightly messy, airy, with a natural texture. Strictly preserve the hair color from the uploaded photo.\n\nThe face is directed toward the camera, but a significant portion of the eyes is hidden by the sunglasses and the fringe. The lips are slightly parted, and the expression is calm, confident, and somewhat detached.\n\nSoft, muted daylight, deep gray, burgundy, and dark tones, realistic texture of the wool suit and smooth leather of the gloves. The atmosphere of an expensive European fashion shoot, editorial street style, light film grain, natural skin, without plastic retouching or CGI. No inscriptions or text on the image.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "546",
+    "title": "Golden Summer Radiance",
+    "image": "prompt-546.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, body proportions, and individual characteristics. Do not copy the appearance of the girl from the reference.\n\nCreate a maximally photorealistic summer fashion portrait outdoors, precisely replicating the composition, pose, look, and mood of the reference. The girl is shot from approximately the hips up, standing facing the camera, with her torso slightly turned. One hand is relaxed at her side, the other is near her chest, lightly touching one of the braids. Her facial expression is calm, confident, and slightly bold, with lips slightly parted.\n\nThe girl is wearing a tight-fitting black sleeveless top or dress with a soft draped neckline that emphasizes the décolletage. On her face are large, translucent sunglasses with a wide geometric frame. She wears large hoop earrings. The manicure is long, almond-shaped, in a rich warm shade. There is a large ring on her finger.\n\nHairstyle: the hair is completely gathered into many very long, thick braids, divided into neat sections from the scalp. The upper part is styled into several symmetrical ponytails/bases from which the long, dense braids descend. Some braids rest on the chest and shoulders, while others go behind the back. The ends of the braids taper slightly and look natural. Do not describe or change the hair color—use the real color from the girl's original photo.\n\nMakeup is expressive glamour: defined eyebrows, long eyelashes, a soft black eyeliner wing, warm neutral eyeshadows, light contouring, glowing skin, and nude-pink lips with a satin or slightly glossy finish.\n\nLocation—a sunny street near a bright modern hotel or residential complex; in the background are white facades, large windows, greenery, and a tall palm tree. The sky is clear blue. Bright natural daylight, light harsh shadows, and sun glints on the skin, glasses, and hair.\n\nAesthetics: luxury summer street style / realistic social media fashion photo, natural skin, high detail of braids, fabrics, and accessories, light mobile grain, and realistic perspective. No foreign tattoos or piercings, no deformation of hands and fingers, no extra limbs, no plastic skin, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "547",
+    "title": "Urban Candid Soul",
+    "image": "prompt-547.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, hair color, and texture. Do not copy the appearance of people from the reference or mix the features of the couple.\n\nCreate a photorealistic spontaneous street shot of the couple, replicating the composition, poses, and mood of the reference as accurately as possible. Vertical format 9:16.\n\nThe girl stands on the left in the foreground, turned sideways toward the camera. She leans her torso slightly forward, arches her lower back, and pushes her hips back, with her arms hanging freely at her sides. Her head is tilted slightly down and to the side, her gaze is hidden by the brim of a cap, and there is a slight smile on her lips. She is wearing a tight-fitting white cropped short-sleeved T-shirt, high-waisted black leggings, and a light-colored baseball cap. Her hair is long and loose, coming out from under the cap and flowing freely down her back—preserve its real color, length, and texture from the girl's original photo.\n\nThe man stands on the right, close beside the girl, with his torso turned slightly toward her. He is wearing an oversized black knit sweater with a large white abstract graphic pattern and light blue loose-fitting jeans. With one hand, he covers his eyes and the bridge of his nose, tilting his head slightly down and smiling as if laughing bashfully. His other hand is relaxed near his body. Preserve his real hairstyle and physique from the man's original photo.\n\nLocation: a modern urban square near a large building with a glass facade and metal frames, light concrete flooring, natural daylight. The background is slightly blurred, but the architecture remains clearly legible.\n\nThe shot should look like a candid photo of a couple taken with a phone, slightly accidental and playful: natural daylight, soft shadows, natural skin, minimal retouching, light grain, and realistic proportions. Add tattoos, piercings, and individual details only if they are actually present in the original photos. No body, hand, or finger deformations, no extra limbs, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
