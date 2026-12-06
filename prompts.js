@@ -7079,5 +7079,27 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "667",
+    "title": "Frosty Velvet Elegance",
+    "image": "prompt-667.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. Keep the hair color strictly according to the original photo, changing only the styling according to the look.\n\nCreate a photorealistic waist-up Christmas fashion portrait. The girl is standing straight in front of the camera, looking confidently into the lens. Both hands are raised to her neck, fingers holding the thin ties of a white fur cape symmetrically on both sides of her chest.\n\nThe girl is wearing a tight-fitting corset top in a delicate white-and-blue plaid with a deep neckline, thin straps, and a small bow tie in the center of the chest. Over her shoulders is a short light-colored cape with wide, fluffy white fur trim around the collar and edges, tied in the front with thin ribbons featuring two fluffy fur pom-poms.\n\nCreate an intricate festive hairstyle: hair is swept up, divided into many large, perfectly formed spiral curls and long curled strands around the face; on top of the head is a huge decorative bow made of white-and-blue plaid fabric. The makeup is glamorous: expressive eyelashes, pink-peach blush, glowing skin, and glossy lips.\n\nBehind her is a dark festive location with a snow-covered Christmas tree and multicolored bokeh lights. Light artificial snow in the air, warm reddish light on the skin, vintage Christmas editorial aesthetic, flash photography shot.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "668",
+    "title": "Emerald Festive Muse",
+    "image": "prompt-668.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. The color, length, and texture of the hair must be strictly maintained according to the original photo.\n\nCreate a photorealistic New Year's fashion shoot. The girl is sitting on artificial white snow in front of a large, thick Christmas tree. Her legs are bent and tucked to the side in front of her, one hand rests with the palm on the snow near her hip, and the other is relaxed. Her torso is straight, her head is slightly lowered, and her gaze is directed downward.\n\nThe girl is wearing a short, fitted Christmas/Santa-style dress: a top made of dark emerald satin with thin straps and a corset fit, an emphasized waist with a wide black belt, and a short, voluminous green skirt with a wide, fluffy white faux fur trim along the hem. On her legs are semi-transparent dark green stockings with lace tops. On her head is a fluffy white New Year's hat with a green top. Around her neck is a festive ornament made of red and green beads.\n\nBehind her is a large Christmas tree with silver tinsel, red, silver, and white ornaments; brightly wrapped gifts are scattered around. A dark background with a falling snow effect and small glowing dots. Bright festive flash, rich retro New Year's aesthetic, vertical shot.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
