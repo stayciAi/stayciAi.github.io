@@ -1,5 +1,26 @@
 [
   {
+    "id": "fd8b1ccc-2536-4d4b-aaa6-a893bd52e770",
+    "title": "Midnight Noir Shift",
+    "platform": "Grok AI",
+    "description": "I created this video using Grok AI. Upload the reference images, set the first image as the starting frame, and enter my video prompt. The rest is up to your imagination.\n\nI usually generate 2–3 clips, each 15 seconds long, in 720p resolution. Final editing is done in CapCut.",
+    "prompt": "The main priority is to preserve the character's appearance throughout the entire video. The face, features, age, hairstyle, and physique must remain unchanged in all shots.\n\nA girl sits elegantly in a leather armchair, slowly removes her finger from her lips, and shifts her confident gaze directly into the camera. She adjusts her hair and smoothly straightens her legs. Then, she gracefully stands up and walks toward the camera with a confident model gait.\n\nAt the moment of approach, there is a spectacular camera flash that changes the interior and the girl's look. She finds herself in a dark photo studio, sits elegantly on a high stool, places a hand on her waist, and strikes several expressive model poses. Her hair flutters slightly from a stream of air, the camera moves smoothly around her, and studio lights flash periodically.\n\nThe atmosphere of an expensive advertising campaign for a fashion brand: Dark Luxury Fashion aesthetics, cinematic transitions, confident movements, natural facial expressions, realistic physics of hair and clothing. Smooth scene transitions without deformation of the face, body, or hands, and without sudden jumps or visual artifacts.",
+    "video": "https://stayci-ai-admin.zebra260398.workers.dev/media/62e8bc40-808b-44fd-b535-8ebc62791d33.mov",
+    "cover": "",
+    "refs": [
+      {
+        "image": "prompt-725.jpg",
+        "promptId": "725",
+        "link": "https://stayciai.github.io/prompt.html?id=725"
+      },
+      {
+        "image": "prompt-726.jpg",
+        "promptId": "726",
+        "link": "https://stayciai.github.io/prompt.html?id=726"
+      }
+    ]
+  },
+  {
     "id": "cd472890-d79d-48e3-8ad9-379fa914dac2",
     "title": "Frostbound Whimsy",
     "platform": "Grok AI",
