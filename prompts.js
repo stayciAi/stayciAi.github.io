@@ -7662,5 +7662,38 @@ const prompts = [
       "holiday"
     ],
     "imagePosition": "center 16%"
+  },
+  {
+    "id": "720",
+    "title": "Midnight Lounge Noir",
+    "image": "prompt-720.jpg",
+    "positive": "Use the uploaded photos of the woman and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance, hairstyles, tattoos, or other individual characteristics of the people from the reference.\n\nCreate a photorealistic night shot of a couple in a dark lounge bar or club, replicating the composition, poses, and atmosphere of the reference as accurately as possible.\n\nThe woman stands on the left, her body turned sideways to the camera, but her face turned directly toward the lens. She is wearing a long, tight-fitting black dress with thin straps, a very open back, and thin crisscrossing ties. Her hair is long and loose. She raises both hands in front of the man and places them across his chest, creating a relaxed, intimate pose.\n\nThe man stands on the right, slightly behind the woman, significantly taller than her. He is wearing a black tight-fitting long-sleeve shirt, dark trousers with a gray pattern, and black narrow sunglasses. A thin strap from a small black bag runs across his chest. He has a massive metal watch on his wrist. With one hand, the man embraces the woman from behind around her waist and hip, and with the other hand, he lightly holds her forearm near his chest. Both look directly into the camera with a confident, calm expression.\n\nThe background is very dark, almost black, with isolated areas of warm golden-yellow lighting on the right. The shot is taken with a direct on-camera flash: the faces, skin, and clothing of the couple stand out sharply against the dark background. Light digital grain, deep shadows, slightly imperfect exposure, and a late-night club couple photo / 2000s flash photography aesthetic. The shot should look spontaneous, edgy, and natural, without studio-like staging.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "721",
+    "title": "Silent Smoke Tension",
+    "image": "prompt-721.jpg",
+    "positive": "Use the uploaded photos of the woman and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance, hairstyles, or tattoos of the people from the reference. Add only those tattoos that are actually present in the uploaded photos.\n\nCreate a photorealistic black-and-white atmospheric close-up shot of a couple, replicating the composition and poses of the reference as accurately as possible.\n\nThe man is on the right, shot in profile from approximately the chest up, with his torso slightly turned away from the camera. He is wearing black clothing. He holds a lit cigarette in his lips, from which a thin, natural trail of smoke rises upward.\n\nThe woman is on the left and positioned significantly lower than the man, pressed closely against him. She tilts her head back and looks up at his face. With one hand, the woman touches his chin from below, slightly supporting his face with her palm; her other hand rests on his shoulder and upper chest. Her fingers are relaxed, and her nails are long and neat.\n\nThe couple's faces are very close to each other, but they are not kissing. The man is looking away, and the woman is looking up at him from below. A sense of tense, intimate closeness is felt between them.\n\nThe background is almost entirely dark and minimalist. Strictly black-and-white photography, very weak directional lighting, deep grainy shadows, muted highlights on the skin, pronounced analog film grain, a bit of smoke, and a slight softness of focus. Raw 35mm film photography aesthetic, a spontaneous nighttime shot, dark cinematic mood. Preserve the natural anatomy of the hands, fingers, and faces.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "722",
+    "title": "Urban Romance Mirror",
+    "image": "prompt-722.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance of the people from the reference.\n\nCreate a photorealistic mirror selfie of a couple, replicating the composition and poses of the reference as accurately as possible. The action takes place in a public space with a large mirror, white tiles on the walls, and dark doors in the background.\n\nThe man stands on the left, sideways to the mirror, significantly taller than the girl. He is wearing a black oversized jacket and a black baseball cap with the brim facing forward. He leans toward the girl, turns his head toward her, and reaches out with his lips toward her.\n\nThe girl stands on the right, close to the man. In one hand at chest level, she holds a black smartphone and is photographing their reflection. She is wearing a white T-shirt and a loose gray bomber jacket, unzipped at the front; a strap from a small black bag crosses over her shoulder. Her hair is long and loose. She tilts her head slightly toward the man and pouts her lips toward him. Their lips are almost touching—the moment immediately before a kiss.\n\nThe shot is approximately from the hips up; the couple occupies almost the entire space of the mirror. Maintain a small distance between the phone and the girl's face so that the smartphone does not obscure her appearance. Muted, cool indoor lighting, deep shadows, slightly desaturated colors, light film grain, and minor photographic imperfections. The aesthetic is a casual 2000s mirror selfie, a spontaneous romantic shot without studio staging.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
