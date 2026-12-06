@@ -7838,5 +7838,60 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "736",
+    "title": "Midnight Club Pulse",
+    "image": "prompt-736.png",
+    "positive": "Use the uploaded photos of the woman and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance or tattoos of the people from the reference.\n\nCreate a photorealistic, spontaneous night shot of a couple in a dark club, replicating the composition, body positioning, and mood of the reference as accurately as possible.\n\nThe woman is on the left and slightly in front of the man, very close to the camera. She is wearing a black tight-fitting top. One of her hands is raised in front of her face, partially obscuring it, with fingers pointing upward; her second hand is raised and bent above her head, with the elbow positioned directly in front of the man. The woman is wearing large hoop earrings and delicate jewelry.\n\nThe man is on the right, behind the woman, with his face partially obscured by her raised hand. He is wearing a black T-shirt. He is reaching his hand directly toward the lens, making the hand appear large due to perspective, and is demonstratively showing his middle finger to the camera, just like in the reference. He has a massive metal watch on his wrist. Add tattoos to the arm only if they are present in the uploaded photo of the man.\n\nThe shot is very tight and intentionally imperfect, like a candid photo taken during a party. The background is almost complete darkness with bright, saturated blue-purple neon lighting and a decorative floral pattern on the right.\n\nShot with direct on-camera flash: the skin and the man's hand closest to the lens are heavily illuminated, while the background remains almost black. Include slight digital noise, deep shadows, high contrast, slightly gritty processing, and a late-2000s nightclub flash photography aesthetic. Do not make the shot look studio-quality or perfectly polished.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "737",
+    "title": "Golden Hour Romance",
+    "image": "prompt-737.png",
+    "positive": "A cinematic, romantic portrait of a stylish young couple at sunset. The man is wearing a sharp black tailored suit with a thin black tie, leaning in closely to the woman. The woman has long, voluminous wavy dark hair, wearing an elegant black strapless evening dress and gold jewelry. They are looking at each other with deep chemistry. The background features a luxury villa garden overlooking a calm sea or lake during golden hour, with warm orange and teal sky. High-end lifestyle photography, soft natural lighting, blurry elegant crowd in the far background, 8k resolution, fashion magazine aesthetic.\n\n- Composition: Close-up shot, profile view. Emphasis on the interaction of the couple and the \"chemistry\" between them.\n- Lighting: Golden hour, sunset glow. This creates soft highlights on the skin and hair.\n- Clothing Style: Black tie, formal evening wear, luxury aesthetic. It is important to specify details: black suit, strapless dress, gold accessories.\n- Location: Mediterranean coast, luxury terrace, lush greenery.\n\nparameters --ar 2:3 and --stylize 250",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 11%"
+  },
+  {
+    "id": "738",
+    "title": "Golden Amber Intimacy",
+    "image": "prompt-738.png",
+    "positive": "Create an ultra-realistic, sensual, cinematic photograph of an adult couple in a bedroom, vertical format 3:4, luxury intimate cinematic editorial aesthetic / warm 35mm film photography, maximum detail, photorealism, 8K quality.\n\nSTRICT PRESERVATION OF APPEARANCE:\nUse the two uploaded photos of the man and the woman as the sole sources of their appearance. Preserve the individual facial features of each as accurately as possible: head shape, face oval, eye shape and color, eyebrows, nose, lips, cheekbones, jawline, natural asymmetry, age, skin tone, physique, and proportions.\nFor the man, preserve the short dark haircut, beard shape, pronounced musculature, and original hair color. For the woman, preserve the light blonde hair, length and shade, lip shape, eye shape, and all recognizable facial features. Do not mix the features of the man and the woman, do not replace faces, and do not alter their individuality.\n\nCOMPOSITION AND POSES:\nThe man sits on the left, slightly behind the woman, on the edge of a large bed. He is wearing a tight-fitting simple black t-shirt and dark trousers. His broad shoulders and muscular arms are emphasized by soft side lighting.\nThe woman sits in front of the man, sideways between his legs, pressing her back and shoulder against his chest. The man gently embraces her from behind. One of his hands rests on her waist and abdomen over the silk dress, and his other palm is placed on the outer side of her thigh.\nThe man tilts his head slightly toward the woman's neck, his gaze directed downward. His pose expresses tenderness, closeness, and care.\nThe woman's torso is slightly turned to the right, one leg is bent and raised, creating a beautiful diagonal line in the composition. Her head is slightly lowered, her face turned in an expressive profile, her gaze directed downward. Her facial expression is calm, romantic, and natural.\n\nWOMAN'S LOOK:\nThe woman is wearing an elegant black silk slip dress with thin straps, open shoulders, and beautifully draping fabric. The silk softly reflects the golden light, creating deep highlights and natural folds.\nWith one hand, the woman carefully holds the top part of the dress near her chest.\nHer long blonde hair is gathered in a messy evening hairstyle with soft volume. A few thin strands freely frame her face. The original blonde shade must be strictly preserved.\nThe makeup is evening and elegant: expressive eyelashes, soft brown eyeshadow, delicate contouring, and nude lips with a light satin sheen.\n\nINTERIOR AND ATMOSPHERE:\nA luxurious modern bedroom in dark chocolate, coffee, and black tones. Behind the couple is a large bed with a soft, casually rumpled dark bedspread and voluminous pillows.\nIn the foreground, there are several glass candle holders with burning candles. Their flame creates a beautiful golden bokeh. In the background, a bedside lamp glows softly. The interior is immersed in deep, warm shadows.\n\nLIGHTING AND CAMERA:\nVery warm, golden-amber cinematic light. The main light source is positioned to the side and slightly in front, softly highlighting faces, shoulders, hands, and the texture of the silk.\nDeep brown-black shadows, high but natural contrast, realistic skin texture, soft light transitions, and light analog film grain.\nShot on a professional full-frame camera, 50mm lens, f/1.8, shallow depth of field, natural bokeh, expressive composition with an emphasis on faces and the embrace.\n\nFINAL AESTHETIC:\nExpensive romantic fashion photography, like a frame from an art film. A sensual, elegant, emotional atmosphere of intimacy between two lovers. Natural poses and touches, no artificial posing.\n\nIMPORTANT: Maximum recognizability of both people based on the uploaded photos. Realistic anatomy, natural hands and fingers, correct body proportions. No changes to faces, no extra limbs, no plastic skin, no excessive retouching, no distortions, or cartoonish effects. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "739",
+    "title": "Intimate Mirror Reflection",
+    "image": "prompt-739.png",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, hair color, and length. Do not copy the appearance of the people from the reference and do not mix the features of the man and the girl.\n\nCreate a photorealistic mirror selfie of the couple, repeating the composition, poses, and angle of the reference as accurately as possible. The shot is vertical, taken from approximately the hips up in a modern room with large light-beige tiles on the wall.\n\nThe man stands on the left, closer to the mirror, wearing a loose black T-shirt. His torso is slightly turned toward the girl. In his raised hand in front of his face, he holds a black smartphone with a dark case and a circular magnetic ring, so the phone partially obscures his face. His head is slightly tilted toward the girl. If there are tattoos, jewelry, or other individual details in the original photo of the man, preserve their exact placement and appearance; do not copy the man's tattoos from the reference.\n\nThe girl stands on the right, close to the man, slightly turning her body sideways to the mirror and bringing her face close to his. She is looking at the man, her lips slightly parted. She is wearing a tight black long-sleeved top and dark high-waisted jeans. Her hair is long, loose, straight, and smooth, falling naturally down her back. With one hand, the girl gently embraces the man around the waist.\n\nPreserve the feeling of an ordinary spontaneous selfie: slightly imperfect mobile sharpness, soft warm indoor light, natural shadows, light grain, and realistic skin texture. No studio lighting, no excessive retouching, and no changes to the couple's appearance.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "740",
+    "title": "Urban Romance Reflection",
+    "image": "prompt-740.png",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance of the people from the reference.\n\nCreate a photorealistic mirror selfie of a couple, replicating the composition and poses of the reference as accurately as possible. The action takes place in a public space with a large mirror, white tiles on the walls, and dark doors in the background.\n\nThe man stands on the left, sideways to the mirror, significantly taller than the girl. He is wearing a black oversized jacket and a black baseball cap with the brim facing forward. He leans toward the girl, turns his head toward her, and reaches out with his lips toward her.\n\nThe girl stands on the right, close to the man. In one hand at chest level, she holds a black smartphone and is photographing their reflection. She is wearing a white T-shirt and a loose gray bomber jacket, unzipped at the front; a strap from a small black bag crosses over her shoulder. Her hair is long and loose. She tilts her head slightly toward the man and stretches her lips toward him. Their lips are almost touching—the moment immediately before a kiss.\n\nThe shot is approximately from the hips up; the couple occupies almost the entire space of the mirror. Maintain a small distance between the phone and the girl's face so that the smartphone does not obscure her appearance. Muted, cool indoor lighting, deep shadows, slightly desaturated colors, light film grain, and minor photographic imperfections. The aesthetic is a casual 2000s mirror selfie, a spontaneous romantic shot without studio staging.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
