@@ -6474,5 +6474,115 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "612",
+    "title": "Autumn Urban Gaze",
+    "image": "prompt-612.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length from the uploaded photo.\n\nCreate a photorealistic autumn street-style portrait, shot from above with a wide-angle camera. The girl is standing on a city path and looking directly up into the lens, her head slightly tilted back, with a wide natural smile showing her teeth. The camera is noticeably above head level, causing the face and upper body to appear visually closer to the lens, while the legs recede downward into perspective.\n\nThe girl is wearing a black oversized chunky knit sweater with a high collar, the bottom of which almost hides her shorts, and black high knee boots. She is wearing large oval glasses with thick dark brown frames and clear lenses. Small gold hoop earrings are in her ears.\n\nHer hair is down and styled in a voluminous, smooth blowout with large soft curls and ends curled inward. The hair is pulled away from her face by a wide fabric headband with a dark vintage print. Strictly preserve the hair color from the uploaded photo. The makeup is polished and feminine: long separated lashes, neat eyebrows, soft contouring, warm blush, and glossy nude-pink lips.\n\nIn the background, there is a dark asphalt path, scattered dry yellow autumn leaves, a low stone wall, a black wrought-iron fence, and dense green foliage. Soft natural daylight, a cozy early autumn atmosphere. The aesthetic of a candid smartphone lifestyle shot: natural skin, sharp details of hair and clothing, slight wide-angle perspective distortion, without plastic retouching, CGI, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "613",
+    "title": "Velvet Vanity Glow",
+    "image": "prompt-613.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length from the uploaded photo.\n\nCreate a photorealistic feminine shot in a modern luxury bathroom. The girl is sitting directly on a light tiled floor, leaning her back and shoulder against a large, freestanding white bathtub. Her legs are stretched forward and elegantly crossed, with her torso slightly turned to the side. In one hand, she holds a black oval hand mirror and looks intently into it, while with her other hand, she carefully applies lip liner. Her facial expression is calm and focused.\n\nThe girl is wearing a short, tight-fitting slip dress in pale pink with large black polka dots and thin spaghetti straps. The deep neckline and bottom hem are adorned with soft light-yellow ruffles, and there is a small decorative pink bow on the chest. The dress is very short, emphasizing her figure and long legs. On her feet are black pointed-toe slingback heels with thin stiletto heels and small bows.\n\nHairstyle: long loose hair, smooth and perfectly straight, with a neat part; the hair is combed back from the face and flows freely down her back almost to the waist. Strictly preserve the hair color from the uploaded photo. The makeup is expressive and glamorous: even glowing skin tone, emphasized cheekbones, neat eyebrows, long eyelashes, thin eyeliner, soft neutral eyeshadow, and nude-pink lips.\n\nThe bathroom is decorated in warm gray-beige tones: large stone tiles on the walls, a glass shower partition, a brass shower system, a white oval bathtub, and soft recessed ceiling lighting. A slender glass of white wine stands on the floor near the girl. The atmosphere is of an expensive home lifestyle shot, with warm muted light, light film grain, natural skin and hair texture, realistic proportions, without plastic retouching or CGI, and without text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "614",
+    "title": "Golden Ranch Romance",
+    "image": "prompt-614.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve real facial features, proportions, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length from the uploaded photo.\n\nCreate a photorealistic atmospheric photoshoot at a country ranch. The girl is sitting relaxedly in a vintage wooden armchair with floral upholstery in the middle of a golden field. In the foreground, next to the chair, lies a large, fluffy black-and-white dog.\n\nShe is wearing a romantic white mini dress with voluminous sleeves, an open neckline, lace ruffles, and a wide dark corset belt at the waist. On her head is a light-colored wide-brimmed cowboy hat; on her feet are tall dark brown leather boots.\n\nThe girl is semi-reclining in the chair, one leg stretched forward, the other slightly bent. With one hand, she holds a vintage hunting rifle next to the chair, pointed safely downwards, while her other hand touches her chin. Her facial expression is calm, with her gaze directed to the side.\n\nWarm golden sunset light, soft sun flares, dry grass, natural brown and beige tones. Western countryside aesthetic, high-end editorial shoot, natural textures, and cinematic color grading.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "615",
+    "title": "Autumn Meadow Serenity",
+    "image": "prompt-615.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, face shape, eyes, nose, lips, and individual characteristics. Do not copy the model's appearance from the reference. Preserve the hair color and length from the uploaded photo.\n\nCreate a photorealistic atmospheric shot in an open countryside field. The girl is sitting on the grass amidst spacious rolling meadows, with low greenish-brown hills and a few trees visible in the background.\n\nShe is wearing an oversized burgundy chunky knit sweater with long loose sleeves, a short white dress or skirt peeking out from under the sweater, tall black leather knee-high boots, and a wide white headband.\n\nThe girl is sitting on the grass, one leg bent and raised, one hand resting loosely on her knee, her head slightly tilted to the side. Her eyes are closed, and her facial expression is relaxed and peaceful.\n\nHer hair lies naturally on her shoulders, with individual strands framing her face. The makeup is light and natural, with a gentle blush and natural lips.\n\nSoft diffused daylight, a muted natural color palette, cozy countryside autumn aesthetic, casual lifestyle photography, realistic proportions, and natural skin texture.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "616",
+    "title": "Rustic Western Glamour",
+    "image": "prompt-616.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features and individual characteristics. Do not copy the model's appearance from the reference. Preserve the hair color from the uploaded photo.\n\nCreate an atmospheric photorealistic fashion shot at a ranch. The girl is standing next to a large black horse by a reddish-brown wooden stable fence. The horse is positioned directly next to her, with its head visible near her shoulder.\n\nThe girl is wearing a tight dark brown high-neck top, black high-waisted short leather shorts, a voluminous dark jacket with fur trim, long brown leather gloves, and a wide-brimmed brown cowboy hat. On her feet are tall suede boots in a brown shade.\n\nHer hair is long, voluminous, and falls freely in large waves over her shoulders. The makeup is expressive western glam: emphasized eyes, bronzing contouring, and nude lips.\n\nThe girl poses confidently, with one hand on her waist, looking toward the camera. Warm directional light, deep shadows, rich brown tones, luxury western editorial aesthetic, realistic photography.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "617",
+    "title": "Amber Leather Echo",
+    "image": "prompt-617.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, individual characteristics, and skin tone. Do not copy the appearance of models from the references. Maintain the hair color and length from the uploaded photo.\n\nCreate a stylish photorealistic fashion shot in a modern interior. The girl is standing in front of a mirrored glass door, with the camera positioned slightly below face level. Both hands are raised above her head, palms gracefully touching, fingers relaxed.\n\nShe is wearing an oversized voluminous brown leather jacket with wide sleeves, massive pockets, and metal zippers. Underneath the jacket is a black tight-fitting cropped sweater with a high neck, paired with a black high-waisted tight skirt. On her face are large glasses with brown tinted lenses in a chunky frame, gold hoop earrings, and several thin rings.\n\nHer hair is styled in soft voluminous waves, with makeup featuring glowing skin, expressive eyelashes, and nude glossy lips. Warm camera flash, light grain, luxury street style aesthetic, natural textures of skin and fabric.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "618",
+    "title": "Rosy Urban Elegance",
+    "image": "prompt-618.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length as shown in the uploaded photo.\n\nCreate a photorealistic street-style shot on a European city street. The girl is walking right down the center of the road between tall, light-colored historical buildings; cars and scooters are parked on both sides. The shot is almost full-length from eye level, with the background slightly blurred.\n\nThe girl is wearing a striking monochrome pink outfit: a long, voluminous oversize coat in a deep dusty pink shade reaching almost to the ankles, with a loose-fitting high-neck knitted sweater in the same pink color underneath. On the bottom, a short blue denim mini-skirt and high pink knee-high boots. In one hand, she carries a small structured black handbag.\n\nShe is wearing narrow rectangular black sunglasses. Her hair is down, naturally styled, and falls freely over her shoulders; strictly preserve the color and length from the uploaded photo.\n\nThe pose is confident and casual: the girl is walking toward the camera, touching her hair near her temple with one hand, while the other hand is down holding the handbag. Her facial expression is calm, slightly serious, with relaxed lips.\n\nThe makeup is neat soft glam: even glowing skin, emphasized eyebrows, soft contouring, warm blush, and nude-pink lips. Natural cool daylight, realistic urban photography in the aesthetic of Parisian street style / luxury fashion blogger, light depth of field, natural proportions, and fabric textures. No CGI, excessive retouching, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "619",
+    "title": "Autumnal Motion Bliss",
+    "image": "prompt-619.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length from the uploaded photo.\n\nCreate a photorealistic, lively autumn shot on a city street. The girl is captured almost in full length in a moment of movement, as if she is happily twirling among falling leaves. Her body is turned half-profile, one leg slightly ahead of the other, hands naturally raised in motion. She is looking into the camera and smiling broadly and sincerely, with teeth visible. Large, dry maple leaves are flying in the air around her, with some leaves close to the lens and slightly blurred by motion.\n\nThe girl is wearing an oversized, voluminous, elongated milky-white knitted sweater with a large textured knit and loose long sleeves, paired with straight, loose dark brown trousers. The look is simple, cozy, and natural.\n\nHer hair is loose, voluminous, and slightly disheveled by the movement and the autumn wind, with individual strands beautifully flying around her face and shoulders. Strictly preserve the color, length, and natural texture of the hair from the uploaded photo. The makeup is natural: fresh skin, soft blush, neat eyebrows, emphasized lashes, and natural lips.\n\nIn the background is a light-colored facade of an old city building with tall dark windows and steps at the entrance. The ground is thickly covered with brown and golden autumn leaves. Soft, warm evening light, slightly muted autumn tones, a shallow depth of field, and a slight natural motion blur to convey movement.\n\nThe aesthetic of spontaneous film lifestyle photography: warm grain, slightly vintage color reproduction, vivid emotions, natural dynamics, realistic skin and anatomy, without plastic retouching, CGI, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 32%"
+  },
+  {
+    "id": "620",
+    "title": "Autumn Estate Elegance",
+    "image": "prompt-620.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the color, length, and characteristics of the hair from the uploaded photo.\n\nCreate a photorealistic autumn shot on the grounds of an ancient European estate. The girl is standing full-length on a wide path among tall trees with golden-brown autumn foliage. A beautiful historical building with a tower and a light stone facade is visible in the background.\n\nThe girl is wearing a tight-fitting white long-sleeved turtleneck with slightly emphasized shoulders, tucked into a short, voluminous high-waisted sun skirt. The skirt is made of thick fabric in a large plaid pattern with dark blue, mustard, brown, and beige tones. On her feet are black high leather lace-up boots with chunky soles. She is wearing large dark sunglasses on her face.\n\nThe girl stands directly facing the camera, with one leg slightly placed in front of the other. With both hands, she carefully holds the edges of her skirt and spreads them slightly to the sides, creating a beautiful symmetrical shape. The pose is feminine and confident.\n\nHer hair is styled in voluminous soft waves and falls freely over her shoulders; do not change the original hair color. The makeup is a neat soft glam with even, glowing skin and nude lips.\n\nWarm, low autumn sunlight, long soft shadows, golden tones of the foliage, atmospheric depth of field. The aesthetic of stylish autumn fashion photography, natural skin and fabrics, realistic body proportions, high detail, slight blur of the distant background. No CGI, plastic skin, deformations, extra fingers, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 3%"
+  },
+  {
+    "id": "621",
+    "title": "Urban Grunge Editorial",
+    "image": "prompt-621.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the color, length, and characteristics of the hair from the uploaded photo.\n\nCreate a photorealistic street fashion shot in a narrow urban alleyway. The girl is walking directly toward the camera along a long reddish-brown brick wall. Underfoot is cracked gray asphalt, with the background receding into perspective, creating the atmosphere of a casual urban street-style shoot.\n\nThe girl is wearing an oversized, loose long plaid shirt in dark gray-black and muted brown tones, worn open over a loose black t-shirt with a vintage light graphic print. On the bottom, a short black pleated mini-skirt with a high waist. On her feet, black leather lace-up boots with a chunky sole.\n\nThe girl is in motion: one leg is confidently stepped forward, arms are naturally hanging at her sides, shoulders are relaxed. Her head is slightly lifted, her gaze directed forward with a slightly detached, confident facial expression.\n\nHer hair is down, slightly messy and voluminous, with individual strands naturally framing her face; do not change the original hair color or length. The makeup is natural with a light accent on the eyes and nude lips.\n\nSoft daylight, a slightly overcast urban atmosphere, muted color correction, natural textures of brick, asphalt, skin, and clothing. Editorial street style aesthetic with a slight grunge mood, realistic body proportions, high detail, and natural photographic processing. No CGI, plastic skin, deformations, extra fingers, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 0%"
   }
 ];
