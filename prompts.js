@@ -6584,5 +6584,115 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 0%"
+  },
+  {
+    "id": "622",
+    "title": "Creamy Street Serenity",
+    "image": "prompt-622.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length as shown in the uploaded photo.\n\nCreate a photorealistic everyday fashion shot. The girl is sitting on a low metal bench against a white wall with horizontal panels, feet placed side by side, knees slightly together. The shot is almost full-length, with the camera positioned directly in front of her.\n\nThe girl is wearing a relaxed monochrome milk-cream oversized suit: a loose hoodie with long voluminous sleeves and very wide sweatpants that form soft folds and almost cover the shoes. On her feet are gray-beige sneakers. A small voluminous bag in dark green-brown shades sits next to her on the bench.\n\nHer hair is gathered in a high sleek ponytail, neatly combed back at the roots, with the length of the ponytail styled in a large soft wave. The original hair color must be strictly preserved from the uploaded photo. On her face, she wears large rectangular glasses with transparent, slightly tinted lenses and a massive brown frame.\n\nThe pose is cute and lively: the girl raises both hands to her face and presses her palms against her cheeks, with elbows pointing down. Her eyes are closed, and she has a wide, natural smile with visible teeth. Long light-colored manicure, with several massive gold rings on her fingers.\n\nThe makeup is neat soft glam: even skin, emphasized eyebrows, long lashes, warm blush, soft bronzer, and pinkish-brown lips. Natural diffused daylight, calm neutral tones, casual cozy street style / casual Instagram photo aesthetic. Realistic texture of fabric, skin, and hair, without CGI, excessive retouching, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 11%"
+  },
+  {
+    "id": "623",
+    "title": "Mistbound Peak Euphoria",
+    "image": "prompt-623.jpg",
+    "positive": "A cinematic, atmospheric medium shot of a young woman standing on a high-altitude mountain viewing deck with wooden and wire railings, overlooking a breathtaking panorama of majestic green alpine cliffs, rocky peaks, and mist-veiled valleys under an overcast, cloudy sky.\nShe is leaning back against the wooden rail with both arms outstretched along it, head tilted gracefully backward facing upward toward the sky in a carefree, euphoric pose. She has straight, sleek dark black hair blowing gently in the wind and wears subtle sunglasses.\nShe is dressed in sporty outdoor casual attire: a plain white fitted short-sleeve crop top, low-rise grey cargo trousers secured with a light-colored belt, and a grey sweatshirt loosely tied around her waist. Subtle tattoos are visible on her side and arms.\nCool alpine mountain atmosphere, soft natural diffused daylight through mist, authentic lifestyle photography, high dynamic range, hyper-realistic, detailed texture of rocky mountain cliffs, 35mm film aesthetic, photorealistic, 8k resolution. --ar 3:4 --v 6.1 --style raw",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "624",
+    "title": "Urban Bloom Chic",
+    "image": "prompt-624.jpg",
+    "positive": "A photorealistic street lifestyle full-body shot of a young, slender girl against a background of dark gray wooden building siding and a blooming pink bush. The girl poses casually: one hand is raised to her head, fingers touching her hair, while in her other hand she holds a clear plastic cup of iced coffee with a straw. She has light blonde hair gathered in a high, messy half-up ponytail (\"malvinka\") with loose strands softly framing her face. Her facial features are delicate, with light natural makeup and a soft half-smile. She is wearing a gray melange knitted sweater with a voluminous textured diamond and cable knit pattern, worn over a white shirt with a neat collar. The sweater is slightly lifted at the side, revealing her waist. Around her neck are layered gold chains with pendants. On the bottom, she wears a short black pleated skirt made of thick fabric with decorative buckles on the waistband. On her feet are tall black leather knee-high biker-style boots with buckles. Soft diffused daylight, realistic proportions, natural skin and fabric textures, depth of field, modern urban street style aesthetic, high detail quality 8k.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 19%"
+  },
+  {
+    "id": "625",
+    "title": "Autumn Countryside Muse",
+    "image": "prompt-625.jpg",
+    "positive": "Photorealistic atmospheric full-length countryside shot: a young attractive girl with refined features, almond-shaped eyes, a neat nose, and plump lips stands in a field near a wire horse paddock fence. In the background next to her stand horses (a bay with a white mark on its forehead and a palomino), and in the distance, an autumn forest with golden-brown trees and hills is visible. The girl has long wavy blonde hair with a soft ombre, styled in smooth waves over her shoulders. She looks directly into the camera with a calm, expressive gaze. She is dressed in a cozy oversized chunky knit sweater in a soft pink color with a large relief cable pattern, a short white fluffy skirt, white leg warmers, and high tobacco-brown suede boots with buckles. In her lowered hand, she holds a woven basket with a light fabric lining. Soft diffused daylight of a cloudy day, warm pastel autumn color palette, texture of dry grass, detailing of knitwear and leather, countryside lifestyle aesthetic, depth of field, high resolution.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "626",
+    "title": "Urban Crimson Elegance",
+    "image": "prompt-626.jpg",
+    "positive": "Photorealistic street fashion shot of a stylish young woman crossing a busy European city street with cars and architectural buildings in the background. The girl is captured in a dynamic stride with a slight turn of her body toward the camera. She has an elegant updo with voluminous light-colored bangs on a side part, smoothly styled to the side. On her face are narrow black cat-eye sunglasses, neat facial features, expressive plump lips with a light nude gloss, and delicate earrings. She is wearing a striking monochrome leather ensemble in a deep burgundy (marsala/cherry) shade: a long, oversized glossy leather trench coat with accent lapels, a matching short leather mini-skirt with a wide belt, and a crisp white classic fitted shirt with an open collar and a thin chain around her neck. In her hand, she holds a minimalist structured handbag made of the same dark burgundy glossy leather with two handles and a metal zipper. Soft diffused daylight of a cloudy city, contrasting depth of field with cinematic blur of cars and urban bustle in the background, rich texture of patent leather, sharp fabric details, realistic proportions, street style and high fashion aesthetic, 8k.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "627",
+    "title": "Maple Gown Illusion",
+    "image": "prompt-627.jpg",
+    "positive": "A creative autumn photograph featuring a forced perspective optical illusion in an autumn park. In the foreground, in the upper left corner, a person's hand is visible holding a large, carved yellow maple leaf by its stem. Due to the perspective, the leaf is perfectly positioned over the silhouette of a girl in the middle ground, creating the visual effect of a voluminous ball gown skirt made of maple leaves.\n\nIn the middle ground, a young, cheerful girl with wavy hair stands on a dirt park path covered in golden leaves. She is smiling, tilting her head slightly to the side and upward, with one hand gracefully raised above her head in a dance gesture and the other slightly extended to the side.\n\nThe girl is dressed in a light beige-gray knitted sweater, thin black sheer tights, and black leather lace-up boots.\n\nIn the background is a sunny autumn park with golden birches and tall evergreen spruces under a clear blue sky. Warm sunlight, natural organic tones of golden autumn, a lively and playful atmosphere, and high detail in the textures of the leaf, fabric, and tree bark.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "628",
+    "title": "Autumnal Elegance",
+    "image": "prompt-628.jpg",
+    "positive": "Photorealistic atmospheric autumn lifestyle shot of a young attractive girl with long straight hair. She has expressive brown eyes, a neat nose, plump lips, and well-groomed dark eyebrows; her makeup is light and natural. The girl is sitting on a dark brown wooden park bench in an autumn park against a background of green grass and trees, between which garlands of warm glowing light bulbs are strung. She is holding a white thermal cup with a leather strap on the lid, slightly tilting her head and looking down. She is dressed in a light beige loose-fitting trench coat or raincoat with contrasting brown inserts on the sleeves over a light knitted sweater. On her feet are high black leather knee-high jockey-style boots with silver metal hardware. Beside her on the bench lie cozy details: a plaid blanket, a round woven straw basket bag with a newspaper and a package peeking out, dry oak leaves, and a closed translucent white umbrella with a white curved handle. Soft diffused daylight of a cloudy autumn day with a warm accent glow from the garlands in the background, a muted natural color palette, cozy autumn and old money aesthetics, natural texture of skin, fabric, and wood, depth of field, high resolution 8k.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "629",
+    "title": "Golden Autumn Reflection",
+    "image": "prompt-629.jpg",
+    "positive": "An atmospheric creative autumn self-portrait through a rectangular mirror with a thin golden frame, placed directly on the forest floor amidst a carpet of fallen dry leaves. In the mirror's reflection, a young girl with long wavy hair is visible. She is wearing a beige-brown brimmed felt hat, round dark sunglasses, and a cozy oversized sand-caramel colored sweater with a chain around her neck. In one hand, she holds a vintage black camera with a signature strap, pointed into the mirror to take a shot, and in the other, a carved bright yellow autumn maple leaf. In the mirror's reflection behind the girl, an autumn forest is visible with tall tree trunks and canopies of gold and copper foliage. The foreground of the shot is softly blurred with out-of-focus yellow leaves, creating a voyeuristic effect and depth. Warm diffused light of the golden autumn, cinematic composition with a \"frame within a frame\" effect, detailed textures of bark, wool fabric, glass, and leaves, natural autumn tones, 8k.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "630",
+    "title": "Crimson Elegance Portrait",
+    "image": "prompt-630.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, natural asymmetry, and body proportions. Do not copy the appearance of the girl from the reference.\n\nCreate a maximally photorealistic luxury fashion portrait of the girl in a modern, bright house, precisely repeating the composition, pose, look, and angle of the reference. The girl is standing on the top floor near a glass staircase railing, shot from approximately the knees up. Her torso is slightly turned sideways, one hand is tucked behind her and resting on her waist/hip, the other is hanging freely. Her back is slightly arched, and her hip is slightly pushed to the side. Her head is turned toward the camera, gaze directly into the lens, lips slightly parted.\n\nThe girl is wearing a long, form-fitting, bright red floor-length evening dress that emphasizes her figure. The top of the dress is very expressive: a deep V-neckline, draping around the neck, an open décolletage and shoulder area, and long tight sleeves with cutouts at the shoulders. The fabric is smooth, elastic, matte-satin, beautifully hugging the waist and hips.\n\nHairstyle: hair is smoothly combed away from the face and gathered into a neat high or mid-height ponytail, without excess volume, with a perfectly smooth line at the roots. A few thin strands may be left near the face only if it matches the girl's original photo. Do not change or describe the hair color—use the real hair color from the uploaded photo.\n\nMakeup is evening, expensive, and neat: well-defined eyebrows, long thick eyelashes, a thin elongated black eyeliner wing, soft neutral-brown eyeshadow, expressive contouring, pinkish-peach blush, glowing skin, and glossy nude-pink lips. Large gold drop earrings are on her ears.\n\nInterior—a very bright, modern luxury house with white walls, high ceilings, glass railings, and a white staircase. To the left are huge panoramic windows from floor to almost ceiling, with a green garden and neighboring modern houses behind them. A large multi-tiered crystal chandelier hangs from the ceiling, reflecting the daylight.\n\nLighting is bright natural daylight, soft and clean, with realistic highlights on the skin, dress, and glass. Color correction is neutral and expensive, without excessive saturation. Aesthetic of luxury lifestyle photography, high-end fashion portrait, modern mansion editorial, natural skin, realistic anatomy, high detail, without plastic retouching or CGI effect.\n\nWithout changing the face, without someone else's tattoos or piercings, without deformation of hands, fingers, or body, without extra limbs, text, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "631",
+    "title": "Sultry Sofa Silhouette",
+    "image": "prompt-631.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, body proportions, and individual characteristics. Do not copy the appearance of the girl from the reference.\n\nCreate a maximally photorealistic home fashion portrait on a sofa, precisely repeating the composition, pose, clothing, and angle of the reference. The girl is reclining sideways on a large light-beige fabric sofa, her torso slightly raised. One arm is tucked behind her head, touching her hair, while the other lies relaxed along her body. Her legs are stretched forward toward the camera and slightly crossed, so due to perspective, they occupy a significant portion of the lower half of the frame. The girl looks directly into the lens with a calm, confident, and slightly bold expression.\n\nShe is wearing a tight-fitting black mini-jumpsuit / bodysuit with decorative shaped cutouts on the sides and waist area, creating a mesh-pattern effect. One sleeve is long, while the other shoulder is bare. The outfit emphasizes the silhouette but must look like real clothing made of thick elastic fabric, without a CGI effect.\n\nOn her feet are transparent sandals with thin straps and very high metal stilettos; the feet are close to the camera and slightly enlarged by the perspective of a wide-angle lens.\n\nHairstyle: very long, thick hair, loose, with a straight base and soft natural waves throughout the length. The hair lies freely on her shoulder and the sofa. In the front—a long, choppy fringe slightly covering the forehead and part of the eyebrows, with individual thin strands framing the face. Do not change or describe the hair color—use the real color from the girl's original photo.\n\nMakeup is expressive glamour: groomed eyebrows, long thick eyelashes, an elongated black eyeliner wing, soft neutral-brown eyeshadow, light contouring, pink-peach blush, and glossy nude-pink lips. The skin is natural, with realistic texture and no plastic retouching.\n\nThe interior is modern and minimalist: a light-beige sofa, a white wall, two large abstract paintings in a black-and-white palette above the sofa, and a soft decorative pillow to the side. The light is bright and even, like from a smartphone flash or a small camera, with natural soft shadows.\n\nAesthetics: realistic indoor glamour photo / casual luxury social-media portrait, high detail of the face, skin, fabric, and footwear, natural anatomy, and realistic perspective. No foreign tattoos or piercings, no deformation of hands, legs, feet, or toes, no extra limbs, no plastic skin, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 37%"
   }
 ];
