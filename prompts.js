@@ -6100,5 +6100,137 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "578",
+    "title": "Autumnal Forest Dance",
+    "image": "prompt-578.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color as shown in the uploaded photo.\n\nCreate a photorealistic autumn shot in a forest, showing the girl almost in full length. She is standing amidst a thick carpet of dry orange-brown leaves and is spinning joyfully: both arms are spread wide to the sides, one leg is on the ground, and the second is bent at the knee and lifted backward. Her head is slightly lowered, her gaze is directed downward, and she has a wide, natural smile with visible teeth.\n\nThe girl is wearing an oversized, voluminous grey chunky knit sweater with cable patterns and very wide sleeves, short loose white high-waisted shorts with a thin black belt, and tall black knee-high boots. On her head is a wide-brimmed felt hat in a grey-brown shade.\n\nHairstyle as in the photo: hair is down, styled in soft natural waves, with a center part; front strands freely frame the face and partially rest on top of the sweater. Due to the movement, the hair looks slightly tousled. Strictly preserve the hair color from the uploaded photo.\n\nMany dry autumn leaves are swirling in the air around the girl, with some leaves positioned directly in front of her to create an effect of live motion. The background is a dense autumn forest with tall dark trunks and rich copper-orange foliage, softly blurred by depth of field. Warm atmospheric processing in ginger, terracotta, and brown tones, soft diffused light, and a light film texture. Realistic skin, natural texture of the knitwear, hair, and leaves, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "579",
+    "title": "Amber Petal Silence",
+    "image": "prompt-579.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic autumn portrait in nature, a medium shot from approximately the chest up. The girl is standing directly in front of the camera, both hands are raised and tucked behind her head, with elbows spread wide to the sides. Her gaze is directed slightly away from the camera, with a calm and thoughtful expression.\n\nThe girl is wearing a white feminine top with a deep V-neckline and wide straps featuring voluminous wavy ruffles. An unbuttoned, loose flannel plaid shirt in warm shades of brown, caramel, and beige is carelessly draped over her, slipping off her shoulders.\n\nHairstyle as in the photo: hair is gathered high at the back of the head in a voluminous, slightly messy bun, with some hair loosely styled around the base of the bun. A straight center part. Long, thin strands are released on both sides of the face, hanging freely along the cheeks and neck. A few small stray hairs create natural messiness. Strictly preserve the hair color from the uploaded photo.\n\nThe girl is neatly holding a small yellow flower, similar to a miniature sunflower, in the center of her lips, so that her lips are completely covered by the flower and are almost invisible. The flower is positioned horizontally, with petals open around a dark brown center.\n\nIn the background, there are dark tall trees and soft greenery, heavily blurred by depth of field. Bright, warm sunlight breaks through the trees on the right with a soft lens flare. Warm vintage autumn color correction, light film grain, golden-brown tones, soft natural light. Realistic skin, natural texture of hair, fabric, and the flower, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "580",
+    "title": "Autumn Pumpkin Kiss",
+    "image": "prompt-580.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic warm autumn shot at a pumpkin farm. The girl is sitting among large rectangular hay bales, surrounded by many orange pumpkins of various sizes and several light-colored pumpkins. In the background, there is a tall bundle of dried corn stalks. The atmosphere is cozy and autumnal, in warm caramel-orange tones.\n\nThe girl is wearing a soft knitted sweater dress in a warm caramel-brown shade with long voluminous sleeves gathered at the cuffs. On her head is a light-colored wide-brimmed felt hat.\n\nHairstyle as in the photo: long loose hair with natural volume, styled in soft large waves. The part is slightly offset from the center, with front strands freely framing the face, the length falling over the shoulders and chest. The hair looks natural, thick, and slightly tousled. Strictly preserve the hair color from the uploaded photo.\n\nThe girl is holding a small round orange pumpkin on her open palm at approximately face level and is leaning slightly toward it. Her head is slightly turned in profile, her eyes are completely closed, and her lips are closed and puckered forward as if she is blowing a kiss to the pumpkin. Her other hand lies relaxed in front of her body. She has a dark burgundy manicure on her nails.\n\nSoft natural daylight, warm autumn color correction, natural shadows, shallow depth of field. Realistic skin, individual strands of hair, the texture of the knitwear, hay, and pumpkins. The aesthetic of cozy professional lifestyle photography, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "581",
+    "title": "Amber Woodland Drift",
+    "image": "prompt-581.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color as shown in the uploaded photo.\n\nCreate a photorealistic, warm autumn lifestyle shot in a forest completely filled with golden-orange foliage. The girl is sitting sideways on a wide wooden fence, with one leg bent and resting over the other. The shot is approximately mid-calf, surrounded by dense trees with bright autumn leaves.\n\nThe girl is wearing an oversized long plaid shirt-jacket in cream, brown, and gray-beige tones, black tight-fitting leggings, and gray knitted socks. On her feet are high brown-beige suede hiking boots with laces and metal hooks. On her head is a wide-brimmed felt hat in a warm brown shade. A small, structured caramel-brown leather bag sits next to her on the fence.\n\nHairstyle as in the photo: very long loose hair with pronounced volume, styled in large, thick waves and curls. The part is slightly offset from the center; front strands smoothly frame the face and emerge from under the hat, while the main length falls in thick waves over the shoulders and well below the chest. The ends are beautifully curled. Strictly preserve the hair color from the uploaded photo.\n\nThe girl turns her head slightly to the side and smiles joyfully. Her lips are open in a wide, natural smile, showing her teeth. Her gaze is directed slightly away from the camera. The makeup is natural-glam: even skin tone, softly emphasized cheekbones, groomed eyebrows, expressive eyelashes, and a natural lip shade.\n\nSoft natural daylight, warm golden autumn color grading, saturated orange leaves, and a cozy atmosphere. Realistic textures of hair, skin, wool, suede, and wood, a shallow depth of field, and the aesthetic of beautiful lifestyle photography without plastic retouching or CGI. No watermarks or extra text.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 0%"
+  },
+  {
+    "id": "582",
+    "title": "Golden Autumn Whisper",
+    "image": "prompt-582.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color as shown in the uploaded photo.\n\nCreate a photorealistic warm autumn portrait of the girl in a forest. The shot is approximately waist-up; the girl stands in the center among trees and dense golden-orange foliage. Branches with bright autumn leaves are located both behind her and very close to the lens, creating a soft artistic bokeh and a sense of depth.\n\nThe girl is wearing a voluminous mustard-caramel knitted beanie with a small, light, rectangular fabric chevron on the front. The clothing is layered: an oversized light gray denim jacket, from under whose sleeves the wide cuffs of a cozy plaid shirt in cream, blue, gray, and muted orange tones are visible.\n\nHairstyle as in the photo: long hair is completely loose from under the beanie, with pronounced volume and styled in large soft waves. Front strands smoothly frame the face, while the rest of the hair falls in thick wavy curls over her shoulders and chest. The styling is slightly airy and natural. Strictly preserve the hair color from the uploaded photo.\n\nThe girl looks directly into the camera with wide-open eyes. Both palms are raised to her face and completely cover her mouth and lips; the fingers are joined in front of her nose and the lower part of her face, as if she is surreptitiously holding back emotions of surprise or joy. On her fingers are several massive rings with large oval stones in turquoise-green shades. The lips must not be visible at all—they are completely hidden by her palms.\n\nThe makeup is expressive yet neat: even skin, groomed eyebrows, emphasized eyes, long thick lashes, and soft dark eyeliner. The main emotional emphasis is on the large expressive eyes and the hand gesture.\n\nWarm golden-orange autumn color correction, soft natural light, very shallow depth of field, a blurred forest background, and leaves in the foreground. Realistic texture of skin, hair, knitwear, and fabric; a light film atmosphere, without plastic retouching or CGI. No watermarks or extra text.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "583",
+    "title": "Autumn Urban Elegance",
+    "image": "prompt-583.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color as shown in the uploaded photo.\n\nCreate a photorealistic autumn street-style shot on an elegant European street. The girl is walking along the road next to a parked luxury black car. In the background, there is an old red brick facade with black doors, decorative ironwork, green bushes, and climbing plants.\n\nThe girl is shot almost in full length mid-stride. Her body is facing forward, her head is slightly lowered and turned to the side. One hand is near her pocket, and in the other, she holds a voluminous, soft black leather bag.\n\nShe is wearing a long, loose-fitting black coat that reaches almost to her ankles, flowing open during movement. Under the coat, she wears a tight dark brown turtleneck and very short high-waisted brown shorts with a thin black belt featuring a small, round gold buckle. On her legs are sheer black tights and pointed-toe dark brown stiletto heels. She is wearing large dark sunglasses on her face.\n\nHairstyle as in the photo: hair is gathered at the back in a loose, low, messy bun. The styling is voluminous and slightly disheveled, with several long front strands left out to loosely frame the face on both sides, and individual fine hairs naturally wispy at the temples. Strictly preserve the hair color from the uploaded photo.\n\nThe face is partially obscured by the sunglasses, with the gaze directed slightly downward. Lips are closed, expression is calm and confident. Makeup is natural and polished: even skin tone, soft contouring, neatly groomed eyebrows, and nude lips.\n\nSoft natural daylight, muted expensive autumn color grading, realistic folds in the coat and clothing during movement, natural texture of skin and hair. Candid luxury street style aesthetic, as if a spontaneous shot by a fashion photographer, without plastic retouching or CGI. No watermarks or extra text.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 18%"
+  },
+  {
+    "id": "584",
+    "title": "Golden Autumn Bliss",
+    "image": "prompt-584.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic autumn shot at a pumpkin farm. The girl is standing sideways to the camera among a large number of orange pumpkins, her torso slightly turned in profile. She is holding a large round pumpkin in front of her with both hands. Her head is tilted far back, her eyes are closed, and she has a wide, happy smile with visible teeth; the mood is lively and carefree.\n\nThe girl is wearing a tight-fitting top in a warm mustard-caramel shade with off-the-shoulder sleeves, short puff sleeves, and fabric gathers. On the bottom, light blue high-waisted jeans that hug the hips, with a small distressed detail on the leg.\n\nHairstyle as in the photo: very long hair is worn down, cascading almost to the waist in soft, messy waves. The upper side strands are partially pulled back and woven into several thin, loose braids joined at the back of the head, while the main mass of hair remains loose. The hairstyle is slightly disheveled, natural, and voluminous. Strictly preserve the hair color from the uploaded photo.\n\nBehind the girl is a wooden wall made of vertical planks; in front of her, dozens of pumpkins of various sizes are densely arranged on several levels of wooden shelves. Warm, muted autumn color correction with a slight vintage effect, soft natural light, and a bit of film grain. Realistic skin, natural texture of hair, denim, wood, and pumpkins, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "585",
+    "title": "Asphalt Noir Silhouette",
+    "image": "prompt-585.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and natural asymmetry. Do not copy the face of the girl from the reference.\n\nCreate a photorealistic, atmospheric street-fashion photo of the girl on a city street. She is standing almost straight facing the camera, with her torso slightly turned. Her head is tilted slightly and turned to the side, with her gaze cast downward. One hand hangs freely, holding the handle of a small black bag, while with her other hand, she holds an unfolded newspaper at her side.\n\nThe girl is wearing a completely black, multi-layered outfit: a short, tight-fitting corset dress with a deep contoured neckline, layered under a long, formal black oversized coat with massive lapels and pronounced shoulders. Thin black garter straps are visible on her hips, leading into black stockings.\n\nHer hair is styled in a voluminous short bob with a thick, long fringe that almost covers her eyes; preserve the girl's original hair color. The makeup is expressive, with nude-brown lips.\n\nThe background features modern urban architecture, large dark windows, a roadway, and parked cars. The light is muted, slightly overcast; the shot is intentionally dark and atmospheric. Vertical shot approximately to the mid-thigh, cinematic street photography, slightly vintage processing, natural skin and realistic fabrics, without CGI or excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "586",
+    "title": "Caramel Suede Reflection",
+    "image": "prompt-586.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color and length from the uploaded photo.\n\nCreate a photorealistic mirror selfie in a minimalist, bright fitting room or dressing room. The girl is crouching in front of a large mirror, knees bent and held close to her body. The shot is taken from above, roughly down to the mid-calves. In one hand, she holds a black smartphone in front of her face, while her other hand gently touches her cheek. Her head is slightly tilted toward her palm, her gaze is directed at the phone screen, and her expression is calm and slightly thoughtful.\n\nThe girl is wearing an oversized, voluminous suede jacket in a warm caramel-brown shade with wide sleeves and large cuffs. A dark brown top is visible underneath. On her feet are high, loose brown suede boots with wide shafts. The entire look is executed in a warm chocolate-caramel color palette.\n\nHer hair is gathered in a high, sleek, long ponytail: the hair at the roots is perfectly combed back, and the ponytail is thick and straight. Strictly preserve the original hair color from the uploaded photo.\n\nAccessories: large, smooth gold hoop earrings, several chunky gold rings on her fingers, and a long almond-shaped manicure in a milky-nude shade.\n\nMakeup is a soft brown soft glam: neatly defined eyebrows, brown eyeshadow, a thin blended eyeliner, long lashes, warm bronzer, pronounced cheekbone contouring, a muted pinkish-brown blush, and matte-satin nude-brown lips.\n\nThe interior is simple and modern: light beige walls, a white door with a silver handle, light tiles, and a gray rug underfoot. Soft, neutral lighting without harsh shadows. The aesthetic is luxury casual mirror selfie, natural smartphone camera, realistic skin, suede, and body proportions. No CGI, excessive retouching, text, logos, or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "587",
+    "title": "Rustic Harvest Joy",
+    "image": "prompt-587.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color as shown in the uploaded photo.\n\nCreate a photorealistic autumn shot at a pumpkin farm. The girl is sitting cozily inside a brown garden wheelbarrow placed among hay and numerous orange pumpkins. Her legs are stretched forward and casually crossed. She is pressing a large, round, bright orange pumpkin against the right side of her face with both hands and looking directly into the camera. She has a wide, joyful smile with visible teeth.\n\nThe girl is wearing a tight black long-sleeve shirt, light blue wide-leg jeans with distressing and ripped details on the knees and hems, and chunky black boots with thick soles. A thin strap of a small dark bag passes over her shoulder. Minimalist jewelry and rings.\n\nHairstyle as in the photo: hair is gathered at the top in a voluminous, messy bun with slight volume at the roots. A center part, with two long, loose strands released on both sides of the face, softly framing the cheeks. A few thin strands of hair naturally stick out near the temples. Strictly preserve the hair color as shown in the uploaded photo.\n\nDry wood chips and straw lie around the wheelbarrow; behind it, large rectangular hay bales are stacked, with many pumpkins of various sizes placed on and around them. A warm autumn atmosphere with natural orange, golden-brown, and straw hues. Soft natural light, a smartphone candid photo effect, realistic skin, hair, denim, hay, and pumpkin textures, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 6%"
+  },
+  {
+    "id": "588",
+    "title": "Autumn Pumpkin Harvest",
+    "image": "prompt-588.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color as shown in the uploaded photo.\n\nCreate a photorealistic autumn shot at a pumpkin farm. The girl is sitting cozily inside a brown garden wheelbarrow placed among hay and numerous orange pumpkins. Her legs are stretched forward and casually crossed. She is pressing a large, round, bright orange pumpkin against the right side of her face with both hands and looking directly into the camera. She has a wide, joyful smile with visible teeth.\n\nThe girl is wearing a tight black long-sleeve shirt, light blue wide-leg jeans with distressing and ripped details on the knees and hems, and chunky black boots with thick soles. A thin strap of a small dark bag passes over her shoulder. Minimalist jewelry and rings.\n\nHairstyle as in the photo: hair is gathered at the top in a voluminous, messy bun with slight volume at the roots. A center part, with two long, loose strands released on both sides of the face, softly framing the cheeks. A few thin strands of hair naturally stick out near the temples. Strictly preserve the hair color as shown in the uploaded photo.\n\nDry wood chips and straw lie around the wheelbarrow; behind it, large rectangular hay bales are stacked, with many pumpkins of various sizes placed on and around them. A warm autumn atmosphere with natural orange, golden-brown, and straw hues. Soft natural light, a live smartphone photo effect, realistic skin, hair, denim, hay, and pumpkin textures, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "589",
+    "title": "Harvest Ember Glow",
+    "image": "prompt-589.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic autumn shot in an open pumpkin field. The girl is crouching directly on the dry ground among scattered bright orange pumpkins. The shot is taken from slightly above. She is holding a large round pumpkin with both hands in front of her, slightly extending it toward the camera. Her head is slightly tilted to the side, her eyes are completely closed, and her lips are closed and puckered forward, as if she is blowing a kiss.\n\nThe girl is wearing an oversized white openwork knitted sweater with a wide neckline, slightly slipped off one shoulder, short blue denim shorts, and brown boots. She has large gold hoop earrings in her ears.\n\nHairstyle as in the photo: long hair is completely loose, with a center part, smooth at the roots and slightly wavy along the length. The hair falls naturally on both sides of her face, resting on her shoulders and chest, with individual thin strands falling freely. Strictly preserve the hair color from the uploaded photo.\n\nAround her is dark dry earth, remnants of dried stems and vines; large pumpkins are located near the girl, and many small orange pumpkins are scattered far across the field in the background. Soft warm evening light, slightly vintage processing, a small amount of film grain, and a slight natural blur, like a spontaneous photograph. Realistic skin, hair, clothing knit, earth, and pumpkin textures, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
