@@ -6232,5 +6232,27 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "590",
+    "title": "Gilded Harvest Whimsy",
+    "image": "prompt-590.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, oval, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and individual characteristics. Do not copy the appearance of the girl from the reference. Preserve the hair color from the uploaded photo.\n\nCreate a photorealistic autumn shot in an open pumpkin field. The girl is crouching directly on the dry ground among scattered bright orange pumpkins. The shot is taken from slightly above. She is holding a large round pumpkin with both hands in front of her, slightly extending it toward the camera. Her head is tilted slightly to the side, her eyes are completely closed, and her lips are closed and puckered forward, as if she is blowing a kiss.\n\nThe girl is wearing an oversized white openwork knitted sweater with a wide neckline, slightly slipped off one shoulder, short blue denim shorts, and brown boots. She is wearing large gold hoop earrings.\n\nHairstyle as in the photo: long hair is completely loose, with a center part, smooth at the roots and slightly wavy along the length. The hair falls naturally on both sides of her face, resting on her shoulders and chest, with individual thin strands falling freely. Strictly preserve the hair color from the uploaded photo.\n\nAround her is dark dry earth, remnants of dried stems and vines; large pumpkins are located near the girl, and many small orange pumpkins are scattered far across the field in the background. Soft warm evening light, slightly vintage processing, a small amount of film grain, and a slight natural blur, like a spontaneous photograph. Realistic skin, hair, clothing knit, earth, and pumpkin textures, without plastic retouching or CGI. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "591",
+    "title": "Crimson Intimacy",
+    "image": "prompt-591.jpg",
+    "positive": "Use the uploaded photo of the couple as the primary reference and preserve the composition, pose, angle, and atmosphere of the shot as accurately as possible. This is a photorealistic mirror selfie: the man stands with his back to the mirror and the camera, both arms bent and biceps flexed; the woman stands closely behind him, hugging his waist with one hand and holding the phone in front of her face with the other, partially obscuring her face. The scene takes place in a stylish dark-red interior with many small square cubbies/lockers in the background.\n\nThere is only one main change: completely remove all rhinestones, glitter, and decorative stones from the man's back. The back should look clean and natural, without any stickers, rhinestones, drawings, or decorative elements, featuring natural skin texture.\n\nDo not change anything else: preserve the man's physique, his wide muscular back, arms, pose, jeans, the fit of the trousers, tattoos on his arms and neck, jewelry, as well as the woman's position, her white shirt, the phone, her hand on the man's waist, and the overall shot. Maintain realistic body proportions and natural anatomy.\n\nThe lighting is soft, warm, and slightly dimmed; the atmosphere is intimate luxury lifestyle. Photorealism, high detail of skin, fabric, hair, and interior. Vertical format 9:16.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
