@@ -1,5 +1,26 @@
 [
   {
+    "id": "cd472890-d79d-48e3-8ad9-379fa914dac2",
+    "title": "Frostbound Whimsy",
+    "platform": "Grok AI",
+    "description": "I created this video using Grok AI. Upload the reference images, set the first image as the starting frame, and enter my video prompt. The rest is up to your imagination.\n\nI usually generate 2–3 clips, each 15 seconds long, in 720p resolution. Final editing is done in CapCut.",
+    "prompt": "The main priority is to preserve the character's appearance throughout the entire video. The face, features, age, hairstyle, and physique must remain unchanged in all shots.\n\nA girl and the Grinch are lying on the snow, looking directly into the camera. The Grinch stealthily takes a handful of snow and pours it onto the girl's hair. She looks at him in surprise, laughs, and throws snow back at his face in response. The Grinch feigns indignation, after which both begin to laugh.\n\nThe camera dynamically zooms out and changes angles. The girl runs through a snowy forest, looking back over her shoulder, while the Grinch funny tries to catch up to her. He catches up to the girl, grabs her by the waist, lifts her off the ground, and spins her around. She laughs joyfully, her hair flowing beautifully.\n\nThe Grinch sets the girl down on the snow and hugs her from behind by the waist. She playfully touches his nose with her finger, and in response, he makes a funny face and smiles mischievously. Both turn toward the camera, striking a striking fashion pose.\n\nFalling snow, lively facial expressions, natural laughter, smooth camera movements. Strictly preserve the appearance of the characters and their clothing.\n\nPlayful Christmas adventure, cinematic camera movement, realistic snowball fight, joyful interaction, natural expressions, seamless transitions, identity preservation, luxury winter aesthetics, 4K.",
+    "video": "https://stayci-ai-admin.zebra260398.workers.dev/media/5c8eeb41-a8af-4fe3-bc61-4a674bdbe655.mov",
+    "cover": "",
+    "refs": [
+      {
+        "image": "prompt-723.jpg",
+        "promptId": "723",
+        "link": "https://stayciai.github.io/prompt.html?id=723"
+      },
+      {
+        "image": "prompt-724.jpg",
+        "promptId": "724",
+        "link": "https://stayciai.github.io/prompt.html?id=724"
+      }
+    ]
+  },
+  {
     "id": "54503dd4-7901-4878-b995-1d9be011affd",
     "title": "Crimson Velvet Muse",
     "platform": "Grok AI",
