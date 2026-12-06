@@ -6804,5 +6804,60 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "642",
+    "title": "Golden Summer Solace",
+    "image": "prompt-642.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic summer shot following the composition of the reference. The man is on an open terrace of a premium beach club on a hot sunny day. The shot is approximately from the head to the mid-thighs, with a camera angle slightly from below and from the side. The man is standing relaxed, his torso is slightly turned, his head is lowered, and his gaze is directed downward.\n\nHe is completely shirtless, with an athletic, muscular build: broad shoulders, a large chest, strong arms, a well-defined abdomen, and natural muscle proportions. Natural skin texture, a light tan, and realistic body hair. He is wearing short, loose, dark green swim shorts with an elastic waistband and a drawstring.\n\nOn his face are small, dark sunglasses in a thin metal frame. Around his neck is a thin silver chain with a small pendant. With one hand, the man holds an open, fresh coconut with a straw; his other hand hangs freely at his side.\n\nAbove him is a wooden canopy with a woven camouflage covering, creating dappled sunlight shadows. In the background are a blue sky, palm trees, modern resort architecture, and tall, light-colored skyscrapers. Bright, harsh midday sunlight, deep natural shadows, and a warm summer skin tone. An atmosphere of expensive beach vacation, luxury resort lifestyle photography, high detail, realistic anatomy, natural skin without plastic retouching, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "643",
+    "title": "Golden Summer Bond",
+    "image": "prompt-643.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color and length, as well as individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic summer shot following the composition of the reference. The man is relaxing at an expensive beach club, sitting on a large woven sofa with sand-beige cushions. He is shirtless, with an athletic, muscular build: broad shoulders, developed chest, and powerful arms, with natural muscle definition and a light tan. He is wearing short black swim shorts, dark chunky sunglasses, and a metal wristwatch.\n\nSitting next to the man on the sofa is a large, adult brown and tan Doberman with natural body proportions, smooth shiny fur, and a characteristic elongated snout. The dog is sitting close to the man. The man has one arm wrapped around the Doberman's chest and neck, while his other hand rests relaxed along the back of the sofa. The Doberman looks calm and content, with its mouth slightly open, showing its tongue. The man is looking at the dog and smiling broadly and naturally.\n\nIn the background is a tropical beach: light sand, blue sea, tall palm trees, white beach umbrellas, and people relaxing in heavy blur. Bright sunny midday, clear blue sky, warm natural light, realistic shadows. Atmosphere of luxury beach lifestyle, expensive magazine photography, shallow depth of field, natural skin and fur, high detail, realistic anatomy of the man and the dog, no excessive retouching, no text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "644",
+    "title": "Crimson Edge Portrait",
+    "image": "prompt-644.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic male portrait based on the composition of the reference. The man stands directly in front of the camera, the shot is approximately from the head to the upper hips, the camera is positioned slightly above eye level and angled slightly downward. The man leans his torso slightly forward, looking directly into the lens with a confident, serious gaze.\n\nHe has an athletic, powerful, and defined physique: broad shoulders, developed chest, strong arms, and a clearly defined abdomen, with muscles looking natural and anatomically realistic. Natural skin texture.\n\nThe man is wearing a dark olive-graphite long-sleeved shirt, completely unbuttoned in the front, widely revealing his bare chest and abs. The sleeves are slightly rolled up. Black trousers on the bottom. Both hands are placed behind his back, which causes his shoulders to be pulled back and his chest to be emphasized.\n\nThe man holds one real red rose horizontally in his teeth by a thin green stem. The flower is positioned to the side of his face, the bud is a deep red color. The rose must look natural and realistic, without deformations.\n\nThe background is a neutral dark gray, slightly textured and completely unobtrusive. Soft directional studio lighting from above and the side emphasizes the face, chest, abs, and body definition, creating deep natural shadows. Masculine editorial photography, slightly provocative romantic mood, high detail of skin and fabric, natural proportions, no plastic retouching, no text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "645",
+    "title": "Urban Metro Noir",
+    "image": "prompt-645.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic shot following the composition of the reference. The man is sitting on a seat by a window in a modern subway car, shot from approximately head to knees. The pose is relaxed and slightly casual: legs spread wide, torso leaning slightly back, hands resting freely between his legs and on his thighs. His head is slightly lowered, gaze directed downward, facial expression calm and serious.\n\nThe man is wearing a dark brown leather jacket in a classic straight cut with a lapel collar and a metal zipper, with a black tight-fitting t-shirt underneath. Black loose-fitting trousers with thin vertical stripes, and a dark brown leather belt. On his face are large black glasses with thick frames and slightly tinted lenses.\n\nAdd minimalist masculine accessories: a metal watch on the wrist, thin bracelets, and several silver rings. The accessories should look expensive but unobtrusive.\n\nMaintain the subway interior in the aesthetic of the reference: light panels, orange-brown seat inserts, a large dark window behind the man, and reflections in the glass. Soft artificial lighting of the carriage, warm muted tones, realistic highlights on the leather jacket and metal accessories. The atmosphere of an expensive everyday street-style shot, a natural smartphone photograph, high detail of skin, fabric, and the leather of the jacket, natural proportions of the body and hands, without changing the man's appearance, without text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "646",
+    "title": "Minimalist Luxury Mirror",
+    "image": "prompt-646.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic mirror selfie in an expensive minimalist store, following the composition of the reference. The man is standing in front of a large mirror; the shot is approximately from the head to the upper hips. His torso is slightly turned, and his head is tilted slightly to the side. With one hand, he holds a modern smartphone in front of him, photographing the reflection, while his other hand hangs freely at his side. His gaze is directed at the phone screen.\n\nThe man is wearing a light beige suede bomber jacket/coat with a loose fit, featuring a high collar, a zipper, patch pockets, and slightly voluminous sleeves. Underneath the jacket is a long, light blue shirt with thin white vertical stripes; its collar and elongated hem are clearly visible. The shirt cuffs protrude noticeably from the jacket sleeves. On the bottom, he wears loose gray jeans.\n\nOn his face, he wears black rectangular sunglasses with thick frames. The look is modern, expensive, and relaxed, in the aesthetic of men's luxury casual street style.\n\nThe interior is bright and spacious: cream-white walls and ceiling, numerous small black ceiling spotlights, wooden shelves and tables, with neatly arranged goods and cosmetic bottles. Warm neutral store lighting, soft natural shadows, and realistic reflections in the mirror.\n\nThe effect of a high-quality smartphone photograph, natural mirror selfie perspective, high detail of the suede, shirt fabric, skin, and interior. Do not change the man's appearance, do not add tattoos that are not in the original photo, maintain natural body and hand proportions, and ensure there is no text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
