@@ -6969,5 +6969,115 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 0%"
+  },
+  {
+    "id": "657",
+    "title": "Azure Denim Serenity",
+    "image": "prompt-657.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. Strictly preserve the hair color and length from the original photo.\n\nCreate a photorealistic photo of the girl next to a large white horse in a picturesque mountain landscape. The girl stands close to the horse's head, her body turned sideways to the animal and slightly toward the camera. With both hands, she carefully holds a red bridle near the horse's muzzle. Her head is slightly turned toward the camera, her gaze directed straight into the lens, with a calm and confident expression.\n\nThe girl is wearing an oversized, loose light-blue denim jacket with very wide, long sleeves. Her hair is gathered in a high, sleek, long ponytail; strictly preserve the original hair color. The makeup is expressive: long black winged eyeliner, neat eyebrows, smooth skin tone, and soft pink lips.\n\nThe white horse occupies a significant part of the frame, with its head, neck, and body clearly visible. It wears a bright red bridle and a red saddle. Another dark horse is visible in the background. The background consists of mountains, green slopes, and a vast blue sky with massive white clouds.\n\nVertical shot from approximately the hips up, slightly wide-angle perspective, natural daylight, realistic horse fur, skin, and denim textures, atmospheric travel-fashion photography, no CGI, deformations, or artificial retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "658",
+    "title": "Urban Golden Hour",
+    "image": "prompt-658.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and natural asymmetry. Strictly maintain the hair color and length exactly as in the original photo.\n\nCreate a photorealistic fashion photo of the girl on an urban rooftop. She is standing directly in front of the camera, legs slightly apart, both hands confidently placed on her waist, elbows flared to the sides. Her gaze is directly into the lens, with a confident and calm expression.\n\nThe girl is wearing an oversized, elongated black blazer-dress with a deep V-neckline, wide shoulders, and voluminous sleeves. The waist is heavily emphasized by a wide black leather belt with a large rectangular gold buckle. A black lace top is slightly visible under the blazer. On her legs are fine mesh black tights, and on her hands are black leather gloves. Large gold bracelets.\n\nThe hair is very voluminous and lush, styled in large soft waves, but do not change its original color and length. The makeup is glam: expressive eyes, long lashes, sculpted cheekbones, and voluminous nude lips.\n\nIn the background, there is a blurred city skyline and building rooftops. Warm backlight from the sun, a golden glow around the hair, and a shallow depth of field. Vertical fashion shot, almost full-length, luxury editorial aesthetic, realistic skin and fabrics, without CGI or plastic retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 5%"
+  },
+  {
+    "id": "659",
+    "title": "Urban Minimalist Muse",
+    "image": "prompt-659.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. Strictly preserve the color, length, and texture of the hair as in the original photo.\n\nCreate a photorealistic street-style photo of the girl near a modern minimalist building with light gray walls and a glass block wall. The camera is positioned below chest level and angled slightly upward, creating an expressive low-angle shot.\n\nThe girl is standing straight, hips slightly shifted to the side, head tilted back. One hand is raised high and bent above her head, with the palm behind her hair; the other hand hangs freely along her body. She is wearing narrow black sunglasses.\n\nShe is wearing a white tight-fitting cropped top with short sleeves that fully exposes the abdomen, loose gray sweatpants with an extremely low rise and a drawstring at the waist. Over this, she has thrown on a very voluminous, long, oversized gray cardigan/sweater with extremely wide sleeves.\n\nHer hair is down; strictly preserve its original color and length. The atmosphere is minimalist and slightly cold, with muted natural light and soft gray-blue tones. Vertical fashion photography approximately to the hips, realistic body proportions and fabric textures, modern streetwear editorial, without CGI or excessive retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "660",
+    "title": "Midnight Lace Noir",
+    "image": "prompt-660.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, cheekbones, chin, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, density, and structure of the hair must be strictly preserved as in the original photo of the girl.\n\nPhotorealistic dark sensual studio fashion photography of a young adult girl against a black background, maximally replicating the reference in terms of composition, pose, angle, clothing, and dramatic lighting.\n\nThe girl is sitting sideways on a vintage black metal chair, her torso slightly turned toward the camera and beautifully curved. One leg is bent and resting across the seat, the second is bent and lowered diagonally. One hand hangs freely along the torso and drapes near the edge of the chair, the second is raised above her head, with the palm resting on her hair. Shoulders are slightly turned, the head is tilted down and to the side, eyes are closed or half-closed, the expression is calm and sensual.\n\nThe girl is wearing a black tight-fitting bodysuit with long sleeves and a deep rounded neckline. On her legs are black translucent lace tights with a large floral pattern, the design clearly visible along the entire length of the legs. Footwear is minimalist black or almost completely hidden in shadow.\n\nThe figure is feminine, but strictly with the girl's real proportions: do not increase the breasts, waist, hips, buttocks, or leg length; preserve the natural anatomy of the body, arms, and legs.\n\nHair is long, very voluminous, styled in large soft waves and curls, flowing freely over one shoulder and the chest. Do not change the original color, length, density, and structure of the hair.\n\nMakeup is evening glam: expressive eyelashes, soft smoky eyes, emphasized eyebrows, light bronzer, glowing skin, and deep glossy nude-burgundy lips.\n\nThe background is absolutely black, without any extra objects. The lighting is low-key and dramatic: soft warm light falls from the side and above, highlighting the face, hair, shoulders, chest, and the lace on the legs, while most of the frame remains in deep shadows.\n\nFormat 9:16, frame approximately from the upper part of the chair to the space above the head, almost full body sitting. The camera is positioned slightly below chest level, with a light portrait perspective.\n\nPhotorealistic dark studio fashion editorial, black long-sleeve bodysuit, floral lace tights, vintage black chair, sensual seated pose, voluminous wavy hair, low-key cinematic lighting, deep black background, realistic skin texture, natural female anatomy, detailed lace and hair strands, Ultra HD 16K wallpaper quality, hyper-detailed, extremely sharp focus, HDR, premium editorial photography, subtle film grain, no blur, no distorted hands, no extra fingers, no AI artifacts.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 23%"
+  },
+  {
+    "id": "661",
+    "title": "Silver Sheer Glamour",
+    "image": "prompt-661.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, cheekbones, chin, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, density, and structure of the hair must be strictly preserved as in the original photo of the girl.\n\nCreate a photorealistic glam indoor fashion photograph that replicates the reference as closely as possible in terms of pose, composition, clothing, angle, and lighting.\n\nThe girl is kneeling on a black leather sofa with deep button tufting; her torso is turned sideways to the camera and slightly leaned forward. Both legs are bent beneath her, one hand rests with the palm on the sofa in front of her torso, and the second is positioned closer to her hip. Her head is turned back toward the camera over her shoulder, chin slightly raised, lips slightly parted, and gaze directed into the lens.\n\nThe girl is wearing a very short, tight-fitting, silver-gray mini dress with long sleeves, made of a fine, shimmering, translucent fabric with a metallic sheen. The dress closely follows her silhouette and has a high round neckline.\n\nOn her feet are transparent shoes with very high, thin heels.\n\nThe figure is feminine, but strictly with the girl's real proportions: do not increase the breasts, waist, hips, buttocks, or leg length.\n\nThe hair is long, loose, very voluminous, and slightly tousled, with a soft natural wave. Some hair falls onto her face. Do not change the original color, length, and structure of the hair.\n\nMakeup is glam: long eyelashes, smoky eyes, glowing skin, bronzer, and glossy nude lips. The manicure is long, light-colored, in an almond shape.\n\nThe background consists of black velvet curtains and a black leather sofa, creating a dark, intimate atmosphere. The light is warm and directional, with a flash effect, emphasizing the skin, fabric, and hair.\n\nVertical format 3:4; preserve the composition and framing as accurately as possible as seen in the reference.\n\nPhotorealistic glamorous indoor fashion editorial, silver sheer mini dress, black tufted leather sofa, kneeling pose, transparent high heels, black velvet curtains, direct flash, realistic skin texture, natural female anatomy, Ultra HD 16K wallpaper quality, hyper-detailed, sharp focus, HDR, no blur, no distorted hands, no AI artifacts.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "662",
+    "title": "Winter Glamour Portrait",
+    "image": "prompt-662.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and natural asymmetry. Strictly preserve the color, length, and texture of the hair as seen in the original photo.\n\nCreate a photorealistic close-up portrait of the girl in a winter fashion look. She is leaning back slightly, her torso is slightly turned, her head is turned to the side, and her gaze is directed out of the frame. Her facial expression is calm and slightly thoughtful.\n\nThe girl is wearing a tight-fitting white ribbed tank top with a wide rounded neckline, with a voluminous light gray down jacket worn over it, unzipped and loosely surrounding her shoulders. On her head are large, fluffy faux-fur earmuffs in a soft light blue color.\n\nHer hair is down and rests naturally around her face and shoulders; do not change its original color or length. The makeup is neat glam: expressive lashes, soft eyeliner, warm contouring, natural blush, and glossy, voluminous nude lips.\n\nThe shot is from the chest up, with the camera positioned close to the girl. A light textured wall is in the background, and directed sunlight creates expressive natural shadows. Realistic skin, fabric, down jacket, and fluffy fur; the aesthetic of a stylish lifestyle shot, without CGI or plastic retouching.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "663",
+    "title": "Lemon Yellow Radiance",
+    "image": "prompt-663.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. Strictly preserve the color, length, and texture of the hair from the original photo.\n\nCreate a photorealistic fashion photo in Paris directly in front of the Eiffel Tower. The girl is standing very close to the camera, with the shot framed approximately from the mid-thigh up. Her body is slightly turned, with her face directed straight into the lens. One leg is bent and extended high forward, with the thigh fully visible through a deep slit in the coat. Both hands are slightly raised to the sides near her hair, with relaxed fingers.\n\nThe girl is wearing a striking long lemon-yellow wrap coat made of thick, smooth fabric, featuring a very voluminous fluffy fur collar and matching wide fur cuffs. The coat is cinched with a wide belt with a large knot at the waist and flares open at the bottom, revealing one leg up to the upper thigh. A small quilted yellow bag hangs from her shoulder on a thin strap. Her hair is long, loose, and slightly fluttering.\n\nThe Eiffel Tower is positioned strictly in the center behind the girl's head and torso and is fully recognizable. In the background, there is a lawn, passersby, and a soft pastel pink-and-blue evening sky. Luxury Paris street style, soft natural light, high detail of fur and fabric, vertical shot.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 44%"
+  },
+  {
+    "id": "664",
+    "title": "Crimson Evening Muse",
+    "image": "prompt-664.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. Strictly preserve the color, length, and texture of the hair from the original photo.\n\nCreate a photorealistic, cozy portrait of the girl at a cafe table by a window in the evening. She is sitting sideways to the camera, leaning slightly forward. Her elbows are near the edge of the table, both palms are raised vertically in front of her face and softly pressed against each other, with fingers stretched upwards. Her head is slightly turned toward the window, with a thoughtful gaze directed to the side.\n\nThe girl is wearing a voluminous, bright red oversized hoodie with a large hood and long sleeves that cover part of her hands. Under the hood, she wears a beige knitted beanie. Her hair is loose and flows from under the hat along her face and shoulders; do not change its original color.\n\nIn the foreground, a paper coffee cup with a lid is slightly out of focus. Outside the window or in the background, there is a dark evening setting with greenery and warm, round bokeh lights. Soft, warm light falls on her face from the side. The atmosphere is late autumn, cinematic coffee shop aesthetic, film color correction, light grain, shallow depth of field.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "665",
+    "title": "Frosty Midnight Glamour",
+    "image": "prompt-665.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and natural asymmetry. Strictly preserve the color, length, and texture of the hair from the original photo.\n\nCreate a photorealistic winter fashion portrait at night in a snowy coniferous forest. The girl stands with her torso almost straight toward the camera, with her shoulders slightly turned. Her head is tilted back slightly, with her gaze directed into the lens. Both hands are raised to the upper chest and décolletage area, palms positioned symmetrically on both sides, fingers elegantly spread.\n\nThe girl is wearing a tight-fitting, snow-white bodycon dress with off-the-shoulder sleeves and a deep, soft décolletage, featuring a wide, fluffy white fur trim along the upper edge. On her head is a huge, striking white fur hat with very wide, rounded brims. She is wearing large, square white sunglasses with tinted lenses. On her fingers are several rings, thin golden bracelets, and a long, neat manicure.\n\nIn the background are dark, snow-covered fir trees and a deep winter night. Shot with a flash: the girl and the white fur are brightly illuminated, while the background remains almost black. Contrast Y2K winter glamour aesthetic, a slight film photography effect, realistic skin and fur texture, shot approximately from the mid-thigh up.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "666",
+    "title": "Frozen Noir Elegance",
+    "image": "prompt-666.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, skin tone, and natural asymmetry. Keep the hair color from the original photo, and gather the hair into a high, sleek, long ponytail.\n\nCreate a photorealistic, dramatic fashion photo amidst snowy rocks covered in massive transparent icicles. The girl is in a deep squat, positioned sideways to the camera: both legs are strongly bent at the knees, the pelvis almost touches the heels, the knees are pointed forward, and the torso remains vertical. The head is shown in a sharp side profile. One arm is bent and raised in front of the face, with the hand positioned approximately at lip level and the fingers elegantly curved. The second arm is bent in front of the torso.\n\nThe girl is wearing a provocative, fully black, minimalist fashion look: a tight-fitting bodysuit with a high collar and open shoulders, long separate black sleeve-gloves above the elbow, and high black leather over-the-knee boots. The legs remain bare between the edge of the bodysuit and the boots.\n\nSurrounding her is deep white snow, dark rocks, and massive hanging icicles. A cold gray-blue palette, muted winter light, strong contrast between the black silhouette and the white snow, cinematic winter editorial, vertical composition.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
