@@ -7519,5 +7519,38 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "707",
+    "title": "Urban Shadow Monolith",
+    "image": "prompt-707.jpg",
+    "positive": "Without changing the appearance of the man in the photo, the frame captures a young man leaning against a light concrete pillar in an urban space where shadows and contrasts of sunlight blend. He is dressed in a black hooded sweatshirt with a high hood that creates volume around his neck, and loose black trousers that visually form a single unit with the top. The material of the hoodie appears dense and soft, with a subtle sheen that emphasizes its texture under bright sunlight. His hands are crossed over his knees, his natural-toned skin contrasting with the dark clothing. The man looks slightly to the side, his facial expression focused yet calm, and his features convey a sense of inner confidence. His black hair is neatly styled with a wet effect and is slightly tousled, lending an informal dynamism to the look. Behind him, partially in shadow, metal grates and fragments of urban infrastructure are visible, creating a dramatic, deep background with sharp lines and a play of light and shadow. The contrast between the illuminated and dark parts of the space is intensified by the geometry of the shadows on the surface of the wall and floor, giving the composition a cinematic quality and the atmosphere of a sunny day in an urban landscape. The tall pillar and cylindrical concrete structures in the foreground create a voluminous space around the figure, focusing attention on him. The overall color palette is kept monochrome with an emphasis on texture and the play of light, creating deep visual tension. The atmosphere of the shot is simultaneously calm and filled with hidden energy, subtly emphasizing the character and inner world of the man while maintaining the naturalness and truthfulness of the moment; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "708",
+    "title": "Intimate Masculine Strength",
+    "image": "prompt-708.jpg",
+    "positive": "Without changing the appearance of the man in the photo, a strong and muscular young man appears before the camera, standing in a doorway with a closed wooden door leaf of a warm brown shade behind him. He is turned to the right, slightly turning his head so that his gaze, full of focus and slight thoughtfulness, is directed somewhere out of the frame of the mirror in which he is taking a shot with a modern smartphone featuring a rounded glowing part on the back. His right hand holds the device confidently, fingers spread wide across the phone's body, while his left hand lifts a black tank top, revealing a toned abdomen and parts of tattoos on his stomach—a stylized letter \"R,\" sun rays, and other drawings are clearly visible. Numerous complex and sharp tattoos are noticeable on the man's body, covering both upper limbs—from shoulders to hands—as well as visible areas of the neck and chest. Skin textures are well-rendered, with the flesh of the muscles palpable beneath them. The man is dressed in light gray sweatpants with a drawstring waist, made of a soft, slightly wrinkled fabric that hangs naturally, with two visible front pockets adding a sense of casualness and relaxation to the look. The indoor lighting is soft and even, without harsh glares, creating a neutral but slightly warm mood, while the shadows on the face and body help emphasize the relief and depth of the forms, giving the scene cinematic depth. The mirror surface in the foreground serves as the spatial center of the composition, and its framing with a black contour at the top and sides enhances the focus on the figure, creating an atmosphere of intimacy and the honesty of the moment. The overall color palette is restrained, with a contrast between the dark tank top, light trousers, and natural skin tone, complemented by a rich wooden background, conveying a sense of domestic comfort and personal space; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 20%"
+  },
+  {
+    "id": "709",
+    "title": "Tropical Midnight Glow",
+    "image": "prompt-709.jpg",
+    "positive": "Without changing the appearance of the man in the photo, we see the image of a young man standing in a nocturnal tropical setting with a light shimmer of bright lights dancing on his skin and clothing. He is turned slightly to the left, his gaze directed downward and to the side, creating an atmosphere of thoughtfulness and inner calm. His right hand is raised toward his head, as if he is slightly adjusting his curly hair, emphasizing the dynamics of movement and the naturalness of the pose. The man is dressed in a thick black short-sleeved T-shirt that tightly fits his athletic torso—the fabric is smooth, without noticeable texture, which intensifies the focus on the contrast of light and shadow on the body. Dark jeans with a classic fit pair perfectly with the top, slightly illuminated by the warm light of garlands, creating an effect of soft shimmering. On his left arm, a large, detailed tattooed sleeve with an expressive design stands out, every detail of which is clearly visible thanks to the directional light. On his wrist, a silver watch with a massive bracelet shines, reflecting the light of the bright lamps, adding a subtle hint of style and status to the look. Behind him, a blurred night background of palm trees, white tents, street lamps, and many blurred people creates the feeling of a lively urban party, merging nature and urban energy. Tall palm trees with distinctly discernible leaves against the dark sky lend a tropical airiness to the scene, while the soft yellow light of the garlands streams through the foliage, forming a warm, cozy atmosphere. Soft shadows and golden lighting fall smoothly onto the man's figure, providing depth and volume, while a light breeze plays with the grassy vegetation at the bottom of the frame, adding naturalness and liveliness to the picture. All components of the composition merge into a single space, conveying the mood of a measured night evening amidst nature and urban bustle simultaneously, creating a photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
