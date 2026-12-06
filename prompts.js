@@ -6694,5 +6694,115 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 37%"
+  },
+  {
+    "id": "632",
+    "title": "Lace Nocturne Whisper",
+    "image": "prompt-632.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, physique, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic, sensual photograph of a couple in a luxurious classic interior, replicating the composition and pose of the reference as closely as possible. Vertical format 9:16.\n\nThe woman is sitting on the edge of a round glass table, leaning her torso slightly back and resting one hand on the tabletop. The man stands closely between her legs, supporting her with one hand on her upper thigh and pulling her toward him with the other. One of the woman's legs wraps around him from the side, while the other is extended downward. Their faces are very close—they are kissing tenderly.\n\nThe woman is wearing a tight-fitting white lace corset with a pronounced waist and a short lace bottom; her long hair flows freely down her back. She wears elegant high-heeled shoes on her feet. The man is dressed entirely in black: a loose long-sleeved shirt and classic trousers.\n\nThe interior is expensive and elegant: high milky-white walls with classic decorative moldings, warm wooden parquet flooring, and a large round glass table with a dark, openwork base. A massive crystal chandelier with long, sparkling pendants enters the frame from above.\n\nSoft, muted evening lighting, warm deep shadows, slight underexposure, cinematic color grading, natural skin, and light film grain. The atmosphere is luxurious, intimate, and passionate, without glossy artificiality.\n\nNo inscriptions or text in the frame. Tattoos, piercings, beard, mustache, jewelry, and other individual features should only be preserved if they are present in the original photos of each person; do not copy them from the reference. Realistic anatomy of hands, legs, and fingers, natural body positioning, no extra limbs, no deformations, and no alteration of faces.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 85%"
+  },
+  {
+    "id": "633",
+    "title": "Ethereal Bath Romance",
+    "image": "prompt-633.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, physique, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic romantic photograph of a couple in a luxurious bathroom, replicating the composition, poses, and atmosphere of the reference as closely as possible. Vertical format 9:16.\n\nThe man and the woman are sitting together in a large, deep bathtub, almost completely filled with thick, white, airy foam that naturally covers their bodies and intimate areas. The man is positioned on the left, the woman on the right and slightly in front of him. She is turned with her back to the camera and is leaning her shoulder slightly against the man. The man looks directly into the camera with a wide, natural smile; the woman turns her face in a semi-profile, lowers her gaze, and also smiles warmly. Small flakes of foam naturally remain on their shoulders, chests, and backs.\n\nThe woman's hair is gathered in a high, messy bun, with several thin strands freely framing her face. She wears a small, elegant silver tiara on her head and neat earrings in her ears. Strictly preserve the color and characteristics of the hair according to the woman's original photo.\n\nThe interior is expensive and warm: walls are finished with brown-beige natural stone, a glass shower partition, a large mirror, softly glowing wall sconces, and reflections of warm light in the glass. The background is slightly blurred.\n\nThe camera is close to the edge of the tub, with the shot framing approximately from the shoulders and upper back. Warm, muted hotel lighting, soft golden highlights, deep natural shadows, shallow depth of field, and light film grain. The atmosphere is cozy, playful, and intimate, like a spontaneous photograph of a couple during a romantic evening.\n\nTattoos, piercings, beard, mustache, jewelry, and other individual features should only be preserved based on each person's original photos, do not transfer them from the reference. The foam completely covers all intimate parts of the body. Realistic anatomy, natural skin, no deformations, no alteration of faces, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "634",
+    "title": "Intimate Midnight Spark",
+    "image": "prompt-634.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or mix their appearances.\n\nCreate an ultra-realistic candid photograph of a couple at a house party, replicating the composition, poses, and mood of the reference as accurately as possible. Vertical format 9:16.\n\nThe man is sitting on a high stool, and the woman is positioned on his lap facing him. They are pressed closely together and are tenderly kissing on the lips with their eyes closed. The woman is hugging the man around the neck with both hands, her forearms resting on his shoulders. The man is hugging her tightly around the waist with one hand and holding her upper thigh with the other. The pose is natural, relaxed, and in love.\n\nThe man is wearing a loose black T-shirt, dark trousers, a watch, and a thin chain. The woman is wearing a tight black corset top with metal fasteners and a short black leather skirt. A small silver evening bag is on her shoulder. Her hair is down and styled naturally; her length and color must be strictly preserved from the original photo.\n\nThe action takes place in a modern, bright kitchen during a noisy house party. In the background, several people are socializing and moving, but they remain secondary and slightly blurred. A kitchen countertop, sink, bottles, cans, glasses, and small household details are visible—the feeling of a real, spontaneous evening.\n\nSmartphone photography with flash: the couple is brightly lit against the background of ordinary indoor lighting, with slight digital grain, slight blurriness of the people in the background, natural skin, and a casual domestic composition. The photo should look unposed, like a real moment captured by a friend during a party.\n\nTattoos, piercings, beard, mustache, jewelry, and other individual characteristics should only be preserved if they are in the original photos of each person; do not transfer them from the reference. Realistic anatomy of hands, fingers, and legs, without extra limbs, without deformations, without changing faces, and without text or watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "635",
+    "title": "Midnight Velvet Noir",
+    "image": "prompt-635.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic, sensual photograph of a couple in an expensive evening restaurant, replicating the composition, poses, and atmosphere of the reference as accurately as possible. Vertical format 9:16.\n\nThe woman sits on the right in a soft armchair, positioned sideways to the camera, her torso slightly turned in profile. The man sits on the left very close to her, leaning forward and looking up at her face from below. One of the man's hands rests on the upper part of the woman's thigh, the other is closer to her knee. The woman stretches one arm along the back of the seat behind the man, maintaining a relaxed, confident pose. She slightly lifts her chin and looks down at him with a sensual expression.\n\nThe woman is wearing a short, tight-fitting black evening dress with a shimmering texture, a deep neckline, and long translucent sleeves adorned with fine glitter. Her hair is styled in soft, voluminous waves, but its length and color must be preserved from the original photo. The man is entirely in black—an elegant shirt or a fitted long-sleeve top and dark trousers.\n\nIn the background is a dark restaurant: black velvet curtains, a table with a golden edge, glasses, plates, candles, and small arrangements of white roses. Soft armchairs in a muted dusty pink shade. The background remains darkened and slightly blurred.\n\nShot with a flash in the style of expensive night lifestyle/editorial photography: faces and figures are brightly highlighted against an almost black background, skin looks natural, the glitter on the dress catches the light, with deep shadows and light film grain present. An atmosphere of flirtation, luxury, and a private date.\n\nTattoos, piercings, beard, mustache, jewelry, and other individual characteristics should only be preserved based on the original photos of each person, do not transfer them from the reference. Realistic anatomy of hands and fingers, natural positioning of legs and bodies, without deformations, without changing faces, without text and watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "636",
+    "title": "Urban Rooftop Romance",
+    "image": "prompt-636.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, physique, and original hair color. Do not alter or blend their appearances.\n\nCreate an ultra-realistic romantic photograph of a couple on a rooftop, replicating the composition, poses, and atmosphere of the reference as closely as possible. Vertical format 9:16.\n\nIn the foreground, the couple is sitting on a large bed with snow-white bedding, set up on an open urban rooftop. The man, with a bare torso, sits on the left, and the woman is on the right, her body covered by a voluminous white sheet. They are pressed closely together and kissing tenderly; the man leans toward the woman, and she embraces his neck with one hand. The woman's other hand rests on the bed. The couple is slightly out of focus, creating the feeling of a candid, intimate shot.\n\nThe main visual emphasis is a panoramic view of an old European city in the background: dense historical rooftops, classic facades, a large cathedral with a massive dome and a high bell tower, with a river and city skyline visible in the distance. The sky occupies almost half of the frame—a gentle sunset in dusty pink, peach, and light gray tones.\n\nShot in soft twilight, diffused natural light, muted pastel color correction, light film grain, and a slight haze. The focus is primarily on the architecture and the sunset city; the couple is intentionally softly blurred. The atmosphere is private, romantic, and cinematic, like a frame from a European art film.\n\nPreserve tattoos, piercings, beard, mustache, jewelry, and other individual characteristics only as they appear in the original photos of each person; do not copy them from the reference. Realistic anatomy, natural hands and fingers, no deformations, no changes to appearance, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "637",
+    "title": "Golden Gala Toast",
+    "image": "prompt-637.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, color, length, and hairstyle exactly as they appear in the original photo. Do not copy the appearance of the man from the reference. If there are tattoos in the original photo—preserve their exact design and placement; if there are no tattoos—do not add any.\n\nCreate a photorealistic photo of the man at a luxurious evening reception in a large, classic banquet hall. The man is standing almost full-length directly in front of the camera, smiling slightly and looking into the lens. He extends one hand forward toward the camera, holding a glass with a golden drink by the stem as if making a toast; his other hand is relaxed in his trouser pocket. Due to the perspective, the glass and the extended hand appear slightly larger.\n\nThe man is wearing an elegant black classic suit, a white shirt with the top buttons undone, no tie, and a white pocket square in the breast pocket. The fit of the suit is neat and expensive. Strictly preserve the physique from the original photo; do not artificially increase muscle mass.\n\nThe surrounding interior is luxurious: a high ceiling with moldings and gold decorative elements, numerous large crystal chandeliers, warm wall sconces, long curtains, marble floors, and round banquet tables with white tablecloths. In the background, guests in evening dresses and suits are slightly blurred by depth of field.\n\nWarm golden evening lighting, soft glints from the crystal, and reflections on the marble floor. The atmosphere of an expensive, private gala evening. Natural skin, realistic hands and fingers, correct geometry of the glass, light depth of field, and high photographic detail. Do not change the man's face, hair, physique, or individual characteristics. Do not add foreign tattoos. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "638",
+    "title": "Serene Domestic Moments",
+    "image": "prompt-638.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, skin tone, color, length, and hairstyle exactly as they appear in the original photo. Do not copy the man's appearance from the reference. If there are tattoos in the original photo—preserve their exact design and placement; if there are no tattoos—do not add any.\n\nCreate a photorealistic domestic lifestyle photo. The man is sitting in a light, soft armchair in front of a large white fireplace with a black firebox. He is leaning slightly forward, with his legs spread wide and naturally. In front of him sits a small dog with thick, curly, warm caramel-beige fur, looking up at him. With one hand, the man is affectionately stroking the dog's head, and with the other, he is gently holding its muzzle/neck. The man's gaze is directed at the camera, with a calm and natural expression.\n\nThe man is wearing a simple, tight-fitting black T-shirt with a small, minimalist green symbol on the chest and loose cargo pants in a muted olive-green color. Strictly preserve the physique from the original photo, without artificial muscle enlargement.\n\nInterior of a modern, bright house: white fireplace cladding, dark firebox, light walls, dark wooden floor, neutral furniture. Soft, cool daylight from a window, calm natural tones, a slightly imperfect aesthetic of a casual smartphone snapshot.\n\nPhotorealism, natural texture of skin and fur, realistic hands and fingers, natural proportions of the man and the dog, slight depth of field. Do not change the man's face, hair, physique, or individual characteristics. Do not add foreign tattoos. No text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "639",
+    "title": "Sun-Drenched Noir Elegance",
+    "image": "prompt-639.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the man's face from the reference.\n\nCreate a photorealistic male fashion portrait following the composition of the reference. The man is standing outdoors on a sunny day, the shot is approximately mid-thigh, and the camera is positioned slightly below eye level. The body is athletic and defined: broad shoulders, developed chest, pronounced abs, and natural musculature.\n\nThe man is wearing a long, black, textured jacquard robe-coat with a voluminous dark pattern, open at the front to fully reveal a bare chest and abs. Below, he wears loose, light beige trousers with a high, soft waist. Around his neck is a massive silver chain, and on his fingers are several large silver rings.\n\nThe pose is confident and relaxed: one hand is in his trouser pocket, while he raises the other toward his face, with fingers touching his lips and chin. His head is slightly tilted to the side, his gaze is squinted, serious, and confident.\n\nIn the background, there is blurred greenery and tall dark trees under a deep bluish-gray sky. Bright, directional sunlight from the side creates harsh, cinematic shadows on the face and body, beautifully emphasizing the muscle definition and the texture of the clothing. Shallow depth of field, expensive editorial fashion photography, natural skin with pores and fine hairs, realistic anatomy, high detail, no plastic retouching, no text, and no watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "640",
+    "title": "Serene Domestic Moment",
+    "image": "prompt-640.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic home shot following the composition of the reference. The man is standing in a modern, bright apartment, shot approximately from the mid-thigh up. He is shirtless, with a naturally pronounced athletic, muscular build: broad shoulders, developed chest and arms, natural skin texture, and chest hair. He is wearing loose black sweatpants. The man is looking directly into the camera with a slight, calm smile.\n\nHe is carefully holding a gray British Shorthair cat of ordinary medium size and normal build in his arms. The cat looks proportional and realistic, not large, not massive, and not fat. It has a compact body, neat paws, a characteristic round face, small rounded ears, soft cheeks, amber-copper eyes, and short, dense, plush blue-gray fur. The cat lies calmly across the man's arms and occupies a natural amount of space relative to his body. Strictly observe the realistic scale of the cat: an ordinary adult British Shorthair weighing approximately 4–5 kg, without a hypertrophied body, an enormous head, excessive fluffiness, or extra weight. The tail is of ordinary length and thickness.\n\nThe interior is minimalist and expensive: white walls, warm wooden floors, a large mirror to the right, a hallway, and soft warm lighting in the background. Natural home light, realistic shadows, the effect of a high-quality smartphone photo, natural proportions of the body and arms, high detail of skin, fur, and the interior. No facial retouching, no changes to the man's appearance, no extra objects or people.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "641",
+    "title": "Gilded Linen Soul",
+    "image": "prompt-641.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic male portrait based on the composition of the reference. The shot is vertical; the man is filmed from the front, approximately from head to hips, occupying almost the entire frame. He has an athletic, muscular build with broad shoulders, a developed chest, and clearly defined abs.\n\nThe man is wearing a voluminous white lightweight shirt-jacket, completely unbuttoned, revealing his bare chest and abdomen. Below, he wears light beige high-waisted trousers. A massive silver chain is around his neck.\n\nThe pose precisely conveys the mood of the reference: the man stands straight facing the camera, touching his lips and chin with one hand, fingers slightly bent. The other hand is lowered. His gaze is directed straight into the lens—confident, serious, slightly squinted. His lips are slightly parted.\n\nOutdoor shooting in warm, golden sunlight. The sun falls from the side, beautifully highlighting the relief of the face, chest, and abs. The background is heavily blurred: soft silhouettes of greenery and architecture, warm natural color correction, shallow depth of field. Expensive male editorial/fashion photography, realistic skin texture, natural pores and body hair, natural anatomy, high detail, without excessive retouching, without text or watermarks.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
