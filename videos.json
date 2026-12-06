@@ -1,0 +1,23 @@
+[
+  {
+    "id": "54503dd4-7901-4878-b995-1d9be011affd",
+    "title": "Crimson Velvet Muse",
+    "platform": "Grok AI",
+    "description": "I created this video using Grok AI. Upload the reference images, set the first image as the starting frame, and enter my video prompt. The rest is up to your imagination.\n\nI usually generate 2–3 clips, each 15 seconds long, in 720p resolution. Final editing is done in CapCut.",
+    "prompt": "The main priority is to preserve the character's appearance throughout the entire video. The face, features, age, hairstyle, and physique must remain unchanged in all shots.\n\nA girl is sitting on a bed, slowly swinging her leg, slightly lifting her chin, and looking flirtatiously into the camera. Then she blows a kiss, winks playfully, and reaches her palm toward the lens, completely covering it.\n\nAt the moment of the fade-to-black, there is a spectacular change of look and location. The camera opens a new scene: the girl is standing with her back to the lens against the background of a large glowing red heart, holding a pink feather fan in front of her.\n\nShe smoothly turns her body, slightly sways her hips, raises the fan to her face, concealing it for a few seconds. Then she slowly lowers the fan, casts a flirtatious glance over her shoulder, and strikes the pose from the second shot. Her hair flows beautifully down her back, the feathers sway gently, and the rhinestones sparkle эффектно.\n\nAtmosphere: luxurious cabaret, Barbie glamour, femininity, playfulness, and confidence. Smooth natural movements, a cinematic transition via the palm covering the lens, slight slow motion, preservation of facial identity, realistic anatomy of the body and hands.",
+    "video": "https://stayci-ai-admin.zebra260398.workers.dev/media/9e70b14d-0763-4bb1-a49c-6f1b17dbf81a.mov",
+    "cover": "video-media/8bc37c59-d549-4b4f-bba4-a64e8552bb88.jpg",
+    "refs": [
+      {
+        "image": "prompt-716.jpg",
+        "promptId": "716",
+        "link": "https://stayciai.github.io/prompt.html?id=716"
+      },
+      {
+        "image": "prompt-715.jpg",
+        "promptId": "715",
+        "link": "https://stayciai.github.io/prompt.html?id=715"
+      }
+    ]
+  }
+]
