@@ -7552,5 +7552,38 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "710",
+    "title": "Midnight Amber Embrace",
+    "image": "prompt-710.jpg",
+    "positive": "Use the uploaded photos of the woman and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance of people from the reference or mix the features of the couple.\n\nCreate a photorealistic, sensual evening shot of a couple in a bedroom, replicating the composition, poses, and atmosphere of the reference as accurately as possible.\n\nThe man sits on the left and slightly behind the woman on the edge of the bed. He is wearing a simple black T-shirt and dark trousers. He presses closely against the woman from behind, slightly tilting his head toward her neck and looking down. With one hand, he embraces her waist and abdomen; with the other, he places his palm on the outer side of her thigh, as seen in the reference.\n\nThe woman sits sideways between his legs, her back and shoulder pressed against his chest. Her torso is slightly turned to the right, with one leg bent and raised, creating a pronounced diagonal in the frame. She is wearing a black silk slip dress with an open back and thin straps, the fabric draping loosely over her hips. With one hand, she holds the dress near her chest. Her head is slightly lowered and turned in profile, her gaze directed downward. Her hair is styled in a messy evening updo with several loose strands framing her face.\n\nIn the background is a large bed with a dark, rumpled bedspread, a muted modern bedroom, warm lamps, and softly blurred interior details. In the foreground, there are several glass candle holders with burning candles.\n\nThe lighting is very warm, golden-amber, low, and cinematic: bright highlights on the skin and silk, deep brown-black shadows, high contrast, and light film grain. The aesthetic is intimate cinematic editorial / warm 35mm film photography, sensual and elegant, without the feeling of a studio setup.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "711",
+    "title": "Amber Dusk Intimacy",
+    "image": "prompt-711.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, jawline, skin tone, physique, hairstyle, and hair color. Do not copy the appearance, hairstyles, or tattoos of the people from the reference.\n\nCreate a photorealistic, cozy evening shot of a couple on a bed, replicating the composition, poses, and mood of the reference as accurately as possible.\n\nThe man is sitting on the left side of the bed, leaning back slightly. He is wearing a light-colored, loose-knit sweater. With one arm, he holds the girl tightly around her waist, pulling her close to him. He turns his head toward her and gently kisses her on the cheek near the cheekbone.\n\nThe girl is sitting sideways on the man's lap, her legs stretched out diagonally across the bottom of the frame. She is wearing a tight-fitting gray tank top with wide straps and low-rise dark gray jeans. With one hand, she embraces the man around his neck, placing her palm on his shoulder. Her torso is slightly turned toward the camera, and she looks directly into the lens with a calm, confident expression. Her hair is styled in a neat, sleek high bun.\n\nThe surroundings include a large bed with light, slightly rumpled bedding, dark wood panels, and soft amber lighting behind the headboard. The shot is taken in the evening with a smartphone/compact camera flash, so the couple is brightly lit against the backdrop of a warm, dimly lit room. Natural skin, light film grain, slight digital photo imperfections, casual luxury couple photo / 2000s flash photography aesthetic. The shot should look spontaneous, intimate, and natural.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "712",
+    "title": "Frozen Heart Waltz",
+    "image": "prompt-712.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, natural asymmetry, skin tone, and the age of each person. Do not blend faces or copy the appearance from the reference. Preserve the color, length, density, and texture of the hair from the original photos. The man must be without a mustache.\n\nCreate a photorealistic romantic photograph of an adult couple in a winter wonderland / romantic snowy couple aesthetic. The couple is in the middle of a snowy field against a backdrop of a winter forest. The man is positioned on the left, the woman on the right.\n\nPose: The couple is standing back-to-back at a short distance, leaning slightly backward and raising both arms high up. The man slightly bends his knees, while the woman stands almost straight. Both tilt their heads back and look at the tossed snow. Snow particles are flying around the couple, forming a huge heart, the two halves of which join above their heads. The shape of the heart is created exclusively by the natural movement of the snow.\n\nMan's clothing: A voluminous white winter puffer jacket with a hood and light gray inserts, dark jeans, black winter boots, and black-and-white gloves.\n\nWoman's clothing: A cropped voluminous puffer jacket in a soft pink shade, a white knitted hat, white mittens, tight black leggings with a slight leather sheen, and black winter boots. Hair flows freely from under the hat.\n\nPhysique: The man is tall, with an athletic build and broad shoulders. The woman has a defined waist, rounded hips, slender legs, narrow feminine shoulders, and a natural size 4 bust, concealed by winter clothing.\n\nMood: A romantic, playful, and magical winter atmosphere, sincere joy, and a sense of freedom.\n\nLighting: Natural cold daylight, soft shadows, silvery glints on the snowflakes, muted bluish-gray color correction.\n\nBackground: A spacious snowy field with deep loose snow, a dense winter forest in the distance, and a gray-blue sky with clouds. Natural footprints are visible in the snow.\n\nComposition and Optics: A vertical full-length shot, with the camera positioned at a short distance from the couple. Both people and the huge snow heart are fully contained within the frame. 35–50 mm lens, short shutter speed to clearly capture the flying snowflakes.\n\nMaximum photorealism, natural anatomy, realistic body proportions, natural physics of snow movement, detailed snowflakes, realistic snow heart, romantic winter photography, frozen motion, cinematic winter landscape, cold natural lighting, ultra-realistic details.\n\nNegative prompt: changing appearance, blending faces, changing hair color, mustache on the man, broad shoulders on the woman, incorrect proportions, incorrect pose, fused arms, extra fingers and limbs, deformed hands, incorrect shape of the snow heart, artificial heart contour, drawn heart, snow in the form of smoke, excessive blur, cropped arms, cropped heart, plastic skin, CGI, 3D-render, anime, cartoonish, text, logos, watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
