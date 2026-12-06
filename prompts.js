@@ -7783,5 +7783,60 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 25%"
+  },
+  {
+    "id": "731",
+    "title": "Urban Twilight Solitude",
+    "image": "prompt-731.png",
+    "positive": "Without yellowness\n\nWithout changing the appearance of the man in the photo, the shot captures a young man in a relaxed pose, sitting on a narrow metal bench near a large glass window, through which a blurred cityscape is visible with the jagged outlines of buildings and elements of street lighting against a shimmering evening sky colored in soft shades of gray and blue. The man tilts his head toward his right hand, which supports the back of his head, while his face expresses casual thoughtfulness with a slight grimace and a squinted left eye. He is dressed in a dark sleeveless knit tank top and loose brown trousers made of a heavy, noticeably textured material that bunches at the ankles over massive light-colored sneakers with chunky caramel-colored soles. Silver jewelry glints on his left wrist and fingers of both hands, and black tattoos are visible on his right shoulder and forearms, the details of which are indistinguishable due to the light and the framing. On his head, the man wears a black knitted beanie that fits closely over his hair, which is not visible. Next to him on the bench sits a light brown bag with leather elements and a dark brown knitted teddy bear toy hanging from it. To the right of the man on the bench is a transparent plastic cup containing the remains of a beige-colored beverage. The lighting is soft and restrained, with cool tones, creating an atmosphere of evening tranquility and slight nostalgia; the shadowed areas emphasize the shape of the hands and the facial surface, giving the scene depth and volume. The background, with reflections of the sky and urban elements, brings the composition to life, adding cinematic expressiveness and a mood of street everyday life in a moment of a person's inner focus; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "732",
+    "title": "Urban Metallic Solitude",
+    "image": "prompt-732.png",
+    "positive": "Without changing the appearance of the man in the photo, in the confined space of an elevator with metal walls reflecting soft, slightly diffused light, the man poses in profile to the camera, slightly tilting his head forward and turning away from the oval mirror surface. His torso stands out with muscularity, showcased by a tight-fitting white sleeveless tank top with a dense texture that accentuates the definition of his shoulders and strong arms. Light folds and the soft fabric of gray sweatpants fall loosely downward, noticeably baggy, with a simple drawstring at the waist and side pockets, the details of which are slightly shaded and indistinguishable. His right arm is raised, elbow bent, and he holds a smartphone in an orange case that partially covers his face; his fingers are visible in a close-up on the screen. A fitness tracker is visible on his left wrist, and white wireless earbuds glisten in his ears, almost blending with his skin. His hair is dark and slightly tousled, and his face looks relaxed in the evening, expressing calmness and focus. The light stone flooring emphasizes red and yellow stickers with foot silhouettes denoting social distancing, which add a modern urban atmosphere to the frame. The entire scene is permeated with cool metallic tones and soft shadows, creating a contrast between the coldness of the space and the warmth of the man's skin, giving the image a deep and intimate character, photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 21%"
+  },
+  {
+    "id": "733",
+    "title": "Reflective Athletic Noir",
+    "image": "prompt-733.png",
+    "positive": "Without changing the appearance of the man in the photo, he is captured in a pose before a mirror, turned slightly to the left, which emphasizes his athletic figure. The man holds a smartphone in his right hand in front of his face, concealing his features, yet maintaining clear facial lines, with his trimmed dark hair neatly combed back. His gaze is directed at the phone screen, creating an atmosphere of focus and introspection. The upper part of the clothing is a black, tight-fitting long-sleeved shirt possessing a texture reminiscent of athletic material, possibly with a subtle camouflage pattern, which lends a modern sporty style to the look. The collar of the shirt is raised, adding dynamism and tension to the composition. The lower element of clothing consists of light gray wide-leg pants with an elastic drawstring waist, the material of which appears soft and comfortable, creating a contrast with the denser and more structured upper part. The man wears a white fitness tracker with clearly visible lettering on his left wrist and a gray sports accessory on his right, emphasizing his passion for sports and a healthy lifestyle. The room's lighting is soft, with a clearly defined light contour emanating from the circular mirror with backlighting behind it, creating an effect of depth and visual infinity within the mirror, giving the scene a futuristic and intimate atmosphere. The shadow of the male figure falls on the light wall to the left, adding drama. The background is neutral; a lightly textured wall is visible to the left, while the dark surface behind the figure creates contrast and emphasizes the outlines of the body. In the upper right corner of the mirror, his reflected part is visible, receding into the depth, enhancing the effect of perspective and infinity. The image conveys concentration, strength, and inner balance; the complex interplay of light and shadow creates an atmosphere of mystery and self-reflection; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 27%"
+  },
+  {
+    "id": "734",
+    "title": "Liquid Ink Resonance",
+    "image": "prompt-734.png",
+    "positive": "Without changing the appearance of the man in the photo, a young man with expressive tattoos covering most of his upper body, neck, and arms is depicted standing inside a car wash. His torso is bare, his skin glistening from wet soap foam and jets of water falling from a high-pressure spray nozzle that he holds firmly in his right hand. The man has his head slightly tilted back, his gaze directed upward as if admiring the effect of the falling splashes. His facial expression is filled with a slight smile and inner calm. His dark chestnut hair is wet and slightly disheveled, naturally clinging to his head, with individual strands clearly visible. He is wearing dark, loose-fitting trousers, partially covered in foam and water, which contrast with the wet sheen of his bare body. The background of the scene is an industrial space with high ceilings, concrete walls lined with tiles, and bright lights creating sharp light and shadow transitions. Traces of water and foam are visible on the walls and floor, reflecting the lighting and giving the scene a dynamic and rich volume. To the left, part of a red car is visible, glistening from recently applied foam. The atmosphere is filled with a palpable contrast between the cold artificial lights and the warm, natural feeling emanating from the man's figure. The entire composition is rendered with a cinematic emphasis on emotional state, silhouettes, and textures, creating a striking visual narrative, photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 23%"
+  },
+  {
+    "id": "735",
+    "title": "Golden Hour Serenity",
+    "image": "prompt-735.png",
+    "positive": "Without changing the appearance of the man in the photo, before us is a young man with dark, slightly messy hair that barely touches his forehead; he stands leaning against a wrought-iron balcony railing, turned toward the camera with a slight, calm smile. His body is relaxed, arms crossed over his chest, creating a sense of ease and inner balance. He is dressed in a simple but neat white polo shirt with a small emblem logo on the chest, which becomes noticeable thanks to the soft evening light that makes the fabric look velvety and emphatically clean. The freshness of the material, possibly cotton, is clearly visible in the fine folds on the shoulders and chest, which catch the falling light and create a play of shadows that brings the image to life. A watch with a large dial is visible on his wrist—a noticeable detailed element—but other accessories are indistinguishable or absent. The man also wears white trousers made of a thick, slightly structured fabric, possibly denim, which almost merge with the polo shirt against the backdrop of the muted tones of the setting sun. Behind the young man stretches a beach with sparse passersby; tables and umbrellas are partially cropped by the frame, while the sea with light ripples on the water reflects the golden-pink hues of the sky, creating an atmosphere of tranquility and peace. Soft sunset lighting pours in from the side and above, carefully highlighting the contours of the silhouette and emphasizing natural shadows that transition smoothly into one another, giving the shot cinematic depth and warmth. In the distance, the thin horizon softly blends into the sky, creating an effect of infinity and lightness in the composition, which, together with the casual yet stylish clothing and relaxed pose, forms a vivid, soulful scene imbued with a warm, slightly nostalgic mood; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
