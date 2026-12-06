@@ -7211,5 +7211,60 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "679",
+    "title": "Monochrome Noir Elegance",
+    "image": "prompt-679.jpg",
+    "positive": "Use the uploaded photos of the woman and the man as the sole sources of their appearance. Strictly preserve the real facial features of each: head shape, eyes, eyebrows, nose, lips, cheekbones, skin tone, physique, hair color, length, and texture. Do not transfer the appearance of people from the reference or mix the features of the couple.\n\nCreate an ultra-realistic black-and-white fashion photograph of the couple, replicating the composition, poses, and atmosphere of the reference as accurately as possible.\n\nThe man is sitting in the center of the frame in a large, designer, rounded leather armchair, leaning back relaxedly. His legs are spread wide and naturally. He is wearing an all-black outfit: a classic suit, a black shirt, and trousers. In one hand, he holds a low glass with a drink; his gaze is cast down, and his facial expression is serious and calm.\n\nThe woman stands behind and slightly to the right of the chair, passing by the man. She is captured almost in full length in profile/three-quarters view. One hand rests on the man's shoulder, while the other hangs freely along her body. Her head is slightly turned to the side, with her gaze directed beyond the frame.\n\nThe woman is wearing a form-fitting, knee-length black sheath dress with thin straps that accentuates her figure, and classic black stiletto pumps with very high, thin heels. Her hair is down and softly styled, but its actual color, length, and texture must be taken solely from the original photo of the woman.\n\nThe interior is a spacious, modern, minimalist living room: light-colored walls, large textile wall panels, a large window with blinds and long curtains, and several minimalist chairs in the background. Soft daylight from the window creates beautiful shadows and emphasizes the silhouettes of the couple.\n\nHigh-contrast black-and-white processing, the aesthetic of an expensive magazine fashion shoot, light film grain, cinematic lighting, natural skin, and realistic anatomy. Do not change the faces of the woman and the man, do not add foreign tattoos, no deformation of hands and fingers, no extra limbs, and no plastic retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 26%"
+  },
+  {
+    "id": "680",
+    "title": "Midnight Rooftop Romance",
+    "image": "prompt-680.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real features of each: face shape, eyes, eyebrows, nose, lips, cheekbones, skin tone, physique, hair color, and hair texture. Do not transfer the appearance of people from the reference.\n\nCreate an ultra-realistic night photograph of a couple, replicating the composition, poses, and interaction from the reference as accurately as possible. The location is an open urban rooftop parking lot, with a night metropolis featuring many blurred lights in the background.\n\nThe girl is sitting on the front part of the hood of a luxury silver car; the man stands closely between her legs, facing her. The girl wraps her legs around his thighs, places both hands on his shoulders, and embraces his neck. The man confidently holds her by the waist and thigh with one hand. Their faces are very close to each other. The girl looks into the man's eyes and smiles widely and naturally; the man looks at her. The pose is romantic, passionate, and natural.\n\nThe girl is wearing a tight black mini-dress with long sleeves and black high-heeled pumps. The man is wearing an elegant dark classic suit and a dark shirt.\n\nThe shot is vertical, approximately full-body length for the man, with the car occupying the bottom and left parts of the composition. Shot with a flash: the faces and bodies of the couple are brightly lit against the dark night city, with realistic highlights visible on the metallic body of the car. The background is softly blurred with beautiful urban bokeh.\n\nThe aesthetic of expensive spontaneous lifestyle photography of a couple, light film grain, natural skin, realistic anatomy and proportions. Do not change the faces of the girl and the man, do not mix their features, no foreign tattoos, no deformation of hands, legs, or fingers, no extra limbs, and no plastic retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 6%"
+  },
+  {
+    "id": "681",
+    "title": "Silhouetted Intimacy",
+    "image": "prompt-681.jpg",
+    "positive": "Use the uploaded photos of the girl and the man as the sole sources of their appearance. Strictly preserve the real facial features of each, head shape, eyes, nose, lips, skin tone, physique, color, length, and hair texture. Do not transfer the appearance of people from the reference or mix the features of the couple.\n\nCreate an ultra-realistic black-and-white photograph of a couple, replicating the composition, poses, and atmosphere of the reference as accurately as possible. A modern, spacious living room with huge floor-to-ceiling panoramic windows. Outside the windows is a very bright landscape with water and a terrace; due to the strong backlit daylight, the interior and the couple appear darker and more silhouetted.\n\nThe man is sitting relaxed on a large light-colored sofa, leaning back against pillows, legs stretched forward. He is wearing dark trousers, and his upper body is bare. The girl is in front of him, sitting astride his lap facing him, leaning her torso slightly forward. Her hands are positioned near his shoulders and neck; the man is embracing her waist and lower back with one hand. They are very close and looking at each other.\n\nThe girl is wearing a light-colored, tight-fitting cropped t-shirt and short, light-colored tight shorts. Her hair is long, loose, falling freely down her back and shoulders; its length and texture must strictly correspond to the girl's original photo.\n\nThe composition is shot slightly from the side so that the silhouettes of both are clearly legible. In the foreground are a large sofa and pillows; behind the couple are panoramic windows, and outside is a wooden terrace with an armchair, a small round table, and a vase with flowers.\n\nHigh-contrast black-and-white processing, a bright overexposed background outside the window and deep shadows inside the room, light film grain, intimate lifestyle photography aesthetic, a natural candid shot.\n\nNatural anatomy and proportions, realistic hair, skin, and fabric. Do not change the faces of the girl and the man, do not add foreign tattoos, no extra hands or legs, no finger deformation, no plastic retouching.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "682",
+    "title": "Midnight Velvet Embrace",
+    "image": "prompt-682.jpg",
+    "positive": "Use the uploaded photos of the man and the woman as the sole source of their appearance. Strictly preserve the real features of each: head shape, face oval, eyes, eyebrows, nose, lips, cheekbones, chin, natural asymmetry, age, skin tone, build, and original hair color. Do not alter or mix their appearances.\n\nCreate an ultra-realistic romantic photograph of a couple in a luxurious dark interior, replicating the composition and pose of the reference as closely as possible. Vertical format 9:16.\n\nThe couple stands close to each other in the twilight. The man leans slightly toward the woman, their foreheads and noses almost touching, their faces just centimeters apart, as if a moment before a kiss. The man holds the woman firmly by the waist with one hand, pulling her toward him. The woman holds his tie at his chest with one hand, slightly pulling him closer.\n\nThe man is wearing a classic black suit, a dark shirt, and a black tie. The woman is wearing an elegant, tight-fitting black evening dress with an open shoulder and back, emphasizing her silhouette. The woman's hair is down; preserve its length, texture, and color from her original photo.\n\nThe background is a high-end interior with dark wood, muted gold elements, and a large decorative gilded ornament on the side. Very dim warm lighting creates the silhouettes of the couple, golden rim lights, and deep cinematic shadows.\n\nThe atmosphere is intimate, intensely romantic, and sensual, with the effect of expensive film photography: light grain, soft focus, deep black tones, warm golden-brown hues, and natural skin. Preserve tattoos, piercings, and individual characteristics only if they are present in the original photos of the couple. Do not transfer anything from the people in the reference. No facial alterations, no deformations of the body, hands, or fingers, and no text or watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 24%"
+  },
+  {
+    "id": "683",
+    "title": "Shadowed Elegance",
+    "image": "prompt-683.jpg",
+    "positive": "A dramatic black and white studio portrait of a stunning couple. The woman stands behind the man, looking directly at the camera with an intense, captivating gaze, her hand elegantly resting on her head. She has slightly damp wavy hair. The man is looking away to the side, featuring a sharp jawline and well-groomed stubble. High-contrast low-key lighting that emphasizes facial bone structure and skin textures. Dark, moody background with subtle vintage script or textures. Cinematic shadows, fine art photography style, ethereal and mysterious atmosphere, 8k resolution, sharp focus, hyper-realistic.\n- Lighting (Low-key lighting)\n- Style (Fine art / Beauty photography)\n- Background: Mention of vintage script or textures\n- Emotion: Intense, captivating gaze\n--ar 9:16 film grain or vintage film effect.\nnegative prompt: color, flat lighting, smile, low resolution.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
