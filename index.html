@@ -1,4 +1,3 @@
-```
 <!doctype html>
 <html lang="en">
 <head>
@@ -152,6 +151,7 @@ body::after{opacity:.22}
 
 
 <a class="category" href="#library" data-category="holiday"><img alt="Holiday prompts" loading="lazy"><span class="category-label">HOLIDAY PROMPTS <b>→</b></span></a>
+<a class="category" href="videos.html" style="grid-column:1/-1;aspect-ratio:auto;min-height:120px;display:grid;place-items:center;color:#f9d68b;font:500 24px Cinzel,serif">▷ VIDEO PROMPTS →</a>
 </nav>
 <section class="library" id="library"><div class="library-header"><h2 id="libraryTitle">ALL PROMPTS</h2><div class="tools"><input type="search" id="search" placeholder="Search prompts..." aria-label="Search prompts"><button id="showAll" type="button">All prompts</button></div></div><p class="count" id="count"></p><div class="prompt-grid" id="promptGrid"></div></section>
 <footer class="footer">© STAYCI AI QUEEN · Where Imagination Becomes Art</footer></main>
@@ -178,4 +178,3 @@ for(const card of cards){const key=card.dataset.category;const img=card.querySel
 render();search.addEventListener('input',render);document.getElementById('showAll').addEventListener('click',()=>{category='';search.value='';title.textContent='ALL PROMPTS';render()});document.querySelectorAll('[data-category]').forEach(a=>a.addEventListener('click',()=>{category=a.dataset.category;search.value='';title.textContent=category.toUpperCase()+' PROMPTS';render()}));
 const btn=document.getElementById('instagramButton'),menu=document.getElementById('instagramMenu');btn.addEventListener('click',()=>{const open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',String(open))});document.addEventListener('click',e=>{if(!e.target.closest('.instagram')){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
 </script></body></html>
-```
