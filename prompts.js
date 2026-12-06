@@ -7266,5 +7266,38 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "684",
+    "title": "Festive Kitchen Magic",
+    "image": "prompt-684.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve her real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, smile, makeup, skin tone, and overall look. Keep the hair long, blonde, voluminous, and slightly tousled, just like in the original photo.\n\nCreate a photorealistic, cozy New Year's scene in a kitchen. The girl is standing at a table decorating cookies, smiling, looking lively, flirtatious, and natural. There is a light dusting of flour on her face, hands, and T-shirt, as if she is in the middle of cooking. She is wearing an oversized white T-shirt with a New Year's print. Maintain a similar pose, camera angle, and mood to the original shot.\n\nInstead of the Ghostface character behind the girl, Father Frost (Ded Moroz) should be standing there in a classic festive look: a red suit with white fur trim, a hat, a white beard, and a kind, playful expression. He is holding a large bowl of dough and a wooden spoon, as if helping with the cooking.\n\nOn the table and baking sheet, instead of Halloween cookies, there should be New Year's gingerbread men, beautifully decorated with icing and sprinkles. Additionally, you can add New Year's cookies in the shapes of Christmas trees, stars, and snowflakes. Completely remove the Halloween atmosphere and replace it with a warm, festive New Year's atmosphere: garlands, soft warm light, a cozy kitchen, Christmas decor, and a holiday mood.\n\nMake the image as photorealistic as possible, with soft cinematic lighting, high detail, natural skin, beautiful depth of field, a cozy home atmosphere, and a lifestyle/editorial aesthetic. Ultra realistic, ultra detailed, high quality, UHD, 16k wallpaper.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "685",
+    "title": "Festive Winter Joy",
+    "image": "prompt-685.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, thickness, and structure of the hair must be strictly preserved as in the uploaded appearance photo.\n\nPhotorealistic live Christmas street lifestyle photography of a young adult girl among festive Christmas trees, replicating the reference as closely as possible in terms of pose, composition, angle, clothing, and atmosphere.\n\nThe girl is standing among decorated Christmas trees, her body slightly turned toward the camera. She is laughing broadly with her eyes closed or squinting; the mood is very lively and sincere. In one hand, the girl holds a gingerbread man on a stick near her face, and in the other, a large red cup of a hot drink with a white lid.\n\nThe girl is wearing a voluminous red winter jacket, with a warm red-and-white festive sweater visible underneath. The look is cozy, casual, and slightly oversized.\n\nThe figure must be strictly preserved with the girl's real proportions, without artificial enlargement of the breasts, waist, hips, or limbs.\n\nThe hair is loose and styled in soft, large waves, falling freely over the shoulders. Do not change the original color, length, thickness, or hair structure.\n\nBehind her are several thick green Christmas trees decorated with ornaments and warm, multicolored garlands. Large, soft flakes of snow are falling through the air, with some snowflakes landing on her hair and clothing. The background is heavily blurred with beautiful golden-red bokeh.\n\nThe lighting is warm evening festive light, with soft glints from the garlands on her face and hair. Light film grain, the feeling of a spontaneous, candid shot.\n\nVertical format 9:16, frame approximately from the waist to the space above the head, camera at chest or face level.\n\nPhotorealistic Christmas street photography, laughing woman, gingerbread cookie, red takeaway cup, falling snow, decorated Christmas trees, warm bokeh lights, realistic skin texture, candid holiday mood, high detail.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "686",
+    "title": "Velvet Holiday Glow",
+    "image": "prompt-686.jpg",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, thickness, and structure of the hair must be strictly preserved as in the uploaded appearance photo.\n\nPhotorealistic cozy Christmas lifestyle photography of a young adult girl by a white Christmas tree, maximally replicating the reference in composition, pose, angle, clothing, and gentle festive atmosphere.\n\nThe girl is kneeling on a soft light-colored carpet with her back to the camera and slightly sideways, her torso slightly turned toward the tree. Her head is also turned toward the tree. One hand is raised, carefully touching or adjusting a Christmas ornament, while the other rests relaxed near her body.\n\nThe girl is wearing an oversized, voluminous cream-white knitted sweater with off-the-shoulder styling, long enough to partially cover her hips. On her legs are high white knitted socks or over-the-knee stockings. The look is soft, domestic, and wintry.\n\nThe figure is feminine, but strictly with the girl's real proportions: do not artificially enlarge the waist, hips, buttocks, or legs.\n\nHairstyle: the hair is gathered in a high ponytail, the length is styled in large soft waves and falls down her back. At the base of the ponytail, a very large red velvet or satin bow with long ribbons is tied, becoming the main accent of the look. Do not change the original color, length, thickness, and hair structure.\n\nIn front of the girl is a tall, snow-white artificial Christmas tree decorated with silver, white, gold, and red ornaments, snowflakes, and soft warm fairy lights. Neatly wrapped light-colored gifts stand at the bottom.\n\nThe background is very bright: white translucent curtains, diffused fairy lights, soft cream-pink color correction. The light is bright, gentle, and airy.\n\nVertical format 9:16, frame from the knees to the space above the tree, the camera is positioned slightly above the girl's level and angled slightly downward.\n\nPhotorealistic cozy Christmas photography, oversized knit sweater, red bow ponytail, white Christmas tree, warm fairy lights, soft feminine holiday aesthetic, natural anatomy, realistic hair texture, high detail.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
