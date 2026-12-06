@@ -7101,5 +7101,115 @@ const prompts = [
       "holiday"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "669",
+    "title": "Urban Graphite Elegance",
+    "image": "prompt-669.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the face and appearance of the man from the reference.\n\nCreate a photorealistic street shot following the composition of the reference. The man is standing on dark stone steps near a modern, expensive house with a graphite facade, large panoramic windows, black metal railings, and green bushes surrounding it. Full-body shot, camera positioned at approximately chest level.\n\nThe man is standing in a relaxed pose: one leg is on a step higher than the other, his torso is slightly leaned forward, and both hands are tucked behind his back. His head is slightly lowered, with his gaze directed downward. He is wearing narrow oval sunglasses with dark lenses.\n\nHe is wearing an oversized, voluminous dark brown leather jacket with a wide collar, large pockets, and natural leather creases. Underneath the jacket is a tight-fitting black tank top. Loose, wide black trousers gather slightly in folds at the footwear. On his feet are high black leather lace-up boots with a chunky sole.\n\nPreserve the man's natural athletic build: broad shoulders, a developed torso and arms, but without artificial muscle enlargement. The look is masculine, expensive, and minimalist.\n\nSoft daylight, slightly overcast weather, a muted dark color palette—graphite, black, deep chocolate. Realistic textures of the leather jacket, trouser fabric, footwear, and surrounding architecture. The effect of a high-quality natural street-style photograph, high detail, natural body proportions. No retouching or alteration of the face, no changes to the man's appearance.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "670",
+    "title": "Monochrome Domestic Serenity",
+    "image": "prompt-670.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic black-and-white domestic shot following the composition of the reference. The man is reclining relaxedly on a large, light-colored sectional sofa in a modern minimalist apartment. His back and head are resting against large, soft pillows, and his legs are stretched out in front. In one hand, he holds a black smartphone and is calmly looking at the screen.\n\nThe man is wearing a tight-fitting white short-sleeved T-shirt and loose black trousers. Preserve his natural athletic build: broad shoulders, developed arms and chest, and natural proportions without artificial muscle enlargement.\n\nA gray British Shorthair cat of average size is lying cozily on the man's chest. The cat is not fat or huge: it has a compact, proportional body, dense short plush gray-blue fur, a round face, small ears, and amber eyes. Its front paws are resting calmly on the man's chest; the cat is relaxed and close to him.\n\nThe interior is modern and expensive: a large light sofa, several voluminous pillows, white walls, minimalist furniture, a decorative vase with branches, and large dark panoramic windows in the background. An evening home atmosphere.\n\nThe photograph is entirely in black-and-white processing, with soft natural contrast, deep black tones, and light fabric textures. The effect of a casual smartphone photo, with natural skin, fur, and fabric, and realistic hands and proportions. Do not change the man's appearance; do not add tattoos or other features that are not in the original photo.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "671",
+    "title": "Palatial Noir Elegance",
+    "image": "prompt-671.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic, elegant shot following the composition of the reference. The man is on a grand staircase of a luxurious historical palace with rich classical architecture. The shot is approximately from the mid-thigh up. He is leaning casually with his lower back and hip against a massive stone staircase balustrade. One arm is bent and resting relaxed on the railing, while the other hand is in his trouser pocket. His torso is slightly turned, and the man has turned his head to the side, looking into the distance, with a well-defined profile.\n\nHe is wearing a completely black minimalist outfit: a tight-fitting black long-sleeved top that emphasizes broad shoulders, chest, and arms, and loose black high-waisted classic trousers. No logos or extra accessories.\n\nThe interior is majestic and expensive: a wide marble staircase, carved stone railings, columns, arches, moldings, gilded decorative elements, a painted high ceiling, and large crystal chandeliers. A deep burgundy-red carpet runs along the staircase. The background is slightly blurred, but the luxurious architecture is clearly recognizable.\n\nWarm golden interior lighting, soft glares from the chandeliers, deep natural shadows. Shallow depth of field, cinematic luxury-fashion aesthetic, natural skin and clothing textures, realistic body proportions, high detail. Do not change the man's appearance; do not add tattoos, piercings, or any other features that are not present in his original photo.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "672",
+    "title": "Amber Ember Glow",
+    "image": "prompt-672.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic extreme close-up portrait following the composition of the reference. The camera is positioned very close to the face: the man's face, the upper part of his head, part of his neck, and hands are almost entirely in the frame in the foreground. The head is tilted slightly downward, eyes are closed, eyebrows are slightly drawn together, and the facial expression is focused and calm.\n\nThe man is dressed in black clothing, visible only partially at the edges of the frame. A cigarette is held between his lips, and his hands are brought close to his face, as if he is shielding the flame while lighting it. The fingers are very close to the lens and slightly fall into a soft blur.\n\nThe main visual accent is the bright, warm orange-amber glow of the fire, which illuminates the fingers, lips, nose, eyelids, and the central part of the face from below. Rich golden-orange highlights appear on the skin, contrasting with cool, dark shadows. The background is almost black and completely blurred.\n\nVery shallow depth of field, sharp focus on the face and eyelashes, natural pores and skin texture, realistic hair and eyebrows, cinematic contrast, the effect of professional shooting with expensive optics. Without retouching or altering the man's appearance, and without adding tattoos, piercings, or any other features that are not present in the original photograph.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "673",
+    "title": "Alpine Peak Soul",
+    "image": "prompt-673.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic dynamic shot following the composition of the reference on a high-altitude snowy slope. The man is kneeling directly in the snow, his torso leaning far back and slightly to the side, one hand is near his hip, and the second is raised upward in a relaxed gesture.\n\nThe man is completely shirtless, with a naturally pronounced athletic, muscular build: broad shoulders, developed chest, arms, and abs, with natural skin texture. He is wearing oversized black loose-fit snowboard pants with reinforced knee panels, black winter gloves, and a knitted winter beanie. The lower part of his face is covered by a black ski mask.\n\nAll around is endless bright white snow, ski and snowboard tracks, and multilayered snowy mountain ranges in the distance. A clear, saturated blue sky without clouds, a bright winter sunny day. Harsh natural sunlight creates contrasting shadows on the body and the snow.\n\nThe aesthetic of spontaneous extreme lifestyle photography at a ski resort: a slightly daring pose, natural body proportions, realistic skin, snow, and clothing fabric, high detail, with the effect of a high-quality smartphone shot. Do not change the man's appearance or physique, and do not add tattoos or other features that are not present in the original photo.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "674",
+    "title": "Smoky Velvet Lounge",
+    "image": "prompt-674.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic atmospheric shot in the style of an expensive hookah lounge, following the composition of the reference. The man is sitting deep in a soft armchair with red-and-gold oriental upholstery, leaning his torso slightly forward with his legs spread wide. He is wearing an all-black suit with a black t-shirt under the jacket, and a gold watch on his wrist.\n\nThe man is bringing a cigar to his mouth and lighting it with a small lighter; a flame and thick natural smoke are visible near his face and hands. His gaze is cast down toward the cigar, and his facial expression is focused and calm.\n\nIn the foreground stands a low metal table. On the left is a large, tall hookah made of silvery metal with a glass base. In the center is a metal ice bucket with a bottle of Jack Daniel’s Tennessee Whiskey; the bottle is tilted, and the label is clearly visible. Next to it are several low whiskey glasses with ice.\n\nThe interior is dark and intimate: deep reddish-brown wood paneling, oriental patterns on the armchair, muted warm lighting, and smoke in the air. The aesthetic of an expensive men's lounge bar, a slightly vintage flash photograph, natural shadows, realistic smoke, glass, metal, and fabric textures. Do not change the man's appearance; do not add tattoos, piercings, or any other features that are not present in his original photo.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "675",
+    "title": "Ethereal Bathwater Noir",
+    "image": "prompt-675.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color and length, as well as individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic atmospheric shot based on the composition of the reference. The man, shirtless, is lying relaxed in a white vintage bathtub filled with water. The shot is taken close-up and slightly from above: the head, shoulders, chest, and part of the arms are visible. The head is resting on the edge of the tub next to a tall chrome mixer, with one arm stretched along the edge. The pose is relaxed, the gaze is directed at the camera, and the facial expression is calm and slightly daring.\n\nThe man is holding a lit cigarette in his teeth, with thin plumes of smoke rising naturally around his face. On his chest are several thin metal chains with small pendants. Preserve a naturally athletic male physique, natural skin texture, and chest hair. Do not add tattoos or piercings that are not present in the original photo of the man.\n\nThe interior is minimalist and slightly vintage: a white enameled bathtub, a large shiny chrome faucet, light tiles, and a translucent curtain in the background. Soft diffused daylight, muted greenish-warm tones, light film grain, and an analog lifestyle photography effect. Realistic water and wet skin, natural shadows and proportions, high detail without glossy retouching. Do not change the man's face, hair, beard, or appearance.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "676",
+    "title": "Urban Casual Ease",
+    "image": "prompt-676.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic home shot following the composition of the reference. The man is sitting relaxed on a large, dark gray, soft sofa, leaning slightly back against the backrest. One leg is crossed over the other, one hand lies freely along the sofa, and the second is on his thigh. His head is slightly tilted to the side, his gaze is calm and confident, directed straight into the camera.\n\nHe is wearing an oversized gray-olive zip-up bomber jacket, with a light cream hooded sweatshirt underneath. Loose gray-olive cargo pants with voluminous side pockets and chunky white leather sneakers. A small vertical brown leather crossbody bag is worn over his shoulder, resting on the front of the hoodie. A metal watch is on his wrist.\n\nThe interior is simple and modern: a dark gray fabric sofa, large soft pillows, and a light solid-colored wall without decoration. Soft warm indoor lighting, natural shadows. The atmosphere is of a relaxed, everyday lifestyle shot, as if the photo were taken at home on a smartphone. Natural body and hand proportions, realistic texture of skin, clothing, the leather of the bag, and the sofa, high detail without artificial glossy processing. Do not change the man's appearance and do not add any tattoos that are not in the original photo.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "677",
+    "title": "Milanese Evening Elegance",
+    "image": "prompt-677.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic evening shot following the composition of the reference. The man is standing in the center of a luxurious historical covered gallery in Milan, shot almost in full length. The pose is relaxed and confident: torso upright, both hands are in the trouser pockets, one leg is slightly extended forward. The gaze is directed straight into the camera, the facial expression is calm and serious.\n\nThe man is wearing a voluminous dark brown leather jacket in an oversize cut, slightly unzipped. Underneath is a simple white tank top. On his head is a black tight-fitting beanie. On the bottom, very loose light gray sweatpants with wide legs and soft fabric folds. On his feet are light brown suede boots with a chunky sole. Modern male luxury street style.\n\nIn the background is a majestic European gallery: high arched facades, decorative moldings, long symmetrical rows of warm round lanterns, and a mosaic floor with a large central ornament. Passersby are in the distance, but they are slightly blurred and do not distract attention from the man.\n\nEvening atmosphere, warm architectural lighting, soft realistic shadows, and light reflections on the polished mosaic floor. A shallow depth of field, the background is naturally blurred. The effect of a high-quality smartphone photograph, natural body proportions, realistic skin and clothing textures, without excessive processing. Do not change the man's appearance, do not add tattoos or other features that are not in the original photo.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "678",
+    "title": "Obsidian Leather Edge",
+    "image": "prompt-678.jpg",
+    "positive": "Use the uploaded photo of the man as the sole source of his appearance. Strictly preserve his real facial features, head shape, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, hair color, and individual characteristics. Do not copy the appearance of the man from the reference.\n\nCreate a photorealistic stylish portrait based on the composition of the reference. The man is standing in front of a solid gray-beige textured wall, with the shot framed approximately to the mid-thigh. The torso is slightly turned, shoulders are relaxed, one hand is hanging freely, and the other is in his trouser pocket. The facial expression is calm and confident, with the gaze directed at the camera.\n\nThe man is wearing an oversized voluminous black leather jacket with a wide lapel collar, a pronounced natural leather sheen, large sleeves, and a silver metallic zipper. The jacket is partially unzipped. Underneath is a black tight-fitting tank top. Black loose-fitting trousers with a black belt and a minimalist metal buckle. On his face are narrow rectangular dark sunglasses.\n\nMinimalist fashion shoot in a men's luxury style. Directed sunlight falls from the side, creating expressive highlights on the black leather of the jacket and soft deep shadows on the face and the wall. Natural texture of skin, fabric, and hair, realistic body proportions, high detail, a light film texture, without excessive retouching. Do not change the man's appearance, do not add tattoos, and do not change his hairstyle or beard.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
