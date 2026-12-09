@@ -1,5 +1,26 @@
 [
   {
+    "id": "6f947675-0b26-4f5a-865d-ad9239873b1b",
+    "title": "Velvet Chaos Play",
+    "platform": "Grok AI",
+    "description": "I created this video using Grok AI. Upload the reference images, set the first image as the starting frame, and enter my video prompt. The rest is up to your imagination.\n\nI usually generate 2–3 clips, each 15 seconds long, in 720p resolution. Final editing is done in CapCut.",
+    "prompt": "Use the first image as the starting frame of the video, and the second as the final frame. The main priority is the strict preservation of the appearance of both characters throughout the entire video, without changing facial features, body proportions, or individual identity.\n\nA couple is taking a cheeky mirror selfie. The girl playfully sticks her tongue out, and the man smiles. Suddenly, the girl notices something off-camera, opens her eyes in surprise, and gives a sly smile. The man looks at her questioningly.\n\nWith her free hand, the girl grabs the man's t-shirt and sharply pulls him down out of the frame. The camera shakes slightly. A second later, two large pink plush ears appear from below, wobbling funnily.\n\nThe man slowly rises back into the frame, now wearing a pink Angel character kigurumi pajama, adjusts his black glasses, and begins to act like a cool rapper with a deadpan expression. The girl appears behind him in the same pajama, laughs, hugs him around the shoulders, and jumps onto his back.\n\nThe man leans forward slightly and playfully sticks his tongue out; the girl smiles broadly and continues taking the selfie. The plush ears bounce funnily with the movements. The video ends smoothly with the exact composition of the second image.\n\nTechnical requirements: 15-second video, realistic mirror selfie, seamless comedic outfit transition outside the frame, playful couple chemistry, natural facial expressions, realistic body movements, soft bouncing plush ears, consistent bathroom interior and lighting, accurate mirror reflections, strict identity preservation, anatomically correct hands, no face morphing, no extra limbs, no flickering, smooth transition, exact final reference frame.",
+    "video": "https://stayci-ai-admin.zebra260398.workers.dev/media/566a7edc-edd5-49c5-a920-145e85f1b054.mov",
+    "cover": "",
+    "refs": [
+      {
+        "image": "prompt-752.png",
+        "promptId": "752",
+        "link": "https://stayciai.github.io/prompt.html?id=752"
+      },
+      {
+        "image": "prompt-751.png",
+        "promptId": "751",
+        "link": "https://stayciai.github.io/prompt.html?id=751"
+      }
+    ]
+  },
+  {
     "id": "fd8b1ccc-2536-4d4b-aaa6-a893bd52e770",
     "title": "Midnight Noir Shift",
     "platform": "Grok AI",
