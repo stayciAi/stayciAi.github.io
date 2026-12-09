@@ -8025,5 +8025,115 @@ const prompts = [
       "couple"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "753",
+    "title": "Alpine Noir Elegance",
+    "image": "prompt-753.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of her appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, density, and structure of the hair must be strictly preserved as in the original photo.\n\nCreate a photorealistic fashion photograph of an adult woman in the aesthetic of winter luxury / dark feminine energy / après-ski. A vertical shot from the hips to the top of the head with significant headspace, revealing a view of snowy mountains.\n\nThe woman is standing near the open driver's door of a black Mercedes-Benz G-Class, slightly turning her body to the side. With her right hand, she holds a black smartphone at chest level; her left hand is in the pocket of her fur coat. Her head is turned to the left relative to the frame, her gaze is directed to the side, and her lips are slightly parted. The pose is relaxed, confident, and elegant.\n\nShe is wearing a luxurious long fur coat in a deep chocolate-brown shade with thick fur, a massive collar, and voluminous sleeves. Underneath the coat, she wears a black tight-fitting outfit. The chest is an exceptional size 4, full, rounded, and natural in shape, concealed by the clothing. Feminine proportions and realistic anatomy.\n\nHer hair is loose, lying smoothly along her shoulders and chest, with individual strands framing her face. Do not change the original hair characteristics. Add large black sunglasses and a long almond-shaped manicure in a milky-beige shade.\n\nMakeup — dark feminine glam: expressive cheekbones, soft contouring, and voluminous nude-brown lips. Natural skin texture without excessive retouching.\n\nIn the background, there is a dense snowy coniferous forest and majestic mountain peaks shrouded in mist. Fine snowflakes are visible on the car, hair, and fur. Overcast winter lighting, muted cold color correction, deep shadows, and light film grain.\n\nIn the upper right part of the frame, add a minimalist inscription in a thin black font with increased letter spacing:\nI ALWAYS GET WHAT I WANT.\n\nFormat 2:3. Preserve the pose, the position of the car, the scale of the mountain landscape, the framing, and the atmosphere of understated luxury as accurately as possible.\n\nPhotorealistic winter luxury fashion photography, dark feminine energy, oversized chocolate brown fur coat, black Mercedes-Benz G-Class, open car door, oversized sunglasses, snowy alpine mountains, misty pine forest, falling snowflakes, muted cinematic tones, quiet luxury aesthetic, accurate typography, realistic skin and fur texture, Ultra HD 16K, hyper-detailed, natural anatomy, no distorted hands, no extra fingers, no AI artifacts.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "754",
+    "title": "Golden Hour Athlete",
+    "image": "prompt-754.png",
+    "positive": "Without changing the appearance of the man in the photo, a young, athletically built man with tanned skin is depicted standing on a deserted residential street at sunset. He has taken off his shirt, and his sculpted torso and muscular arms are emphasized by the soft natural light of the setting sun, which casts gentle shadows across his torso and muscles. The man is drinking a beverage from an aluminum can, which he holds with his right hand at face level, slightly tilting his head back and closing his eyes at the moment of the sip. A white towel-like item is carelessly tied around his neck, likely after a workout. Wired headphones with white cords are in his ears, with the wires hanging freely down, partially disappearing behind black sports shorts, the waistband of which is pulled up, revealing the white elastic waistband of his underwear with the \"Calvin Klein\" inscription. The man's pose is relaxed yet maintains a sense of energy and inner focus. His hair is dark and slightly tousled, as if he has just engaged in physical activity. To the left and right in the background, slender tall palm trees are visible, immersed in a muted blue sky that gradients to a warm orange at the horizon, creating the atmosphere of a quiet and warm evening in a Southern California suburb. The asphalt road and sidewalk he stands on are a deep gray color, with sharp contrasts of light and shadow, giving the composition cinematic depth and volume. The background behind the man is adorned with modern single-story residential houses with neat green lawns and various vegetation, emphasizing the tranquility and seclusion of the scene. The overall color palette is soft, natural, and calm, with accents of warm evening light that give the image a sense of peace and physical renewal after a workout, photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 39%"
+  },
+  {
+    "id": "755",
+    "title": "Steel Reflection Grunge",
+    "image": "prompt-755.png",
+    "positive": "Without yellowness\n\nWithout changing the appearance of the man in the photo, a young man with a muscular torso is captured in the reflection of the metal elevator walls, standing casually on one leg, pointing a blue-toned mechanical toy forward as if offering it to the viewer. His body is slightly leaned forward, and his head is turned toward the phone camera, the flash of which sparkles brightly, creating high-contrast highlights on the glossy surface of the elevator. Wavy blonde hair is slightly disheveled, its texture clearly visible against the dark, cold walls. The man is bare from the waist up, showcasing tattoos that cover most of his arms and neck with sharp, high-contrast lines. The lower part of his body is dressed in loose black pants with indistinguishable pocket details and a texture of slightly crumpled fabric, giving the impression of a durable, functional material. His massive boots are heavy and minimalist with a pronounced sole, raised toward the lens, adding dynamism and depth to the frame. The overall atmosphere of the scene is emphasized by cold, concise lighting reflecting off the steel surfaces of the interior, where every shadow and highlight lends a genre-specific, slightly urban grunge aesthetic. The composition possesses cinematic depth through the shifting planes, emphasizing the hero's active pose and bold attitude; the atmosphere is simultaneously tense and relaxed, conveying a sense of movement and individual self-confidence, photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "756",
+    "title": "Amber Tide Silhouette",
+    "image": "prompt-756.png",
+    "positive": "Without changing the appearance of the man in the photo, the frame captures a young man with dark curly hair, standing sideways against the backdrop of a calm sea in the rays of the setting sun, which creates a warm orange-lilac gradient in the sky. He is bare from the waist up, with a light fabric resembling a towel or a light wrap draped loosely over his right shoulder. His muscular physique is clearly outlined by the soft evening light, emphasizing the texture of the skin. His right arm, adorned with a detailed tattoo, is bent at the elbow, and a massive watch with a metal bracelet glints on his wrist, reflecting the remnants of the daylight. His left arm hangs freely along his body, fingers relaxed. His face is turned to the right, looking into the distance with an expression of calmness and focus, his beautiful profile silhouette standing out against the softly shimmering sea surface. The atmosphere of the shot is filled with a quiet sense of peace and slight thoughtfulness, where the play of light and shadow creates a vivid texture both on the skin and on the water. The overall tone of the image is warm and natural, with an emphasis on the harmony of the elements of nature and the human figure; the color palette echoes the gentle shades of the sunset, giving the scene cinematic depth and emotionality; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 12%"
+  },
+  {
+    "id": "757",
+    "title": "Crimson Light Coil",
+    "image": "prompt-757.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, face shape, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, density, and texture of the hair must be strictly preserved as in the reference photo.\n\nPhotorealistic Christmas fashion photography, replicating the reference pose, composition, and angle as closely as possible. The girl is standing sideways to the camera, leaning her torso significantly forward and pushing her hips back, with knees slightly bent. One hand is lowered along her hip, the other is raised to her lips; the fingertips lightly touch her mouth. Her head is turned to the side, with her gaze directed away from the frame.\n\nShe is wearing a minimalist, skin-toned, tight-fitting bodysuit that almost merges with her skin. A thin black garland with many small, warm-white glowing bulbs is wrapped multiple times around her torso, waist, hips, and upper legs, emphasizing her silhouette. Several loose ends of the garland hang down. On her feet are black sandals or stiletto heels.\n\nThe figure is feminine but strictly adheres to the girl's real proportions: do not enlarge the breasts, waist, hips, buttocks, or legs.\n\nThe hair is partially gathered in a high, messy bun, with several long strands freely framing the face. Do not change the original hair characteristics. The makeup is evening style: winged eyeliner, long lashes, warm blush, and deep wine-red lips.\n\nThe background is a solid, saturated red fabric that extends onto the floor. A harsh flash creates an expressive dark shadow of the girl against the background and bright highlights from the bulbs. Light vintage film grain.\n\nVertical format 9:16, full body, camera at approximately hip level. Photorealistic Christmas editorial, body wrapped in warm fairy lights, deep red backdrop, direct flash, dramatic shadow, realistic skin texture, natural anatomy, vintage fashion photo.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 0%"
+  },
+  {
+    "id": "758",
+    "title": "Frosty Velvet Allure",
+    "image": "prompt-758.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, eyes, eyebrows, nose, lips, head shape, oval, natural asymmetry, skin tone, and age. Do not change the identity. All hair characteristics must be strictly preserved as in the original photo.\n\nPhotorealistic luxury winter beauty close-up, replicating the reference as closely as possible in terms of shot scale, angle, facial expression, makeup, and fur look.\n\nAn extreme close-up portrait of the face. The head is slightly tilted back and turned to the side, eyes looking up and away. The mouth is slightly open, with the girl slightly sticking out her tongue. An index finger with a long, light pink manicure lightly touches the tip of the tongue, as in the reference. The expression is playful, fashion-beauty, without being caricaturish.\n\nOn the head is a huge, voluminous, white, fluffy fur hat; around the shoulders is an equally luxurious white fur coat or a high fur collar. On the neck is a wide, shimmering choker necklace made of several rows of crystals; on the fingers are thin, minimalist rings.\n\nMakeup is the main accent: perfectly groomed bushy eyebrows, bright silvery-white shimmering eyeshadow, a long sharp black eyeliner wing, very thick eyelashes with white-silver accents, glowing skin, and voluminous glossy pink-nude lips.\n\nThe skin must be maximally natural: visible texture, pores, and soft highlights, without a plastic effect. The hair is almost completely hidden under the hat, but any visible strands must retain the original color.\n\nThe background is a deep red-burgundy gradient, slightly blurred. Bright beauty lighting from the front, a soft glow around the fur, with the face and eyes perfectly sharp.\n\nVertical format 9:16, extreme close-up from the upper chest to the hat. Photorealistic luxury winter beauty editorial, white fur hat and coat, crystal choker, glossy lips, silver eye makeup, playful tongue pose, realistic skin texture, high-end beauty photography.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "759",
+    "title": "Winter Noir Elegance",
+    "image": "prompt-759.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, oval, skin tone, and age. Do not change the identity. Preserve the color, length, density, and texture of the hair as seen in the original photo.\n\nPhotorealistic cozy winter fashion photography of a young adult girl lying directly on the snow, maximally replicating the reference in terms of pose, angle, clothing, and composition.\n\nThe girl is lying on her back on white snow, with the camera positioned strictly from above. Her head is slightly turned to the side, with her gaze directed to the right, outside the frame. Her hair is spread very wide and naturally around her head on the snow. Both hands are raised toward her face and wrapped in a voluminous scarf; the palms are near her cheeks and chin.\n\nThe girl is wearing a short, voluminous black puffer jacket, black gloves, and a very large, soft, black knitted scarf, wrapped several times around her neck and partially covering the lower part of her face. There is a large, minimalist white graphic element or letter on the scarf.\n\nThe figure and body must be kept in natural proportions, without artificial alterations.\n\nThe makeup is an expressive winter glam: long eyelashes, neat eyeliner, blush, and natural nude lips. Small, individual snowflakes are visible on the hair and clothing.\n\nThe background consists entirely of textured snow with tracks and slight irregularities. The color correction is cold and clean; the black clothing contrasts sharply with the white snow.\n\nVertical format 9:16, top-down shot, close-up from the waist to the space around the hair. Photorealistic winter top-down portrait, black puffer jacket, oversized scarf, snow texture, realistic skin, natural anatomy, cold editorial aesthetic, high detail.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "760",
+    "title": "Noir Velvet Shadows",
+    "image": "prompt-760.png",
+    "positive": "A dramatic black and white cinematic collage in the style of 1950s Film Noir. The composition features a double exposure effect: in the background, a large, faded close-up profile of a handsome man with wavy hair smoking a cigarette, with realistic swirling smoke. Overlaid in the foreground is a sharp, full-body silhouette of an elegant woman in a sleek black strapless evening gown and long velvet opera gloves, looking back over her shoulder with a mysterious gaze. Moody studio lighting, high contrast, deep shadows, grainy film texture, sophisticated and melancholic atmosphere, 8k resolution, vintage Hollywood aesthetic.\n\nComposition (Double Exposure/Collage): Keywords: overlay, double exposure, collage.\nStyle (Film Noir)\nSmoke detailing: Swirling smoke\nTexture: Grainy film texture (кинозерно)\n\n--ar 2:3 --v 6.0\nTo control accents: foreground sharp, background faded (передний план четкий, задний — блеклый).",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "761",
+    "title": "Eternal Bridal Noir",
+    "image": "prompt-761.png",
+    "positive": "High-end editorial photography of a sophisticated couple in an intimate embrace. The woman is looking over her shoulder at the camera with a captivating gaze, wearing a luxurious white bridal gown featuring an intricate open back with corset lacing and shimmering beaded vertical stripes. She wears a delicate pearl choker. The man, with dark wavy hair and a groomed beard, is dressed in a crisp black button-down shirt and black trousers, leaning his forehead gently against hers. Soft, warm low-key lighting with a subtle bokeh background from a chandelier. Rich moody tones, cinematic shadows, 8k resolution, vogue aesthetic, sharp focus on the textures of the dress and the silver watch.\n\nLighting (Low-key lighting)\nDress details: Beaded vertical stripes and corset lacing\nComposition: Over-the-shoulder gaze\nColor palette: The contrast of black and white against a warm brown background creates a classic \"expensive\" aesthetic.\n--ar 2:3 --stylize 400 highly detailed embroidery and silk textures.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 1%"
+  },
+  {
+    "id": "762",
+    "title": "Sun-Drenched Summer Bliss",
+    "image": "prompt-762.png",
+    "positive": "A realistic amateur smartphone selfie of a young attractive couple in an outdoor swimming pool. The woman has long wet dark hair and is smiling warmly, leaning her cheek against the man. The man has a short faded haircut and a groomed beard, looking directly into the camera with a relaxed expression. Natural sunlight, bright blue water ripples around them. In the background, a blurry summer resort scene with green pine trees, a clear blue sky, and a distant lifeguard tower. Candid lighting, authentic skin textures, high detail, shot on iPhone style, summer vacation vibes.\n\n**Main prompt elements:**\n**Shooting style:** Smartphone selfie, candid, amateur photo. This is important so that the neural network does not make the image too studio-like or \"plastic.\"\n**Lighting:** Natural sunlight, harsh daylight. This creates characteristic shadows and bright glares on the water.\n**Character detailing:** Wet hair, authentic skin textures. This adds realism.\n**Background:** Pine forest, blurry background, summer resort. The description of the forest and the lifeguard tower helps to recreate a specific location.\n\n**Setting tips:**\nIf using Midjourney, add the parameter `--style raw` to move away from excessive artistry toward photorealism.\nTo get the correct format, add `--ar 4:5` (portrait aspect ratio).",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
