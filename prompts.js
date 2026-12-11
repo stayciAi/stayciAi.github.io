@@ -8267,5 +8267,27 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 19%"
+  },
+  {
+    "id": "775",
+    "title": "Midnight Serenity Portrait",
+    "image": "prompt-775.png",
+    "positive": "Without changing the appearance of the man in the photo, a young man appears before us with lightly tanned skin and soft lighting that clearly defines his facial features and reveals his natural skin tone. He stands in a semi-profile, slightly turning his body forward, with powerful arms crossed over his chest, creating a sense of calm confidence and inner focus. His dark, slightly tousled hair lies casually on top, with night shadows playing softly within it, adding a sense of naturalness and vitality to the image. He is wearing a black pullover with a distinctly visible vertical ribbed texture that smoothly hugs the muscles of his arms and torso, emphasizing his strength and athletic build. The pullover has a small collar with a subtle V-neckline, creating an elegant contrast with the dense texture of the fabric. The lower part of his look consists of dark classic high-waisted jeans, fastened with a belt buckle featuring a clearly discernible logo, which brings an element of elegance and style. The sleeves of his clenched arms reveal visible tattoo details and several metal bracelets on his wrist, casting light glints in the soft lighting. In the background is a sparkling pool in the darkness with intense blue illumination, which lends the entire scene a nocturnal mood and a certain intrigue; a green hedge and large dark trees create a sense of a secluded, enclosed space, adding depth and contrast, while warm evening light in the distance slightly illuminates the tiled floor and part of the furniture, surrounding the man's figure with an atmosphere of tranquility and introspection. The subtle play of light and shadow on his face emphasizes his expressive eyes and delicate features, preserving his individuality and naturalness in the frame, creating an artistic and cinematic sensual portrait in a night setting, photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 30%"
+  },
+  {
+    "id": "776",
+    "title": "Velvet Noir Shadows",
+    "image": "prompt-776.png",
+    "positive": "Without changing the appearance of the man in the photo, we are presented with an image filled with a deep cinematic atmosphere, as if captured in muted lighting against a dark background of thick, velvety curtains, creating a sense of a cozy yet mysterious space. The man stands slightly in profile, his gaze turned slightly away, which gives the shot a thoughtful and somewhat detached character. His face and the open part of his chest are illuminated by soft, diffused light that delicately emphasizes the contours of his cheekbones and jawline, casting subtle shadows. He wears a loose-fitting, dark-colored shirt with a barely discernible embossing, the fabric of which possesses a slight sheen and a soft texture, creating an interesting visual contrast with the matte background. The shirt is unbuttoned at the top, slightly revealing part of his chest, where several lines of tattoos can be partially seen. His hands, partially hidden in his trouser pockets, show tattoos whose relief and lines stand out clearly thanks to the careful lighting. On the man's wrist, a massive watch and a thin bracelet glisten, reflecting subtle glints of light and adding elements of luxury and style to the scene. His short haircut and neat beard emphasize the clarity and rigor of the look, while small dark sunglasses with a thin metal frame add mystery and modern chic, reflecting a faint light. The composition of the photograph is balanced, where the dark background and muted palette of shades create a strong focus on the man's figure, conveying a sense of solitude and restrained confidence. The overall atmosphere of the shot is imbued with intimacy and quiet power, as if the hero is in a moment of self-reflection and inner calm; photorealistic image, high textural detail, high quality, 8K resolution.",
+    "negative": "",
+    "categories": [
+      "man"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
