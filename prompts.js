@@ -9015,5 +9015,38 @@ const prompts = [
       "holiday"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "843",
+    "title": "Alpine Winter Serenity",
+    "image": "prompt-843.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, thickness, and texture of the hair must be strictly preserved as in the uploaded appearance photo.\n\nPhotorealistic atmospheric cozy alpine lifestyle photography of a young adult woman on the open terrace of a mountain cafe, maximally replicating the reference in composition, pose, angle, and clothing.\n\nThe woman is semi-reclining in a chair near a wooden table, her torso slightly leaned back, one arm bent and supporting her head near the temple. Both legs are bent and raised onto the seat, one resting over the other and pointing toward the camera. The woman looks directly into the lens with a soft, calm expression.\n\nThe woman is wearing a tight-fitting set in a cold beige-gray shade: a top and leggings, with a voluminous short down jacket of the same tone on top. On her head is a wide, light-colored sports headband. On her feet are white high socks and massive beige winter boots.\n\nThe figure is feminine, but strictly with the woman's real proportions: do not increase the breasts, waist, hips, buttocks, or leg length.\n\nThe hair is long, loose, and flows freely over her back and shoulders. Do not change the original color, length, thickness, or texture of the hair.\n\nIn the foreground on the table stands a tall, transparent glass mug of hot chocolate or cocoa, clearly visible and slightly larger due to perspective. Behind the woman are wooden railings, and beyond that, a vast panoramic view of snowy mountain ranges and ski slopes opens up.\n\nThe lighting is soft, overcast winter light; the colors are muted—beige, gray-brown, and snow-white. A light cinematic winter mood.\n\nVertical format 9:16, the camera is positioned slightly below face level and close to the table, so the mug is in an expressive foreground, and the mountains fill the background.\n\nPhotorealistic alpine café photography, hot chocolate foreground, beige puffer jacket, snowy mountain panorama, cozy winter lifestyle, realistic skin texture, natural female anatomy, cinematic cold light, high detail.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "844",
+    "title": "Urban Winter Elegance",
+    "image": "prompt-844.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the identity. The color, length, thickness, and structure of the hair must be strictly preserved as in the uploaded appearance photo.\n\nPhotorealistic winter street style photograph of a young adult girl near the entrance of a cozy urban cafe, maximally replicating the reference in terms of composition, pose, angle, and look.\n\nThe girl is standing almost frontally in front of a tall black door with an arched window. One hand is raised to the back of her head or hair, while in the other, she holds a white cup of a hot beverage near her chest. Her torso is slightly turned, her legs are naturally spaced, her head is turned slightly to the side, and her gaze is directed past the camera.\n\nThe girl is wearing a tight-fitting light beige long-sleeved top with a high collar, matching beige leggings, and an oversized brown-beige sleeveless shearling coat with white sheepskin trim on top. On her head is a soft beige bucket hat, and on her face are dark sunglasses. On her feet are high white knee-high boots with a massive lug sole. A small beige bag is slung over her shoulder.\n\nThe figure is feminine, but strictly with the girl's real proportions, without artificial changes to the breasts, waist, hips, or leg length.\n\nThe hair is loose and falls behind the shoulders; the original color, length, thickness, and structure must be strictly preserved according to the appearance photo.\n\nThe background is a light building facade with a large black arched entrance and a glass door. No random readable inscriptions or distorted text on the glass. The lighting is soft, natural daylight, neutrally cool.\n\nVertical format 9:16, full body, camera at approximately chest level, minimal perspective distortion.\n\nPhotorealistic winter city fashion, shearling vest, beige fitted outfit, white knee-high boots, takeaway coffee, luxury street style, realistic skin and fabric textures, natural female anatomy, high detail.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 28%"
+  },
+  {
+    "id": "845",
+    "title": "Frostbound Cream Luxe",
+    "image": "prompt-845.png",
+    "positive": "Use the uploaded photo of the girl as the sole source of appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, natural asymmetry, skin tone, and age. Do not change the identity. Color, length, thickness, and hair structure must be strictly preserved as in the uploaded appearance photo.\n\nPhotorealistic luxury winter fashion photography of a young adult girl near a car at a snowy mountain resort, maximally replicating the reference in composition, pose, angle, and clothing.\n\nThe girl is standing next to the rear of a dark car, leaning slightly against it. One leg is straight, the second is extended forward and crosses the first, with the torso slightly turned. One hand rests on the car, the second is raised to the head and touches a fur hat. The head is slightly lowered, with the gaze directed downward through dark sunglasses.\n\nThe girl is wearing a tight-fitting beige-cream winter jumpsuit with long sleeves and a high zippered neckline, with a voluminous light fluffy fur coat draped loosely over it. On her head is a large cream fur hat; on her feet are massive beige lace-up après-ski winter boots. Large-format dark sunglasses.\n\nThe figure is feminine, but strictly with the girl's real proportions: do not increase the breasts, waist, hips, buttocks, or leg length.\n\nThe hair is partially hidden by the hat, with the remaining length resting freely on the shoulders. Do not change the original color, length, thickness, or hair structure.\n\nThe background is a snowy Alpine village, coniferous forest, snowy slopes, and wooden chalets. Light snow is in the air. The lighting is soft overcast daylight, with cold white-gray color correction.\n\nVertical format 9:16, full body, camera at approximately waist level. Photorealistic alpine winter fashion editorial, beige fitted jumpsuit, cream faux fur coat, fur hat, après-ski boots, snowy resort, realistic skin texture, natural anatomy, high detail.",
+    "negative": "",
+    "categories": [
+      "woman"
+    ],
+    "imagePosition": "center 14%"
   }
 ];
