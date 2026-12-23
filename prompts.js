@@ -9048,5 +9048,71 @@ const prompts = [
       "woman"
     ],
     "imagePosition": "center 14%"
+  },
+  {
+    "id": "846",
+    "title": "Crimson Knit Romance",
+    "image": "prompt-846.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend the faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair as per the original photos. The man must be clean-shaven, with the area above the upper lip completely clear.\n\nCreate a photorealistic couple's New Year's photo in the aesthetic of cozy Christmas traditions / romantic holiday lifestyle. Vertical shot from the mid-thighs to the top of the head, camera positioned from the side.\n\nPose: The woman stands in front of the man, facing a Christmas tree located to the left. She raises one hand upward to hang a red Christmas ornament, while her other hand holds a branch lower down. The man stands directly behind her, pressing his chest against her back. He wraps one arm around her waist and extends the other over her shoulder, helping to secure the ornament. The woman is smiling; both are looking at the Christmas ornament. The hands and fingers of each person are anatomically distinct; hands must not merge.\n\nThe woman is wearing an oversized cream-colored knitted sweater with red hearts, snowflakes, and Scandinavian patterns, and light gray jeans. The man is wearing a red Christmas sweater with white reindeer, snowflakes, and geometric patterns, and gray jeans.\n\nThe woman's hairstyle: loose, smooth hair with a center part, falling freely along her chest and back.\n\nTo the left is a lush Christmas tree decorated with red and gold ornaments, small bows, and warm fairy lights. In the background is a cozy home interior with cream walls and additional fir decor.\n\nSoft amber lighting, warm color correction, natural emotions, and an atmosphere of preparing for Christmas together.\n\nPhotorealistic, cozy Christmas couple, decorating Christmas tree together, festive knitwear, warm ambient lighting, realistic anatomy, anatomically correct hands, no merged fingers, no text, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "847",
+    "title": "Amber Knit Embrace",
+    "image": "prompt-847.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend the faces or copy the appearance from the reference. Preserve the color, length, and texture of the hair as per the original photos. The man should be without a mustache.\n\nCreate a photorealistic romantic New Year's photograph in the aesthetic of cozy Christmas romance / elegant couple / warm holiday editorial. Vertical shot, nearly full-length.\n\nPose: The man stands on the left, slightly tilting his head toward the woman, with one arm around her waist. The woman stands on the right, pressing her body against the man and placing her palm on his chest. She bends one leg at the knee, playfully lifting it backward. Her head is slightly tilted back, eyes closed, with a wide, natural smile on her face. The man is smiling, bringing his face close to her temple.\n\nThe man is wearing a black tight-fitting turtleneck and light beige classic trousers. The woman is wearing an oversized beige knitted mini sweater dress, loosely falling off one shoulder, and high white heeled boots.\n\nThe woman's hairstyle: loose smooth hair, flowing freely down her back.\n\nOn the left, a large Christmas tree with golden ornaments, bows, and warm fairy lights. On the right, a white decorative fireplace, a festive wreath, and elegant interior decorations.\n\nSoft golden lighting, warm color correction, cozy romantic atmosphere.\n\nPhotorealistic, cozy Christmas couple, romantic embrace, oversized knit dress, warm golden lighting, genuine smiles, realistic anatomy, natural skin texture, no text, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "848",
+    "title": "Midnight Velvet Gala",
+    "image": "prompt-848.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve real facial features, head shape, eyes, eyebrows, nose, lips, cheekbones, chin, skin tone, and the individual characteristics of each person. Do not blend faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair from the original photos. The man should be without a mustache.\n\nCreate a photorealistic couple's New Year's fashion photograph in the aesthetic of luxury Christmas party / playful elegant couple / vintage flash photography. Vertical full-length shot.\n\nPose: The man stands sideways to the camera, slightly turning his torso to the left, and holds the woman draped over his shoulder. Her abdomen and pelvis rest on his shoulder, her upper body is positioned behind the man to the right, and her legs are directed to the left. Both legs are bent at the knees and playfully raised backward. The man securely supports the woman with his hands on her hips and legs. The woman slightly lifts her torso, turns her face toward the camera, and smiles broadly. The man looks slightly down with a satisfied smile.\n\nThe man is wearing a completely black classic suit with a black shirt and elegant leather shoes. The woman is wearing a short black cocktail dress with off-the-shoulder sleeves and voluminous, multilayered tulle ruffles. Cup size 4, defined waist, rounded hips. On her feet are black sandals with thin stiletto heels.\n\nWoman's hairstyle: Loose, voluminous hair with soft curls, falling naturally downward due to gravity.\n\nTo the left is a tall Christmas tree decorated with white and gold ornaments, long decorative pendants, and many warm lights. Under the tree are white gift boxes and decorative candles. A luxurious classic interior with cream walls, moldings, and elegant furniture.\n\nWarm interior lighting combined with direct flash, light film grain, vivid emotions, and the atmosphere of a joyful Christmas party.\n\nPhotorealistic, playful luxury Christmas couple, over-the-shoulder carry, elegant black outfits, vintage flash photography, realistic body weight distribution, accurate anatomy, natural hands, no merged limbs, no text, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "849",
+    "title": "Midnight Velvet Kiss",
+    "image": "prompt-849.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend the faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair according to the original photos. The man must be without a mustache; the area above the upper lip must be completely clean.\n\nCreate a photorealistic couple's New Year's photograph in the aesthetic of dark Christmas romance / elegant evening couple / cinematic photography. Vertical shot from the mid-thighs to the top of the head, side view.\n\nPose: The man is positioned on the left, the woman on the right. They are standing close to each other. The man slightly tilts his torso and head toward the woman, embracing her by the waist. The woman arches her back slightly, lifts her chin, and places her palm on his shoulder. The couple is kissing tenderly.\n\nThe man is wearing an elegant black classic suit and a white shirt. The woman is wearing a tight-fitting black strapless evening dress covered in fine shimmering sequins, with a high slit along the thigh. Bust size 4, defined waist, rounded hips. An elegant ring on her finger, long nude manicure.\n\nThe woman's hair is loose, smoothly styled, and falls freely down her back.\n\nBehind the couple is a tall green Christmas tree with golden ornaments and warm lights. To the right is a large floor mirror reflecting the festive lighting.\n\nMuted amber light, deep shadows, golden bokeh, intimate cinematic atmosphere.\n\nPhotorealistic, dark luxury Christmas romance, elegant black evening dress, romantic kiss, cinematic shadows, warm golden bokeh, realistic anatomy, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 29%"
+  },
+  {
+    "id": "850",
+    "title": "Gilded Hearth Romance",
+    "image": "prompt-850.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend faces or copy the appearance from the reference. Preserve the color, length, density, and structure of the hair according to the original photos. The man must be without a mustache.\n\nCreate a photorealistic couple's New Year's fashion photograph in the aesthetic of old money Christmas / quiet luxury / romantic holiday editorial. Vertical shot from the knees to the top of the head.\n\nPose: The woman stands on the left near a Christmas tree, the man is on the right, close to her. The woman is adjusting an ornament on a fir branch with both hands, while simultaneously turning her face toward the man. The man is holding a red-and-gold Christmas bauble by its loop at waist level. Their faces are close to each other, their gazes are directed at one another, and their facial expressions are calm and romantic.\n\nThe woman is wearing a cream-colored loungewear set with red piping and large red satin bows instead of fasteners. Bust size 4, natural clothing fit. The man is wearing a milky-white knitted quarter-zip sweater, light beige trousers, and a brown leather belt.\n\nWoman's hairstyle: Voluminous elegant styling with soft, large waves.\n\nOn the left is a Christmas tree decorated with red velvet bows, golden, and burgundy ornaments. Behind them is a luxurious classic interior with a burning fireplace, candles, decorative moldings, and a tall window with snow falling outside.\n\nWarm golden lighting, soft highlights on the skin, a noble cream-and-burgundy color palette.\n\nPhotorealistic, old money Christmas couple, quiet luxury, elegant cream outfits, fireplace glow, romantic eye contact, cinematic holiday lighting, natural skin texture, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "851",
+    "title": "Nostalgic Holiday Glow",
+    "image": "prompt-851.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and age of each person. Do not blend the faces or copy the appearance from the reference. Preserve the color, length, and texture of the hair as per the original photos. The man should be without a mustache.\n\nCreate a photorealistic couple's New Year's photograph in the aesthetic of cozy Christmas family / matching pajamas / nostalgic holiday photography. Vertical shot from the knees to the top of the head.\n\nPose: The man is sitting on the left on the floor near the Christmas tree, one leg bent at the knee, with his hand resting relaxed on it. The woman is sitting on the right, close to the man, slightly tilting her head toward his shoulder. A small, light-colored, long-haired dog with a festive bow on its head is sitting on the woman's lap. The woman is gently holding the pet with both hands. The couple's heads are touching, and they are smiling broadly, looking directly into the lens.\n\nBoth are wearing identical soft white Christmas pajamas with red cuffs and festive ornaments in the shape of reindeer, Christmas trees, snowflakes, and bows. The dog is wearing a miniature outfit made of the same fabric.\n\nWoman's hairstyle: Loose, smooth hair with a center part, resting naturally on her shoulders.\n\nBehind the couple is a large, lush Christmas tree decorated with gold and red baubles, voluminous decorative flowers, shiny ribbons, and warm lights. To the right is a large teddy bear wearing a Santa hat; to the left is a panoramic window with translucent curtains.\n\nMuted warm lighting, soft shadows, vintage color correction, cozy family atmosphere.\n\nPhotorealistic, cozy Christmas family portrait, matching holiday pajamas, adorable small dog, genuine smiles, warm nostalgic lighting, realistic pet anatomy, natural skin texture, no interface elements, no text, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
   }
 ];
