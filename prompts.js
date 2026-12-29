@@ -9455,5 +9455,93 @@ const prompts = [
       "man"
     ],
     "imagePosition": "center 50%"
+  },
+  {
+    "id": "883",
+    "title": "Urban Winter Intimacy",
+    "image": "prompt-883.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend the faces or copy the appearance from the reference. Preserve the color, length, and texture of the hair as per the original photos. The man should be without a mustache.\n\nCreate a photorealistic couple's fashion photograph in the aesthetic of urban winter luxury / cozy streetwear / intimate couple selfie. Vertical close-up shot from the chest to the top of the head.\n\nPose: The woman is on the left in the foreground, the man is on the right slightly behind her. The woman looks directly into the lens, covering the lower part of her face with a high fur collar, which she holds with her own hand. The man presses his temple against her head, slightly tilting his face downward and directing his gaze toward the woman.\n\nThe woman is wearing a voluminous milky-colored coat made of textured curly fur and a gray knitted beanie with a white decorative monogram. On her fingers are several chunky gold and silver rings, with a neat French manicure. Expressive eye makeup.\n\nThe man is wearing a light gray voluminous down jacket, a gray hoodie with the hood up, and a beige knitted beanie.\n\nIn the background is a winter city street, snowy sidewalks, and tall modern buildings, partially obscured by thick fog.\n\nCold diffused lighting, muted gray-beige tones, realistic texture of fur and skin, the effect of an expensive phone selfie.\n\nPhotorealistic, urban winter couple selfie, luxury teddy fur coat, foggy city skyline, muted neutral tones, natural skin texture, realistic fingers, candid smartphone photography, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "884",
+    "title": "Frosty Velvet Embrace",
+    "image": "prompt-884.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend the faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair according to the original photos. The man must be without a mustache; the area above the upper lip must be completely clean.\n\nCreate a photorealistic couple's winter fashion photograph in the aesthetic of Slavic winter luxury / cozy snow romance / playful couple. Vertical full-length shot, camera positioned slightly from above.\n\nPose: The man is sitting on the snow with his bent legs spread wide. The woman is sitting between his legs, pressing her back and side against his chest. The man is hugging her around the waist with both arms. The woman turns toward him, cupping his cheeks with both palms and laughing joyfully. The man slightly lowers his head, closes his eyes, and smiles. The woman's legs are bent at the knees and directed toward the camera.\n\nThe man is wearing a voluminous beige jacket made of textured shearling, milky-white trousers, and massive black boots. The woman is wearing a luxurious brown fur coat with voluminous long fur, a white knitted sweater, tight-fitting milky-white trousers, and high black boots with a shaped top. She is wearing a large white fur hat on her head.\n\nThe woman's hair falls freely from under the hat. Beautiful natural makeup, red manicure.\n\nThe background is completely covered in white snow, without any extra objects.\n\nSoft diffused winter lighting, light color palette, natural blush, and sincere emotions.\n\nPhotorealistic, luxury winter couple, sitting in snow, playful embrace, oversized fur coat, genuine laughter, natural winter light, realistic anatomy, no merged hands, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 40%"
+  },
+  {
+    "id": "885",
+    "title": "Earthy Winter Embrace",
+    "image": "prompt-885.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair according to the original photos. The man must be without a mustache; the area above the upper lip must be completely clean.\n\nCreate a photorealistic couple's fashion photograph in the aesthetic of earthy winter luxury / playful couple / candid forest photography. Vertical shot from the mid-thighs to the top of the head.\n\nPose: The man is carrying the woman on his back (piggyback), leaning his torso slightly forward. The woman wraps her arms around his shoulders, with her legs positioned on either side of his waist. The man supports her under her thighs. One of the woman's palms rests on his chest, the other on his shoulder. Both are laughing sincerely, looking slightly away from the camera.\n\nThe man is wearing a brown suede jacket with a wide cream sheepskin collar, a white T-shirt, dark brown trousers, and a black belt. The woman is wearing a caramel shearling coat with white fur trim, a cream turtleneck, and loose brown trousers. On their heads, they wear fur earmuffs in a white-and-brown color scheme. On their hands are silver rings, bracelets, and a watch, with black manicured nails.\n\nThe woman's hair is loose and styled in soft waves.\n\nIn the background, a dense winter forest with snow-covered branches, tall trees, and white snowdrifts.\n\nNatural daylight, a noble brown-and-cream palette, vivid emotions, and a candid shot effect.\n\nPhotorealistic, playful winter couple, piggyback pose, matching earthy outfits, shearling jackets, snowy forest, genuine laughter, realistic anatomy, no merged limbs, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "886",
+    "title": "Frosty Urban Romance",
+    "image": "prompt-886.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair according to the original photos. The man should be without a mustache.\n\nCreate a photorealistic couple's winter fashion photograph in the aesthetic of winter streetwear romance / matching grey outfits / spontaneous couple. Vertical full-body shot.\n\nPose: the man stands on the left, the woman on the right facing him. The woman rests one leg on the snow, bending the other at the knee and raising it along the man's thigh. The man supports her raised leg under the knee with one hand and embraces her lower back with the other. The woman leans slightly backward, hugging the man around the waist. The man leans toward her; the couple is kissing.\n\nThe man is wearing a light grey varsity jacket with white sleeves and a large letter on the chest, grey loose-fitting sweatpants, and white-and-blue sneakers. The woman is wearing a tight-fitting grey-blue cropped long-sleeve top and high-waisted flared trousers that accentuate her size 4 bust, slim waist, and rounded hips. On her feet are white sneakers, and on her head are voluminous white furry earmuffs.\n\nThe woman's hairstyle: a high, voluminous ponytail falling loosely backward.\n\nIn the background: an open snowy field, a dark forest in the distance, and a cloudy winter sky.\n\nSoft cold daylight, muted grey-blue color palette, natural body proportions.\n\nPhotorealistic, winter streetwear couple, romantic standing kiss, raised-leg pose, matching grey outfits, snowy landscape, realistic anatomy, accurate hands, no merged limbs, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 36%"
+  },
+  {
+    "id": "887",
+    "title": "Frosty Embrace Romance",
+    "image": "prompt-887.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair as per the original photos. The man must be clean-shaven, with the area above the upper lip completely clear.\n\nCreate a photorealistic couple's winter photograph in the aesthetic of winter luxury / snowy forest romance / streetwear couple. Vertical shot, side view.\n\nPose: The man stands on the left and holds the woman in his arms in front of him. The woman wraps her legs around his waist, both feet are above the snow. The man supports her under her thighs with one hand and holds her back with the other. The woman cups his face with both palms in white gloves. They are looking at each other and smiling.\n\nThe man is wearing a voluminous black winter hooded jacket and white wide-leg trousers with decorative horizontal slits and pockets. The woman is wearing a cropped milky-white hoodie, loose cream-colored high-waisted trousers, chunky white winter sneakers, and white gloves. On her head is a large white fur ushanka hat with long fur elements.\n\nThe woman's hair is loose and falls freely down her back.\n\nSurroundings: Dense snow-covered fir trees, deep snowdrifts, and untouched white snow.\n\nNatural diffused winter lighting, cool tones, realistic texture of snow, clothing, and fur.\n\nPhotorealistic, snowy forest couple, romantic lifted embrace, luxury winter streetwear, white fur hat, realistic body weight distribution, natural anatomy, no merged limbs, no text, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "888",
+    "title": "Alpine Winter Duo",
+    "image": "prompt-888.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the real facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair according to the original photos. The man should be without a mustache.\n\nCreate a photorealistic couple's fashion photograph in the aesthetic of winter streetwear / mountain adventure / matching couple outfits. Vertical full-body shot.\n\nPose: The man stands on the left next to a large ATV, both hands in the pockets of his hoodie. His head is turned toward the woman. The woman sits on the right on the ATV seat, one leg lowered to the footrest, the other bent and positioned higher on the vehicle's body. She rests one hand on the man's shoulder and the other on her own knee. The woman is smiling and looking at the man.\n\nBoth are wearing identical oversized light-gray tracksuits consisting of zip-up hooded sweatshirts and wide-leg trousers. The man is wearing a black beanie and massive black Moon Boot winter boots. The woman has her hood up on her head and is wearing black winter boots.\nThe woman's hair falls freely from under the hood.\n\nOn the right is a massive off-road ATV with a camouflage body, wide snow-covered tires, and black mirrors. In the background is a dense coniferous forest covered in snow, mountainous terrain, and a bright sunset sky.\n\nSoft natural winter lighting, cold color palette, casual sporty atmosphere.\n\nPhotorealistic, winter streetwear couple, matching grey tracksuits, camouflage ATV, snowy pine forest, natural winter lighting, realistic anatomy, candid lifestyle photography, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "889",
+    "title": "Ethereal Winter Embrace",
+    "image": "prompt-889.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend the faces or copy the appearance from the reference. Maintain the color, length, and texture of the hair as per the original photos. The man must be clean-shaven, with the area above the upper lip completely clear.\n\nCreate a photorealistic couple's New Year's photo in the aesthetic of ethereal Christmas / luxury white couple / romantic fairy fantasy. Vertical full-body shot.\n\nPose: The man stands sideways to the camera and holds the woman in his arms in front of him, supporting her by the waist and lower hips. The woman wraps her arms around his neck, with one palm touching his cheek. Both of her legs are bent at the knees and lifted backward. The man is gently kissing the woman on the cheek; she is smiling with her eyes closed.\n\nThe man is wearing a tight-fitting milky-white long-sleeve shirt and loose white trousers. The woman is wearing a short white evening dress with thin straps, a sparkling bodice, and a voluminous skirt made of white feathers. Bust size 4, defined waist. On her feet are silver stiletto sandals with thin, sparkling straps.\n\nThe woman's hair is down, with soft strands framing her face.\n\nBehind the couple is a tall green Christmas tree decorated with large glowing white butterflies and miniature garlands. A modern minimalist living room with white sofas, panoramic curtains, and recessed ceiling lighting.\n\nSoft, muted lighting, the cold white glow of the butterflies, and warm interior tones.\n\nPhotorealistic, ethereal Christmas romance, glowing butterfly decorations, white feather mini dress, romantic lifted pose, luxury interior, realistic anatomy, no merged limbs, no watermarks.",
+    "negative": "",
+    "categories": [
+      "holiday"
+    ],
+    "imagePosition": "center 50%"
+  },
+  {
+    "id": "890",
+    "title": "Alpine Noir Romance",
+    "image": "prompt-890.webp",
+    "positive": "Use the uploaded photos of the man and the woman as the sole sources of their appearance. Strictly preserve the individual facial features, head shape, eyes, eyebrows, nose, lips, face oval, skin tone, and the age of each person. Do not blend faces and do not copy the appearance from the reference. Preserve the color, length, and texture of the hair according to the original photos. The man must be without a mustache; the area above the upper lip must be completely clean.\n\nCreate a photorealistic couple's fashion photograph in the aesthetic of black luxury après-ski / Alpine couple / winter vacation. Vertical shot from the knees to the top of the head, side view.\n\nPose: The man stands on the right and holds the woman in his arms in front of him. The woman wraps her legs around his waist, holds onto his shoulder with one hand, and touches his forearm with the other. The man supports her with both hands under her thighs. The woman tilts her head down, and the man lifts his face toward her. They are smiling and looking at each other.\n\nThe woman is wearing a tight black turtleneck with a textured vertical knit, black leggings, and a voluminous glossy black puffer jacket, loosely slipped off her shoulders. Cup size 4, defined waist, rounded hips. She is wearing large sunglasses with brown lenses and has black manicured nails.\n\nThe man is wearing a tight black short-sleeved athletic t-shirt that emphasizes an athletic build, black trousers, a beanie, sunglasses, and a high insulated collar.\n\nThe woman's hair is loose and falls naturally down her back.\n\nIn the background: majestic snow-capped mountain peaks, a coniferous forest, a ski slope, and a bright blue sky.\n\nBright sunlight, sharp natural shadows, contrast between black clothing and white snow.\n\nPhotorealistic, black luxury après-ski couple, romantic lifted pose, snowy mountain panorama, glossy puffer jacket, bright natural sunlight, realistic anatomy, no merged limbs, no watermarks.",
+    "negative": "",
+    "categories": [
+      "couple"
+    ],
+    "imagePosition": "center 33%"
   }
 ];
